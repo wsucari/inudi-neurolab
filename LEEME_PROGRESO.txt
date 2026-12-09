@@ -1,0 +1,13 @@
+INUDI NeuroLab - Modulo 21: seguimiento individual
+Requisitos: modulos 19 y 20 instalados y migrados.
+Respaldar routes/web.php y resources/views/layouts/app.blade.php antes de extraer.
+La plantilla incluida deriva de la version entregada del modulo 20; fusionar cambios locales si existen.
+Agregar una sola vez al final de routes/web.php:
+require __DIR__.'/neurolab-progress.php';
+Ejecutar php artisan optimize:clear, php artisan view:cache, php artisan route:list --path=student/progreso.
+Pruebas de funciones puras: php tests/neurolab/progress-test.php
+Ruta: /student/progreso (cuenta estudiantil activa).
+No requiere migraciones nuevas ni npm. Se excluyen asignaciones retiradas y aulas inactivas.
+El porcentaje cuenta asignaciones con al menos una entrega sobre todas las asignaciones visibles,
+incluidas futuras y vencidas. No es una nota ni una medida de aprendizaje.
+Verificar manualmente acceso por rol, aislamiento entre estudiantes y casos sin asignaciones.

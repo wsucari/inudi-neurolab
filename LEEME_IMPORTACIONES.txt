@@ -1,0 +1,12 @@
+INUDI NeuroLab - Modulo 03
+Requiere modulo academico, middleware y plantilla layouts.app.
+Instalar dependencia: composer require phpoffice/phpspreadsheet
+No ignorar requisitos de extensiones PHP.
+Agregar una vez al final de routes/web.php:
+require __DIR__.'/neurolab-imports.php';
+Ejecutar php artisan migrate y php artisan optimize:clear.
+Docente: /teacher/importaciones ; administrador: /admin/importaciones.
+Las cuentas nuevas quedan pending con contraseña aleatoria no comunicada.
+Activacion por correo es un modulo posterior. No se envia correo en esta version.
+Validacion detiene el lote en el primer error. Datos de vista previa quedan en SQLite.
+Pruebas de integracion pendientes en el entorno Laravel del usuario.

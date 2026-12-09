@@ -1,0 +1,147 @@
+{
+  "structures": [
+    [
+      "Hipotálamo",
+      "Neuronas del núcleo paraventricular liberan CRH hacia la circulación portal."
+    ],
+    [
+      "Adenohipófisis",
+      "Secreta ACTH en respuesta a CRH."
+    ],
+    [
+      "Corteza suprarrenal",
+      "La zona fasciculada produce cortisol en respuesta a ACTH."
+    ],
+    [
+      "Médula suprarrenal",
+      "Libera adrenalina y noradrenalina por estimulación simpática."
+    ],
+    [
+      "Amígdala",
+      "Participa en la valoración de relevancia y amenaza."
+    ],
+    [
+      "Hipocampo",
+      "Memoria contextual y regulación del eje HHS mediante redes."
+    ],
+    [
+      "Corteza prefrontal",
+      "Control cognitivo y regulación de respuestas; sensible al contexto del estrés."
+    ],
+    [
+      "Locus coeruleus",
+      "Modulación noradrenérgica de alerta y atención."
+    ]
+  ],
+  "units": [
+    [
+      "Fundamentos",
+      "La respuesta al estrés es adaptativa y depende del contexto."
+    ],
+    [
+      "Eje HHS",
+      "CRH estimula ACTH; ACTH estimula cortisol."
+    ],
+    [
+      "Sistema simpático",
+      "La respuesta autonómica puede ser rápida y activa la médula suprarrenal."
+    ],
+    [
+      "Hormonas",
+      "Cortisol y catecolaminas tienen mecanismos y tiempos diferentes."
+    ],
+    [
+      "Retroalimentación",
+      "El cortisol limita la secreción de CRH y ACTH mediante retroalimentación negativa."
+    ],
+    [
+      "Estrés agudo y sostenido",
+      "Duración, intensidad, controlabilidad y recuperación modifican la respuesta."
+    ],
+    [
+      "Memoria y atención",
+      "Los efectos dependen de la tarea y del momento respecto al estresor; no son uniformemente negativos."
+    ],
+    [
+      "Educación",
+      "Consignas claras, práctica gradual y retroalimentación respetuosa reducen demandas innecesarias. No se infiere cortisol de una nota."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "¿Qué hormona estimula directamente la corteza suprarrenal?",
+      "options": [
+        "CRH",
+        "ACTH",
+        "Adrenalina"
+      ],
+      "correct": 1,
+      "why": "ACTH procede de la adenohipófisis."
+    },
+    {
+      "q": "¿Dónde se sintetiza principalmente el cortisol?",
+      "options": [
+        "Corteza suprarrenal",
+        "Médula suprarrenal",
+        "Hipocampo"
+      ],
+      "correct": 0,
+      "why": "La zona fasciculada es la fuente principal."
+    },
+    {
+      "q": "¿Qué efecto tiene la retroalimentación negativa?",
+      "options": [
+        "Amplifica siempre CRH",
+        "Elimina todo cortisol",
+        "Limita CRH y ACTH"
+      ],
+      "correct": 2,
+      "why": "Contribuye a regular el eje HHS."
+    },
+    {
+      "q": "¿Qué activa la médula suprarrenal?",
+      "options": [
+        "El sistema simpático",
+        "La retina directamente",
+        "El cortisol exclusivamente"
+      ],
+      "correct": 0,
+      "why": "La inervación simpática estimula la secreción de catecolaminas."
+    },
+    {
+      "q": "¿El estrés siempre deteriora la memoria?",
+      "options": [
+        "Sí",
+        "No, depende del contexto y fase",
+        "Solo en adultos"
+      ],
+      "correct": 1,
+      "why": "Codificación, consolidación y recuperación pueden responder de forma diferente."
+    },
+    {
+      "q": "¿Qué representan las curvas del modelo?",
+      "options": [
+        "Diagnóstico",
+        "Concentraciones clínicas",
+        "Variables hipotéticas normalizadas"
+      ],
+      "correct": 2,
+      "why": "Son datos sintéticos, no mediciones. "
+    }
+  ],
+  "references": [
+    [
+      "Endotext: Stress: Endocrine Physiology and Pathophysiology",
+      "https://www.ncbi.nlm.nih.gov/books/NBK278995/"
+    ],
+    [
+      "Arnsten (2009). Stress signalling pathways that impair prefrontal cortex structure and function",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2907136/"
+    ],
+    [
+      "Keller-Wood (2015). Hypothalamic-Pituitary-Adrenal Axis-Feedback Control",
+      "https://pubmed.ncbi.nlm.nih.gov/26140713/"
+    ]
+  ],
+  "sha256": "e524402e476596f3b8e2d005ff3d92a26e6f6586ac9ff07a2e61e8eea9806f3f"
+}

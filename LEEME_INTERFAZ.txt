@@ -1,0 +1,11 @@
+INUDI NeuroLab - Modulo 31: interfaz y navegacion
+Requiere los modulos anteriores. No modifica rutas, base de datos ni controladores.
+Respaldar resources/views/layouts/app.blade.php antes de extraer el ZIP en la raiz del proyecto.
+La plantilla se basa en la version entregada del modulo 30; conservar cambios locales si existen.
+Ejecutar php artisan optimize:clear, php artisan view:cache y php tests/neurolab/shell-test.php.
+No requiere npm run build. CSS y JavaScript se sirven directamente desde public/neurolab.
+Verificar los tres roles, invitados, mensajes, simulaciones y reportes impresos.
+En pantallas de hasta 1000 px el menu se abre con el boton; Escape lo cierra.
+Sin JavaScript el menu permanece visible. Solo se muestran rutas existentes para cuentas activas.
+La visibilidad del menu no reemplaza la autorizacion de los controladores y middleware.
+Para revertir, restaurar la plantilla respaldada y limpiar la cache de Laravel.

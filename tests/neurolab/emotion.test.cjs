@@ -1,0 +1,2 @@
+const assert=require('node:assert/strict');const {update,reward,point,csv}=require('../../public/neurolab/emotion.js');
+assert.equal(update(.5,1,.2),.6);assert.equal(update(.5,0,.2),.4);assert.equal(update(.5,1,0),.5);assert.equal(reward('A',.74),1);assert.equal(reward('A',.75),0);assert.equal(reward('B',.24),1);assert.equal(reward('B',.25),0);assert.deepEqual(point(-4,0),[30,180]);assert.deepEqual(point(4,8),[290,20]);assert.ok(csv([{estimulo:'a"b'}]).includes('"a""b"'));console.log('10 comprobaciones del modelo: correctas.');

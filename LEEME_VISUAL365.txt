@@ -1,0 +1,2 @@
+Modulo 36.5 - Ilustraciones funcionales locales.
+Dos recortes de una ilustracion IA generada en ChatGPT. No son evidencia biologica ni modelos 3D. No reescalados. Revisar con especialistas. Las fichas tienen prioridad sobre las simplificaciones visuales. El instalador agrega paneles al final de los laboratorios existentes, preserva sus simuladores y genera respaldos. No modifica rutas ni base de datos. No necesita internet.

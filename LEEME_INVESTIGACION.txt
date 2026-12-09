@@ -1,0 +1,16 @@
+INUDI NeuroLab - Modulo 27. Investigacion.
+Requiere Laravel 12, PHP 8.2+, SQLite y los usuarios y middleware anteriores.
+Respaldar SQLite con todos los escritores detenidos; respaldar routes/web.php.
+Extraer en la raiz del proyecto. Agregar una sola vez a routes/web.php:
+require __DIR__.'/neurolab-research.php';
+Agregar enlace teacher.research.index al menu docente (ver instrucciones).
+Ejecutar php artisan optimize:clear; php artisan migrate; php artisan view:cache;
+php artisan route:list --path=teacher/investigacion; php tests/neurolab/research-test.php.
+No usar migrate:fresh. No modifica archivos anteriores.
+Protocolo borrador -> activo -> cerrado; grupos se fijan antes de activar.
+Experimental/cuasi: minimo dos grupos; preexperimental/correlacional: minimo uno.
+No realiza asignacion aleatoria ni garantiza validez de diseno. Correlacional registra dos variables numericas en una medicion; otros disenos una variable pre/post.
+Registro manual, no captura automatica. No identifica estudiantes ni utiliza notas.
+Solo adultos. Referencia etica y consentimiento son declaraciones del docente, no verificacion del comite ni firma electronica. Mantener documentos en repositorio autorizado aparte. No ingresar identificadores en texto libre.
+Retiro bloquea nuevas mediciones y oculta valores; no borra datos. El modulo 28 debe excluir withdrawn_at no nulo. La retencion/borrado requiere procedimiento institucional antes de datos reales. No hay edicion, rectificacion, exportacion ni inferencia en esta version. No usar con datos reales antes de revisar seguridad, etica, retencion y autorizaciones.
+Pruebas incluidas: reglas puras y formato de codigos; no sustituyen pruebas de integracion Laravel.

@@ -1,0 +1,10 @@
+// Herramientas formativas locales; no se guardan datos en el servidor.
+(function(){'use strict';
+function score(values){if(!Array.isArray(values)||values.some(v=>typeof v!=='boolean'))throw new TypeError('Respuestas invalidas');return values.filter(Boolean).length;}
+function review(values){if(!Array.isArray(values)||values.some(v=>!Number.isInteger(v)||v<0||v>5))throw new RangeError('Revision invalida');return new Set(values).size;}
+if(typeof module!=='undefined'&&module.exports)module.exports={score,review};
+if(typeof document==='undefined')return;
+const plan=document.getElementById('d44-plan'),quiz=document.getElementById('d44-quiz');if(!plan||!quiz)return;
+plan.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(plan),checked=data.getAll('revision').map(Number),n=review(checked);const lines=['INUDI NeuroLab - Plan DUA',...['objetivo','barrera','implicacion','representacion','expresion','criterio'].map(k=>k+': '+data.get(k)),'Elementos revisados: '+n+'/6','Indices marcados (1 a 6): '+checked.map(i=>i+1).join(', '),'Lista orientativa, no certificacion.'];const url=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='plan-dua.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);document.getElementById('d44-result').textContent=n+'/6 elementos revisados. Plan generado.';});
+quiz.addEventListener('submit',e=>{e.preventDefault();const fields=[...quiz.querySelectorAll('fieldset')];const values=fields.map(f=>{const ok=f.querySelector('input:checked').value===f.dataset.correct;f.querySelector('output').textContent=(ok?'Correcto. ':'Revise. ')+f.dataset.why;return ok;});document.getElementById('d44-score').textContent=score(values)+'/'+fields.length+' respuestas correctas.';});
+})();

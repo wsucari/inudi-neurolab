@@ -1,0 +1,8 @@
+INUDI NeuroLab - Modulo academico inicial
+Requisitos: Laravel 12, SQLite, autenticacion previa, middleware EnsureUserIsActive y RoleMiddleware, layout layouts.app.
+Copiar las carpetas app, database, resources y routes a la raiz del proyecto, conservando los demas archivos.
+Agregar al final de routes/web.php (dentro del PHP): require __DIR__.'/neurolab-academic.php';
+Ejecutar php artisan migrate, php artisan optimize:clear, php artisan view:cache, php artisan route:list.
+Administrador: /admin/catalogo-academico. Docente: /teacher/aulas.
+El nombre de la institucion del catalogo debe coincidir exactamente con el de la cuenta docente.
+No incluye importacion Excel, matricula funcional, edicion de catalogo o verificacion de correo. Solo se crea la tabla enrollments para la siguiente fase.

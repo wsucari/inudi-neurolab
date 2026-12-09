@@ -1,0 +1,108 @@
+{
+  "image": {
+    "file": "sinapsis.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5ce31246a82b2e04076089f3650478f7bc8373b48ea52e88fcda59d6ab3d79a6"
+  },
+  "units": [
+    [
+      "Bases neurobiológicas",
+      "El aprendizaje implica cambios funcionales y estructurales en redes distribuidas; no se reduce a una sinapsis."
+    ],
+    [
+      "Atención y codificación",
+      "Seleccionar información relevante facilita su codificación; conocimientos previos y significado también importan."
+    ],
+    [
+      "Plasticidad sináptica",
+      "LTP y LTD son modelos de cambios persistentes de eficacia sináptica, no medidas directas de aprendizaje escolar."
+    ],
+    [
+      "Memoria y consolidación",
+      "El hipocampo participa en la memoria episódica y su interacción con la neocorteza. La consolidación ocurre en diversas escalas temporales."
+    ],
+    [
+      "Recuperación activa",
+      "Intentar recordar sin consultar el material puede mejorar la retención posterior; verificar y corregir errores."
+    ],
+    [
+      "Práctica distribuida",
+      "Separar episodios de estudio suele favorecer la retención; el intervalo depende de la tarea y del horizonte de retención."
+    ],
+    [
+      "Retroalimentación",
+      "Ofrecer información específica sobre errores y estrategias permite revisar respuestas; no toda retroalimentación tiene igual efecto."
+    ],
+    [
+      "Transferencia",
+      "Aplicar conocimientos a problemas nuevos requiere práctica variada y comprensión de principios; no está garantizada."
+    ]
+  ],
+  "structures": [
+    [
+      "Terminal presináptica",
+      "Libera neurotransmisores por exocitosis dependiente de calcio."
+    ],
+    [
+      "Vesículas",
+      "Almacenan neurotransmisor antes de su liberación."
+    ],
+    [
+      "Hendidura sináptica",
+      "Espacio extracelular por el que difunde el neurotransmisor."
+    ],
+    [
+      "Membrana postsináptica",
+      "Contiene receptores y mecanismos de señalización."
+    ],
+    [
+      "AMPA",
+      "Canal catiónico activado por glutamato; contribuye a la excitación rápida."
+    ],
+    [
+      "NMDA",
+      "Receptor de glutamato dependiente también del voltaje; la entrada de calcio participa en ciertas formas de plasticidad."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "¿Qué estrategia exige recordar sin consultar?",
+      "options": [
+        "Relectura",
+        "Recuperación activa",
+        "Copiado"
+      ],
+      "correct": 1,
+      "why": "Recuperar información es distinto de volver a leerla."
+    },
+    {
+      "q": "¿Qué significa LTD?",
+      "options": [
+        "Disminución persistente de eficacia sináptica",
+        "Pérdida de todas las neuronas",
+        "Aumento de mielina"
+      ],
+      "correct": 0,
+      "why": "LTD designa una reducción duradera de eficacia sináptica."
+    },
+    {
+      "q": "¿La práctica espaciada garantiza igual resultado en todos?",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": 1,
+      "why": "El efecto depende del material, intervalo y condiciones."
+    },
+    {
+      "q": "¿El aprendizaje escolar se mide directamente con LTP?",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": 1,
+      "why": "La LTP es un fenómeno neurobiológico, no una medida directa del desempeño escolar."
+    }
+  ]
+}

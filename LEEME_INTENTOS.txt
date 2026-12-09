@@ -1,0 +1,8 @@
+INUDI NeuroLab - Modulo 20: registro institucional de intentos
+Requiere modulo 19 instalado. Respaldar SQLite, routes/web.php y las dos vistas assignments antes de extraer. Detener servidor y otros procesos que escriban en SQLite.
+Agregar una sola vez a routes/web.php: require __DIR__.'/neurolab-attempts.php';
+Ejecutar php artisan optimize:clear, php artisan migrate, php artisan view:cache y php artisan route:list --path=intentos.
+Estudiante: /student/asignaciones -> iniciar o continuar -> abrir laboratorio en otra pestaña -> informe y CSV opcional como texto -> entregar.
+Docente: /teacher/asignaciones -> consultar entregas e intentos.
+No hay notas ni captura automatica. CSV autodeclarado almacenado como texto, no validado como conjunto de datos. No pegar identificadores personales. Una entrega es definitiva. Intento abierto se reanuda hasta vencimiento o retiro. No hay anulacion ni reapertura en esta version. La biblioteca libre sigue disponible.
+Comprobar con cuentas ficticias: inicio repetido no duplica, entrega repetida se rechaza, limite se cumple, estudiante ajeno y docente ajeno no acceden, vencimiento impide entregar. No usar migrate:fresh sobre datos reales.

@@ -1,0 +1,135 @@
+{
+  "structures": [
+    [
+      "Área tegmental ventral (ATV)",
+      "Contiene neuronas dopaminérgicas y de otros tipos; proyecta al estriado ventral y a regiones corticales."
+    ],
+    [
+      "Núcleo accumbens",
+      "Integra señales motivacionales y participa en la selección de acciones."
+    ],
+    [
+      "Corteza prefrontal",
+      "Participa en valoración, planificación y control de acciones."
+    ],
+    [
+      "Vía mesolímbica",
+      "Proyecciones desde el mesencéfalo hacia estructuras límbicas, incluido el estriado ventral."
+    ],
+    [
+      "Vía mesocortical",
+      "Proyecciones mesencefálicas hacia regiones corticales, incluida la prefrontal."
+    ],
+    [
+      "Amígdala",
+      "Participa en asociaciones de relevancia afectiva."
+    ],
+    [
+      "Hipocampo",
+      "Contribuye al contexto y memoria episódica."
+    ],
+    [
+      "Receptores dopaminérgicos",
+      "Familias D1 y D2 modulan señalización celular; sus efectos dependen del circuito."
+    ]
+  ],
+  "units": [
+    [
+      "Motivación",
+      "Distinguir iniciar, sostener y orientar acciones."
+    ],
+    [
+      "Recompensa",
+      "Distinguir valor esperado, resultado y placer."
+    ],
+    [
+      "Circuitos",
+      "Las vías mesocortical y mesolímbica no forman una cadena única."
+    ],
+    [
+      "Error de predicción",
+      "Diferencia entre resultado recibido y esperado."
+    ],
+    [
+      "Aprendizaje",
+      "La actualización de expectativas puede representarse mediante una regla matemática."
+    ],
+    [
+      "Educación",
+      "Ofrecer metas claras, autonomía y retroalimentación informativa; no inferir dopamina de conducta."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "¿Qué expresa el error de predicción?",
+      "options": [
+        "Resultado menos expectativa",
+        "Concentración de dopamina",
+        "Placer absoluto"
+      ],
+      "correct": 0,
+      "why": "Es una diferencia matemática."
+    },
+    {
+      "q": "¿Qué estructura contiene neuronas que proyectan al accumbens?",
+      "options": [
+        "Retina",
+        "ATV",
+        "Médula espinal"
+      ],
+      "correct": 1,
+      "why": "La ATV contribuye a proyecciones mesolímbicas."
+    },
+    {
+      "q": "¿Qué implica un error negativo?",
+      "options": [
+        "Resultado inferior al esperado",
+        "Ausencia de aprendizaje",
+        "Daño cerebral"
+      ],
+      "correct": 0,
+      "why": "No es una medida clínica."
+    },
+    {
+      "q": "¿Dopamina equivale a placer?",
+      "options": [
+        "Siempre",
+        "No",
+        "Solo en estudiantes"
+      ],
+      "correct": 1,
+      "why": "Motivación y placer son distinguibles."
+    },
+    {
+      "q": "¿Qué cambia alfa?",
+      "options": [
+        "Velocidad de actualización del modelo",
+        "Coeficiente intelectual",
+        "Concentración hormonal"
+      ],
+      "correct": 0,
+      "why": "Es un parámetro hipotético."
+    },
+    {
+      "q": "¿Qué estrategia educativa es razonable?",
+      "options": [
+        "Medir dopamina por notas",
+        "Retroalimentación informativa",
+        "Clasificar estudiantes por circuitos"
+      ],
+      "correct": 1,
+      "why": "No se infieren estados neuroquímicos de notas."
+    }
+  ],
+  "references": [
+    [
+      "Schultz (2016). Dopamine reward prediction error coding.",
+      "https://pubmed.ncbi.nlm.nih.gov/27069377/"
+    ],
+    [
+      "Berridge y Robinson (2016). Liking, wanting, and incentive-sensitization theory.",
+      "https://pubmed.ncbi.nlm.nih.gov/27977239/"
+    ]
+  ],
+  "sha256": "1815036ac4cf268818088542bb4508d36ea3c10c33920eb28cec4c918c48f050"
+}

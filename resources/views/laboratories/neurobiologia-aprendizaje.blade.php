@@ -1,0 +1,17 @@
+@extends('layouts.app')
+@section('title','Neurobiología del aprendizaje')
+@push('styles')
+<link rel="stylesheet" href="{{ asset('neurolab/images/39/learn.css') }}">
+@endpush
+@section('content')
+@php($data = json_decode(file_get_contents(public_path('neurolab/images/39/catalog.json')), true, 512, JSON_THROW_ON_ERROR))
+<article id="learn39"><a href="{{ route('labs.index') }}">← Biblioteca científica</a><header><p>ED-01 · NEUROEDUCACIÓN · 50 MIN</p><h1>Neurobiología del aprendizaje</h1><p>Relacione mecanismos neurobiológicos y estrategias pedagógicas sin confundir niveles de evidencia.</p></header>
+<section><h2>01 · Bases celulares</h2><a href="{{ asset('neurolab/images/39/sinapsis.webp') }}" target="_blank" rel="noopener"><img src="{{ asset('neurolab/images/39/sinapsis.webp') }}" alt="Ilustración conceptual de terminal presináptica, vesículas, hendidura y receptores AMPA y NMDA"></a><p>Ilustración generada por IA, no a escala, pendiente de revisión especializada. No constituye evidencia microscópica.</p>@foreach($data['structures'] as $s)<details><summary>{{ $s[0] }}</summary><p>{{ $s[1] }}</p></details>@endforeach</section>
+<section><h2>02 · Unidades de aprendizaje</h2>@foreach($data['units'] as $i=>$u)<details><summary>{{ $i+1 }}. {{ $u[0] }}</summary><p>{{ $u[1] }}</p></details>@endforeach</section>
+<section><h2>03 · Planificador de práctica distribuida</h2><p>Compare el mismo tiempo total de estudio en una sesión o en varias. Es un planificador, no un modelo predictivo de memoria.</p><label for="learn-total">Minutos totales (10–240)</label><input id="learn-total" type="number" min="10" max="240" value="60"><label for="learn-count">Sesiones (1–8)</label><input id="learn-count" type="number" min="1" max="8" value="4"><label for="learn-gap">Intervalo en días (1–30)</label><input id="learn-gap" type="number" min="1" max="30" value="2"><button type="button" id="learn-run">Comparar planes</button><p id="learn-result" aria-live="polite"></p><table><thead><tr><th>Sesión</th><th>Día relativo</th><th>Minutos</th></tr></thead><tbody id="learn-table"></tbody></table><p>Propuesta: dedique parte de cada sesión a recuperar información sin consultar, revise los errores y aplique el concepto a un ejemplo nuevo. Compare el recuerdo en una evaluación posterior común; no confunda tiempo de estudio con eficacia.</p></section>
+<section><h2>04 · Autoevaluación</h2><form id="learn-quiz">@foreach($data['quiz'] as $i=>$q)<fieldset data-correct="{{ $q['correct'] }}" data-explanation="{{ $q['why'] }}"><legend>{{ $i+1 }}. {{ $q['q'] }}</legend>@foreach($q['options'] as $j=>$o)<label><input type="radio" name="learnq{{ $i }}" value="{{ $j }}" required> {{ $o }}</label>@endforeach<output aria-live="polite"></output></fieldset>@endforeach<button type="submit">Comprobar respuestas</button><p id="learn-answer" aria-live="polite"></p></form><p>Evaluación formativa local; no registra calificaciones institucionales.</p></section>
+<section><h2>05 · Referencias</h2><p><a href="https://doi.org/10.1177/1529100612453266">Dunlosky et al. (2013). Improving Students’ Learning With Effective Learning Techniques.</a></p><p><a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x">Roediger y Karpicke (2006). Test-Enhanced Learning.</a></p><p><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons">OpenStax. Communication Between Neurons.</a></p></section></article>
+@endsection
+@push('scripts')
+<script defer src="{{ asset('neurolab/images/39/learn.js') }}"></script>
+@endpush

@@ -1,0 +1,79 @@
+{
+  "code": "ED-03",
+  "title": "Neurociencias de la escritura",
+  "slug": "neurociencias-escritura",
+  "parts": [
+    [
+      "Regiones frontales superiores izquierdas",
+      "Participan en la preparación de secuencias grafomotoras."
+    ],
+    [
+      "Corteza parietal superior",
+      "Integra información espacial y sensoriomotora para la escritura."
+    ],
+    [
+      "Corteza motora primaria",
+      "Participa en la ejecución de movimientos voluntarios."
+    ],
+    [
+      "Cerebelo",
+      "Contribuye a coordinación y ajuste de movimientos."
+    ],
+    [
+      "Redes temporales y frontales del lenguaje",
+      "Contribuyen a procesos léxicos y ortográficos."
+    ]
+  ],
+  "steps": [
+    "Planificación textual",
+    "Selección lingüística",
+    "Programación grafomotora",
+    "Revisión y retroalimentación"
+  ],
+  "quiz": [
+    [
+      "¿Qué acción corresponde a la planificación?",
+      [
+        "Definir propósito y destinatario",
+        "Contar letras al azar",
+        "Ignorar el tema"
+      ],
+      0,
+      "La planificación orienta la producción textual."
+    ],
+    [
+      "¿Qué proceso ayuda a corregir una letra mal trazada?",
+      [
+        "Retroalimentación visual y motora",
+        "Solo memoria semántica",
+        "Ningún proceso"
+      ],
+      0,
+      "La escritura manual usa información sensoriomotora."
+    ],
+    [
+      "¿Qué revisión mejora la cohesión?",
+      [
+        "Eliminar todos los conectores",
+        "Comprobar relaciones entre ideas",
+        "Cambiar el tamaño de la letra"
+      ],
+      1,
+      "La cohesión depende de conexiones lingüísticas."
+    ],
+    [
+      "¿La escritura se reduce a una región cerebral?",
+      [
+        "Sí",
+        "No"
+      ],
+      1,
+      "Intervienen redes lingüísticas y motoras."
+    ]
+  ],
+  "reference": "https://pubmed.ncbi.nlm.nih.gov/23831432/",
+  "note": "Recurso complementario reutilizado de funciones cognitivas superiores (módulo 43); no identifica específicamente las redes de esta habilidad. La lámina exclusiva está pendiente.",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "5d98206dd470163dee18053578aeea9f20e0082270b5db1fc439ac4a13dbe9a6"
+}

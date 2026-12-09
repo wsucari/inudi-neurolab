@@ -1,0 +1,79 @@
+{
+  "code": "ED-05",
+  "title": "Aprendizaje autorregulado",
+  "slug": "aprendizaje-autorregulado",
+  "parts": [
+    [
+      "Redes frontoparietales",
+      "Participan en control cognitivo y mantenimiento de metas, sin equivaler a una fase exclusiva."
+    ],
+    [
+      "Hipocampo",
+      "Contribuye a formación y recuperación de recuerdos."
+    ],
+    [
+      "Redes de valoración",
+      "Participan en motivación y selección de acciones."
+    ],
+    [
+      "Planificación",
+      "Define metas, criterios y estrategias antes de actuar."
+    ],
+    [
+      "Monitoreo y reflexión",
+      "Comprueba progreso y ajusta estrategias durante y después de la tarea."
+    ]
+  ],
+  "steps": [
+    "Planificación",
+    "Ejecución y monitoreo",
+    "Autoevaluación",
+    "Ajuste de estrategias"
+  ],
+  "quiz": [
+    [
+      "¿Cuál es una meta verificable?",
+      [
+        "Estudiar algo",
+        "Resolver cinco ejercicios y justificar sus respuestas",
+        "Ser mejor"
+      ],
+      1,
+      "La meta verificable define un producto observable."
+    ],
+    [
+      "¿Qué acción corresponde al monitoreo?",
+      [
+        "Comprobar si comprendí lo leído",
+        "Evitar verificar resultados",
+        "Abandonar siempre"
+      ],
+      0,
+      "El monitoreo permite ajustar el proceso."
+    ],
+    [
+      "Si una estrategia falla, ¿qué conviene hacer?",
+      [
+        "Repetirla sin cambios",
+        "Examinar el error y ajustar la estrategia",
+        "Ignorar la evidencia"
+      ],
+      1,
+      "La reflexión orienta el siguiente ciclo."
+    ],
+    [
+      "¿Autorregulación equivale a estudiar solo?",
+      [
+        "Sí",
+        "No"
+      ],
+      1,
+      "Incluye búsqueda de ayuda y regulación del contexto."
+    ]
+  ],
+  "reference": "https://doi.org/10.3389/fpsyg.2017.00422",
+  "note": "Recurso complementario reutilizado de neuroeducación inclusiva (módulo 44); representa el contexto educativo, no una anatomía de la autorregulación. La lámina exclusiva está pendiente.",
+  "width": 1672,
+  "height": 941,
+  "sha256": "efa1c2ce1026a987ad5c2a3ecdc5cc7231cf839b69acfdae8c13709ceb9e6383"
+}

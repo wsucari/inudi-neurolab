@@ -1,0 +1,13 @@
+INUDI NeuroLab - Módulo 05
+Copiar las carpetas del ZIP a la raíz del proyecto. No reemplaza archivos previos.
+Agregar una sola vez a routes/web.php (dentro del PHP):
+require __DIR__.'/neurolab-library.php';
+Agregar dentro de @auth en layouts/app.blade.php:
+@if(Route::has('labs.index'))
+    <a href="{{ route('labs.index') }}">Biblioteca científica</a>
+@endif
+Ejecutar php artisan optimize:clear; php artisan view:cache; php artisan route:list --path=laboratorios
+No necesita migraciones ni npm build. Catálogo versionado en config/neurolab_labs.php.
+Actividad inicial disponible: neurona esquemática 2D. 12 actividades planificadas sin acceso directo.
+No guarda notas ni resultados; asignación a aulas y atlas 3D son módulos futuros.
+Pruebas Laravel incluidas: ejecutar exclusivamente con una base SQLite en memoria; verificar phpunit.xml antes.

@@ -1,0 +1,190 @@
+{
+  "memoria": {
+    "title": "NC-02 · Memoria",
+    "parts": [
+      [
+        "Hipocampo",
+        "Participa en la formación y recuperación de recuerdos episódicos y contextuales."
+      ],
+      [
+        "Corteza prefrontal",
+        "Contribuye al control estratégico de la codificación y recuperación."
+      ],
+      [
+        "Corteza parietal",
+        "Participa en la atención a información recuperada y memoria de trabajo."
+      ],
+      [
+        "Amígdala",
+        "Modula el recuerdo de experiencias emocionalmente relevantes."
+      ],
+      [
+        "Consolidación",
+        "Estabilización y reorganización de recuerdos a través de procesos celulares y de sistemas."
+      ]
+    ],
+    "source": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2023.1217093/full",
+    "activity": "Compare la evocación inmediata y diferida; no infiera actividad cerebral de sus puntuaciones.",
+    "image": true
+  },
+  "atencion": {
+    "title": "NC-01 · Atención",
+    "parts": [
+      [
+        "Corteza parietal posterior",
+        "Participa en la orientación y selección espacial."
+      ],
+      [
+        "Campos oculares frontales",
+        "Contribuyen al control voluntario de la orientación visual."
+      ],
+      [
+        "Tálamo",
+        "Participa en la regulación de la transmisión sensorial y del estado de alerta."
+      ],
+      [
+        "Red dorsal de atención",
+        "Contribuye a seleccionar información según metas."
+      ],
+      [
+        "Red ventral de atención",
+        "Participa en la reorientación hacia estímulos relevantes."
+      ]
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616903/",
+    "activity": "Compare los tiempos de respuesta y errores de las condiciones Stroop.",
+    "image": true
+  },
+  "lenguaje": {
+    "title": "NC-03 · Lenguaje",
+    "parts": [
+      [
+        "Corteza temporal superior",
+        "Participa en el procesamiento auditivo del habla."
+      ],
+      [
+        "Giro frontal inferior",
+        "Contribuye a operaciones lingüísticas y control de la producción."
+      ],
+      [
+        "Red dorsal",
+        "Contribuye al acoplamiento entre sonidos del habla y articulación."
+      ],
+      [
+        "Red ventral",
+        "Contribuye a relacionar señales del habla con significado."
+      ],
+      [
+        "Área de Broca",
+        "Regiones del giro frontal inferior que contribuyen a operaciones lingüísticas; no son un centro exclusivo de producción."
+      ],
+      [
+        "Área de Wernicke",
+        "Denominación histórica de regiones temporales posteriores relacionadas con el lenguaje; la comprensión depende de redes distribuidas."
+      ],
+      [
+        "Fascículo arqueado",
+        "Conecta regiones frontales y temporoparietales; contribuye al procesamiento fonológico y la articulación."
+      ],
+      [
+        "Corteza auditiva",
+        "Procesa propiedades acústicas de los sonidos."
+      ],
+      [
+        "Cuerpo calloso",
+        "Comunicación interhemisférica."
+      ]
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK10900/",
+    "activity": "Diferencie comprensión y producción; no suponga centros exclusivos.",
+    "image": true
+  },
+  "emociones": {
+    "title": "NE-01 · Emociones",
+    "parts": [
+      [
+        "Amígdala",
+        "Participa en la valoración de relevancia y aprendizaje emocional."
+      ],
+      [
+        "Ínsula",
+        "Participa en la representación de estados corporales."
+      ],
+      [
+        "Corteza prefrontal",
+        "Contribuye a la regulación y valoración contextual."
+      ],
+      [
+        "Hipocampo",
+        "Aporta información contextual y episódica."
+      ],
+      [
+        "Corteza cingulada anterior",
+        "Participa en monitoreo, valoración y regulación de respuestas."
+      ],
+      [
+        "Tálamo",
+        "Contribuye a la transmisión e integración de señales."
+      ],
+      [
+        "Cuerpo calloso",
+        "Comunicación interhemisférica."
+      ],
+      [
+        "Hipotálamo",
+        "Coordina respuestas autónomas y endocrinas relacionadas con estados emocionales."
+      ]
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC123276/",
+    "activity": "Compare valoraciones de escenarios sin inferir un diagnóstico emocional.",
+    "image": true
+  },
+  "ejecutivas": {
+    "title": "NC-04 · Funciones ejecutivas",
+    "parts": [
+      [
+        "Corteza prefrontal lateral",
+        "Participa en el mantenimiento de metas y control cognitivo."
+      ],
+      [
+        "Corteza parietal posterior",
+        "Contribuye a la selección y manipulación de información."
+      ],
+      [
+        "Corteza cingulada anterior",
+        "Participa en el monitoreo del desempeño y control."
+      ],
+      [
+        "Red frontoparietal",
+        "Coordina procesos de control de manera flexible."
+      ],
+      [
+        "Memoria de trabajo",
+        "Mantiene y manipula temporalmente información relevante."
+      ],
+      [
+        "Corteza orbitofrontal",
+        "Contribuye a la valoración de resultados y actualización de decisiones."
+      ],
+      [
+        "Ganglios basales",
+        "Participan en selección de acciones y circuitos de control."
+      ],
+      [
+        "Tálamo",
+        "Participa en circuitos cortico-subcorticales."
+      ],
+      [
+        "Cuerpo calloso",
+        "Facilita comunicación interhemisférica."
+      ],
+      [
+        "Hipocampo",
+        "Aporta información contextual y episódica; no es el centro de la memoria de trabajo."
+      ]
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616903/",
+    "activity": "Compare precisión y latencia en tareas N-back o Flanker; no son pruebas clínicas.",
+    "image": true
+  }
+}

@@ -1,0 +1,2 @@
+<?php
+$d=dirname(__DIR__,2).'/public/neurolab/images/41/';$j=json_decode(file_get_contents($d.'catalog.json'),true,512,JSON_THROW_ON_ERROR);$n=0;function ck($v){global $n;if(!$v)throw new RuntimeException('Fallo '.($n+1));$n++;}ck(hash_file('sha256',$d.'estres.webp')===$j['sha256']);$s=getimagesize($d.'estres.webp');ck($s[2]===IMAGETYPE_WEBP);ck($s[0]===1536&&$s[1]===1024);ck(count($j['units'])===8);ck(count($j['structures'])===8);ck(count($j['quiz'])===6);foreach($j['quiz'] as $q)ck(isset($q['options'][$q['correct']]));echo "$n comprobaciones correctas.\n";

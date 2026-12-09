@@ -1,0 +1,1 @@
+Modulo 42. Requiere biblioteca 34. Promueve NE-03 desde emociones a laboratorio independiente; no elimina el laboratorio emociones ni sus asignaciones. Imagen IA no validada. Modelo didactico, no clinico. Ejecutar pruebas e instalador desde raiz Laravel. Sin migraciones ni Vite.

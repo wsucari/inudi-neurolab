@@ -1,0 +1,2 @@
+<?php
+$root=dirname(__DIR__,2);$n=0;foreach([48,49,50] as $m){$dir="$root/public/neurolab/images/$m";$d=json_decode(file_get_contents("$dir/catalog.json"),true,512,JSON_THROW_ON_ERROR);foreach([hash_file('sha256',"$dir/lamina.webp")===$d['sha256'],array_slice(getimagesize("$dir/lamina.webp"),0,2)===$d['dimensions'],count($d['parts'])>=5,count($d['quiz'])===3,is_file("$root/resources/views/laboratories/{$d['slug']}.blade.php")] as $ok){if(!$ok)throw new RuntimeException("Fallo $m");$n++;}}echo "$n comprobaciones de recursos correctas.\n";

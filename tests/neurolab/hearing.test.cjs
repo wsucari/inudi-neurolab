@@ -1,0 +1,2 @@
+const assert=require('node:assert/strict');const m=require('../../public/neurolab/hearing.js');
+const tests=[()=>assert.equal(m.frequency(0),100),()=>assert.equal(m.frequency(100),8000),()=>assert.equal(m.place(8000),0),()=>assert.equal(m.place(100),1),()=>assert.ok(m.place(200)>m.place(2000)),()=>assert.ok(Math.abs(m.wave(100,1,.0025)-1)<1e-10),()=>assert.equal(m.wave(100,0,.003),0),()=>assert.ok(m.envelope(.5,.5,.8)>m.envelope(.8,.5,.8))];tests.forEach(t=>t());console.log(tests.length+' pruebas del modelo auditivo: correctas.');

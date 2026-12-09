@@ -1,0 +1,17 @@
+{
+  "lenguaje": {
+    "sha256": "326788ec081883943a2baf4df6685aa7e0eea218a17214e75816d7de67a074e8",
+    "width": 1536,
+    "height": 1024
+  },
+  "emociones": {
+    "sha256": "16f67a1dc0e071ad5fbf000c12da752548beaee951f6b1d763eb5fd146654667",
+    "width": 1536,
+    "height": 1024
+  },
+  "ejecutivas": {
+    "sha256": "1ba1922c588078ae870075414f44e0cc3cfc85857c48e06bbc6c8635c4da4316",
+    "width": 1536,
+    "height": 1024
+  }
+}

@@ -1,0 +1,4 @@
+INUDI NeuroLab - Módulo 16. Funciones ejecutivas
+Requiere módulo 15. Respaldar config/neurolab_labs.php y app/Http/Controllers/Laboratory/LibraryController.php antes de extraer en la raíz. No requiere migraciones ni Vite.
+Ejecutar php artisan optimize:clear, php artisan view:cache y node tests/neurolab/executive.test.cjs.
+Ruta: /laboratorios/ejecutivas. Datos temporales; exportar CSV antes de salir. Las sesiones en curso o interrumpidas deben separarse de las completas. No son instrumentos estandarizados. Las latencias son aproximadas; las omisiones tienen latencia vacía. Hanoi registra movimientos legales e inválidos; no mide latencia por movimiento. N-back presenta N estímulos iniciales sin puntuación. Cambio de reglas incluye un ensayo inicial separado. No se incorporan puntuaciones clínicas ni persistencia institucional.

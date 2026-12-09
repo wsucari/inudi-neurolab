@@ -1,0 +1,55 @@
+{
+  "number": "54",
+  "code": "NS-06",
+  "slug": "sistema-vestibular",
+  "title": "Sistema vestibular",
+  "parts": [
+    [
+      "Conductos semicirculares",
+      "Detectan movimientos de rotación mediante desplazamiento relativo de endolinfa."
+    ],
+    [
+      "Ampollas",
+      "Contienen crestas ampulares y células ciliadas."
+    ],
+    [
+      "Utrículo",
+      "Detecta aceleración lineal e inclinación respecto a gravedad."
+    ],
+    [
+      "Sáculo",
+      "Detecta aceleración lineal, con sensibilidad predominante vertical en posición erguida."
+    ],
+    [
+      "Nervio vestibular",
+      "Conduce información hacia núcleos vestibulares y cerebelo."
+    ]
+  ],
+  "note": "Los conductos responden dinámicamente a la rotación; los órganos otolíticos detectan aceleración gravito-inercial y no distinguen por sí solos inclinación de traslación.",
+  "quiz": [
+    [
+      "¿Qué detectan los conductos?",
+      "Rotación",
+      "Sabor",
+      "Rotación"
+    ],
+    [
+      "¿Qué órganos detectan aceleración lineal?",
+      "Utrículo y sáculo",
+      "Cóclea",
+      "Utrículo y sáculo"
+    ],
+    [
+      "¿El equilibrio depende solo del vestíbulo?",
+      "Sí",
+      "No",
+      "No"
+    ]
+  ],
+  "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+  "sha256": "250b8caf542291f5bbd3e652a774c6bf8b1db95729ac826445e7c962a3871534",
+  "dimensions": [
+    736,
+    512
+  ]
+}

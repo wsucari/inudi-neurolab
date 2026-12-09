@@ -1,0 +1,5 @@
+INUDI NeuroLab - Módulo 17. Neuroplasticidad.
+Requiere módulo 16 instalado. Respaldar config/neurolab_labs.php y app/Http/Controllers/Laboratory/LibraryController.php antes de extraer. Si ha personalizado esos archivos, fusionar los cambios en lugar de sobrescribirlos.
+Ejecutar php artisan optimize:clear; php artisan view:cache; node tests/neurolab/plasticity.test.cjs.
+Abrir /laboratorios/plasticidad con cuenta activa. No requiere migraciones ni Vite.
+Los parámetros son adimensionales y los pasos no son tiempo real. La regla de eficacia aproxima un objetivo fijo según protocolo elegido; la regla hebbiana es limitada y no representa todas las formas de plasticidad. Cambiar parámetros hebbianos reinicia el peso para mantener trazabilidad. Los escenarios exportados son datos sintéticos, no registros de participantes. Las pruebas verifican funciones matemáticas, no validación científica ni interfaz en navegador.

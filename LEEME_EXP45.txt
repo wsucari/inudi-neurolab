@@ -1,0 +1,10 @@
+INUDI NeuroLab 45.0 - Experimentacion avanzada
+Requiere Laravel existente y catalogo 34. No requiere modulo 44.
+Ejecute pruebas PHP y Node, luego integrar-exp45.php, optimize:clear y view:cache.
+EX-06 apunta al nuevo laboratorio; ejecutivas y reaccion permanecen intactos.
+Los datos permanecen en memoria del navegador hasta exportar CSV. No se guardan
+ni se vinculan a cuentas. Exporte antes de cerrar. Practica local con teclado.
+No es un instrumento validado. No hay calibracion fisica ni inferencia estadistica.
+La semilla reproduce el protocolo, no las respuestas. AB/BA se asigna manualmente.
+La tarea utiliza flechas simples deliberadamente: no agregar fondos, animaciones ni
+ilustraciones al area de estimulos. Referencia DOI 10.7717/peerj.9414.

@@ -1,0 +1,6 @@
+// Modelos didacticos, sin datos clinicos.
+(function(g){const range=(v,a,b)=>{if(!Number.isFinite(v)||v<a||v>b)throw new RangeError('Parametro invalido');return v};
+function conduction(distance,v1,v2){range(distance,.01,2);range(v1,.5,120);range(v2,.5,120);return [v1,v2].map(v=>({velocity:v,time:1000*distance/v}))}
+function summation(e,i,gap){range(e,0,8);range(i,0,8);range(gap,1,30);if(!Number.isInteger(e)||!Number.isInteger(i))throw new RangeError('Entradas enteras');return Array.from({length:201},(_,t)=>({t,v:-70+Array.from({length:e},(_,j)=>t>=j*gap?5*Math.exp(-(t-j*gap)/20):0).reduce((a,b)=>a+b,0)-Array.from({length:i},(_,j)=>t>=j*gap?3*Math.exp(-(t-j*gap)/20):0).reduce((a,b)=>a+b,0)}))}
+function eeg(f,a,b){range(f,1,45);range(a,0,60);range(b,0,30);const n=512,fs=256;const samples=Array.from({length:n},(_,i)=>({t:i/fs,v:a*Math.sin(2*Math.PI*f*i/fs)+b*Math.sin(2*Math.PI*6*i/fs)}));const spectrum=Array.from({length:101},(_,k)=>{let re=0,im=0;for(let i=0;i<n;i++){re+=samples[i].v*Math.cos(2*Math.PI*k*i/n);im-=samples[i].v*Math.sin(2*Math.PI*k*i/n)}return {f:k*fs/n,p:(re*re+im*im)/(n*n)*(k===0?1:2)}});return {samples,spectrum}}
+const api={conduction,summation,eeg};if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.NF4850=api;})(typeof globalThis!=='undefined'?globalThis:this);

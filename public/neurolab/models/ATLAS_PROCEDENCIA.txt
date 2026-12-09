@@ -1,0 +1,9 @@
+Modelo previsto: brain-atlas.glb, proyecto StarKnightt/brain-explorer.
+Fuente: https://github.com/StarKnightt/brain-explorer/blob/master/public/models/brain-atlas.glb
+Procedencia: https://github.com/StarKnightt/brain-explorer/blob/master/public/models/brain-atlas.provenance.json
+Avisos: https://github.com/StarKnightt/brain-explorer/blob/master/THIRD_PARTY_NOTICES.md
+Datos: OpenNeuro ds006128 v1.0.11, sub-01. DOI 10.18112/openneuro.ds006128.v1.0.11. CC0 1.0 segun el proyecto fuente: https://creativecommons.org/publicdomain/zero/1.0/
+SHA-256 publicado: ce761741d866e32d7a5b7638f4cacd5ec03e2b582e72c8218aba483ac28125e8
+Tamano publicado: 10692408 bytes.
+No se incluye el binario en este ZIP. El instalador descarga y verifica la version indicada.
+No se han verificado localmente las mallas reales ni su exactitud anatomica. Fichas pendientes de revision experta.

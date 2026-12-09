@@ -1,0 +1,1 @@
+Modulo 36.6. Ilustracion local IA, composicion conceptual no tractografia. Cinco paneles de fichas, imagen compartida solo memoria y atencion. Ejecutar php tests/neurolab/visual366-test.php y php tools/neurolab/integrar-visual366.php. Sin migraciones. Revisar visualmente en Laravel.

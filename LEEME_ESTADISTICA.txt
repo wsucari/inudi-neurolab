@@ -1,0 +1,9 @@
+INUDI NeuroLab - Modulo 28: estadistica cientifica
+Requiere modulo 27 migrado. Sin tablas nuevas ni dependencias.
+Extraer en raiz Laravel. Agregar una sola vez a routes/web.php:
+require __DIR__.'/neurolab-research-stats.php';
+Agregar el enlace indicado en la respuesta al menu docente de layouts/app.blade.php.
+Ejecutar optimize:clear, view:cache, route:list --path=teacher/estadistica y php tests/neurolab/research-stats-test.php.
+Acceso: /teacher/estadistica. Solo protocolos activos/cerrados propios.
+Analisis de pares completos por grupo, sin imputacion, excluye retirados. t relacionada, Cohen dz, Welch sobre cambios para exactamente dos grupos, Pearson bilateral, Spearman descriptivo con rangos medios. No seleccion automatica, normalidad, Wilcoxon, intervalos, correccion multiple, ANCOVA ni graficos. Supuestos deben verificarse externamente. Resultados activos son preliminares. CSV delimitado por punto y coma, incluye faltantes vacios y codigos seudonimos; excluye retirados. No difundir sin autorizacion.
+Las pruebas puras no sustituyen pruebas Laravel de autorizacion, consultas y Blade. Probar con datos ficticios antes de utilizar datos reales. No se modifica ninguna tabla ni archivo previo.

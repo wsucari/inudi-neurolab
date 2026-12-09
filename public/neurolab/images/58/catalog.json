@@ -1,0 +1,52 @@
+{
+  "code": "NE-08",
+  "title": "Emoción y consolidación de la memoria",
+  "slug": "emocion-memoria",
+  "parts": [
+    [
+      "Amígdala",
+      "Modula la consolidación de recuerdos emocionalmente relevantes."
+    ],
+    [
+      "Hipocampo",
+      "Participa en memoria episódica y representación contextual."
+    ],
+    [
+      "Corteza prefrontal",
+      "Participa en recuperación, valoración y regulación emocional."
+    ],
+    [
+      "Neocorteza",
+      "Contribuye a redes de almacenamiento y recuperación de información."
+    ],
+    [
+      "Locus coeruleus",
+      "Modula atención y memoria mediante señalización noradrenérgica."
+    ]
+  ],
+  "quiz": [
+    [
+      "¿La emoción garantiza recuerdo exacto?",
+      "No",
+      "Sí",
+      "No"
+    ],
+    [
+      "¿Qué región participa en memoria episódica?",
+      "Hipocampo",
+      "Médula espinal exclusivamente",
+      "Hipocampo"
+    ],
+    [
+      "¿El modelo predice recuerdos reales?",
+      "No",
+      "Sí",
+      "No"
+    ]
+  ],
+  "reference": "https://openstax.org/books/psychology-2e/pages/8-2-parts-of-the-brain-involved-with-memory",
+  "note": "Lámina complementaria reutilizada del módulo 36.6.1: redes emocionales. La emoción puede favorecer ciertos recuerdos y perjudicar otros; intensidad y exactitud no son equivalentes.",
+  "sha256": "16f67a1dc0e071ad5fbf000c12da752548beaee951f6b1d763eb5fd146654667",
+  "width": 1536,
+  "height": 1024
+}

@@ -1,0 +1,22 @@
+INUDI NeuroLab - Modulo 19: Asignaciones de laboratorios
+
+Requisitos: Laravel 12, modulos academico y biblioteca instalados.
+1. Respaldar database/database.sqlite con el servidor detenido.
+2. Extraer el ZIP en la raiz del proyecto. No reemplaza archivos de modulos anteriores.
+3. Agregar una sola vez al final de routes/web.php:
+   require __DIR__.'/neurolab-assignments.php';
+4. Ejecutar php artisan optimize:clear, php artisan migrate y php artisan view:cache.
+5. Verificar php artisan route:list --path=asignaciones (5 rutas).
+6. Docente: /teacher/asignaciones. Estudiante: /student/asignaciones.
+7. Agregar enlaces al menu por rol, segun instrucciones de entrega.
+
+La biblioteca general sigue disponible para exploracion libre. Abrir una asignacion
+verifica matricula, aula activa, fechas y publicacion, pero no registra intentos.
+Los limites de intentos y puntaje son metadatos para el modulo siguiente.
+No se incluyen notas, entregas, edicion ni almacenamiento de resultados.
+Las fechas usan la zona horaria de la aplicacion.
+
+Pruebas: tests/Feature/Neurolab/AssignmentTest.php. Antes de ejecutar, verificar
+que phpunit.xml establece APP_ENV=testing, DB_CONNECTION=sqlite y DB_DATABASE=:memory:.
+Nunca ejecutar RefreshDatabase sobre la base de trabajo. Las pruebas de integracion
+no han sido ejecutadas en el entorno de generacion (no dispone del proyecto Laravel).

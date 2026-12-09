@@ -1,0 +1,86 @@
+{
+  "image": {
+    "file": "calloso.webp",
+    "sha256": "7f2399ff8569e4df520fc3365f5c421ad761337c13a8b158892f6621577b128f",
+    "width": 542,
+    "height": 433
+  },
+  "structures": [
+    [
+      "Hemisferio izquierdo",
+      "Participa en múltiples funciones; en muchas personas presenta especialización relativa para aspectos del lenguaje."
+    ],
+    [
+      "Hemisferio derecho",
+      "Participa en múltiples funciones; ciertas tareas de atención espacial muestran predominio derecho."
+    ],
+    [
+      "Cuerpo calloso",
+      "Comisura de sustancia blanca que facilita la comunicación interhemisférica."
+    ],
+    [
+      "Rostro (rostrum)",
+      "Porción anterior inferior del cuerpo calloso; conecta regiones frontales."
+    ],
+    [
+      "Rodilla (genu)",
+      "Porción anterior curva; contiene numerosas fibras prefrontales."
+    ],
+    [
+      "Cuerpo",
+      "Porción media; contiene fibras que conectan regiones corticales, incluidas motoras y sensitivas."
+    ],
+    [
+      "Esplenio",
+      "Porción posterior; contiene conexiones entre regiones posteriores, incluidas visuales."
+    ],
+    [
+      "Quiasma óptico",
+      "Cruzan principalmente las fibras de las hemirretinas nasales."
+    ],
+    [
+      "Corteza visual primaria",
+      "Recibe información del hemicampo visual contralateral."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "¿Qué hemisferio recibe inicialmente el hemicampo visual izquierdo?",
+      "options": [
+        "Izquierdo",
+        "Derecho",
+        "Ninguno"
+      ],
+      "correct": 1,
+      "why": "La proyección visual primaria es contralateral."
+    },
+    {
+      "q": "¿Qué estructura facilita la comunicación entre hemisferios?",
+      "options": [
+        "Cuerpo calloso",
+        "Cristalino",
+        "Cóclea"
+      ],
+      "correct": 0,
+      "why": "El cuerpo calloso es la principal comisura cerebral."
+    },
+    {
+      "q": "¿Es válido clasificar alumnos en cerebro izquierdo o derecho?",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": 1,
+      "why": "Las preferencias y capacidades no se reducen a una dominancia cerebral global."
+    },
+    {
+      "q": "¿Cruzan todas las fibras de cada nervio óptico?",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": 1,
+      "why": "El cruce es parcial; las fibras nasales cruzan y las temporales permanecen ipsilaterales."
+    }
+  ]
+}

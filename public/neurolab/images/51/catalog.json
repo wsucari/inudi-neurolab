@@ -1,0 +1,55 @@
+{
+  "number": "51",
+  "code": "NS-03",
+  "slug": "sistema-somatosensorial",
+  "title": "Sistema somatosensorial",
+  "parts": [
+    [
+      "Complejo de Merkel",
+      "Codifica presión sostenida, bordes y textura."
+    ],
+    [
+      "Corpúsculo de Meissner",
+      "Responde a cambios de contacto y vibración de baja frecuencia."
+    ],
+    [
+      "Corpúsculo de Pacini",
+      "Responde especialmente a vibraciones rápidas."
+    ],
+    [
+      "Terminaciones libres",
+      "Incluyen receptores térmicos y nociceptores."
+    ],
+    [
+      "Huso muscular",
+      "Informa sobre longitud muscular y sus cambios."
+    ]
+  ],
+  "note": "Las localizaciones y tamaños de la lámina son conceptuales. El modelo compara adaptación rápida y lenta ante un estímulo mantenido.",
+  "quiz": [
+    [
+      "¿Qué receptor responde a vibración rápida?",
+      "Pacini",
+      "Merkel",
+      "Pacini"
+    ],
+    [
+      "¿Qué detecta el huso muscular?",
+      "Longitud muscular",
+      "Luz",
+      "Longitud muscular"
+    ],
+    [
+      "¿La nocicepción equivale siempre al dolor consciente?",
+      "Sí",
+      "No",
+      "No"
+    ]
+  ],
+  "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+  "sha256": "46a0016e2ada3c2eb9447b2f2372cc0f37f30cece73fd2c5681d21490c562940",
+  "dimensions": [
+    582,
+    510
+  ]
+}

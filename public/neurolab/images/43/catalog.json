@@ -1,0 +1,123 @@
+{
+  "structures": [
+    [
+      "Corteza prefrontal lateral",
+      "Mantiene metas y reglas, participa en razonamiento y control cognitivo."
+    ],
+    [
+      "Corteza parietal posterior",
+      "Integra información y participa en atención, razonamiento y representación espacial."
+    ],
+    [
+      "Unión temporoparietal",
+      "Participa en inferencias sobre perspectivas ajenas y reorientación atencional; no es un centro único de empatía."
+    ],
+    [
+      "Corteza prefrontal medial",
+      "Participa en evaluación de estados propios y ajenos."
+    ],
+    [
+      "Corteza orbitofrontal",
+      "Participa en la valoración de resultados y opciones."
+    ],
+    [
+      "Corteza cingulada anterior",
+      "Participa en monitoreo del desempeño y ajuste del control."
+    ]
+  ],
+  "units": [
+    [
+      "Razonamiento",
+      "Distinguir inferencia válida de conclusión plausible."
+    ],
+    [
+      "Resolución de problemas",
+      "Definir metas, restricciones, alternativas y verificar resultados."
+    ],
+    [
+      "Decisiones",
+      "Comparar resultados posibles y probabilidades; el valor esperado no recoge todas las preferencias."
+    ],
+    [
+      "Metacognición",
+      "Estimar confianza antes de recibir retroalimentación y contrastarla con aciertos."
+    ],
+    [
+      "Cognición social",
+      "Distinguir observaciones de inferencias sobre otras personas; considerar explicaciones alternativas."
+    ]
+  ],
+  "quiz": [
+    [
+      "Todos los A son B. X es A. ¿Qué se deduce?",
+      [
+        "X es B",
+        "Todos los B son A",
+        "X no es B"
+      ],
+      0,
+      "La inclusión de A en B permite inferir X es B."
+    ],
+    [
+      "Si P implica Q y Q ocurre, ¿se deduce P?",
+      [
+        "Sí",
+        "No necesariamente",
+        "P es falso"
+      ],
+      1,
+      "Afirmar el consecuente no es una inferencia válida."
+    ],
+    [
+      "Una opción da 8 puntos con probabilidad 0,5 y cero en otro caso. Valor esperado:",
+      [
+        "8",
+        "2",
+        "4"
+      ],
+      2,
+      "0,5 × 8 = 4."
+    ],
+    [
+      "Un compañero no responde un mensaje. ¿Qué interpretación es más rigurosa?",
+      [
+        "Está enfadado con certeza",
+        "Puede haber varias explicaciones",
+        "No le importa nadie"
+      ],
+      1,
+      "Una observación aislada no determina intenciones."
+    ],
+    [
+      "¿Qué ayuda a monitorear el aprendizaje?",
+      [
+        "Comparar confianza con aciertos",
+        "Confundir fluidez con dominio",
+        "Evitar revisar errores"
+      ],
+      0,
+      "Contrastar confianza y desempeño ayuda a detectar desajustes."
+    ],
+    [
+      "Una tarea exige cambiar una regla. ¿Qué proceso contribuye?",
+      [
+        "Solo percepción visual",
+        "Flexibilidad cognitiva",
+        "Solo memoria episódica"
+      ],
+      1,
+      "La flexibilidad permite ajustar estrategias."
+    ]
+  ],
+  "sha256": "5d98206dd470163dee18053578aeea9f20e0082270b5db1fc439ac4a13dbe9a6",
+  "references": [
+    [
+      "Diamond (2013). Executive functions",
+      "https://doi.org/10.1146/annurev-psych-113011-143750"
+    ],
+    [
+      "Fleming (2026). Towards an integrative neuroscience of metacognition",
+      "https://doi.org/10.1038/s41583-026-01081-x"
+    ]
+  ]
+}

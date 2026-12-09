@@ -1,0 +1,1 @@
+Requiere modulo 36.6. Respaldar catalog.json, partial visual366.blade.php y test visual366-test.php antes de extraer. Las laminas son ilustraciones IA conceptuales, no tractografia ni atlas de localizacion. Revisar por especialista. No modifica simuladores. Ejecutar test y view:cache.

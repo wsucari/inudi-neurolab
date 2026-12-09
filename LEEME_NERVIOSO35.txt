@@ -1,0 +1,2 @@
+Modulo 35. Requiere modulo 34 integrado y package.json CommonJS de public/neurolab.
+Ejecutar php tools/neurolab/integrar-nervioso35.php, php artisan optimize:clear, php artisan view:cache, node tests/neurolab/nervous35.test.cjs y diagnostico local. No requiere migracion ni Vite. Se integra como un laboratorio asignable con cuatro entradas curriculares. Los esquemas son didacticos, no anatomia de diseccion. No incluye nervios craneales ni neurodesarrollo. Las pruebas verifican logica, no validez clinica ni cientifica. No almacena la autoevaluacion.

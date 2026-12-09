@@ -1,0 +1,2 @@
+INUDI NeuroLab - Modulo 09. Sinapsis y neurotransmisores
+Requiere el modulo 08 instalado. Respaldar config/neurolab_labs.php y app/Http/Controllers/Laboratory/LibraryController.php antes de extraer en la raiz del proyecto. No hay migraciones ni cambios de dependencias. Ejecutar php artisan optimize:clear y php artisan view:cache. Abrir /laboratorios/sinapsis con una cuenta activa. Prueba del modelo: node tests/neurolab/synapse.test.cjs. Modelo conceptual, no calibrado; sin persistencia de calificaciones. Referencia: OpenStax Anatomy and Physiology 2e, 12.5.

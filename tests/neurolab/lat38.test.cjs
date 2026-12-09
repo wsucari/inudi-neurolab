@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const {hemisphere}=require('../../public/neurolab/images/38/lat.js');assert.equal(hemisphere('izquierdo'),'derecho');assert.equal(hemisphere('derecho'),'izquierdo');assert.throws(()=>hemisphere('ojo'),RangeError);console.log('3 comprobaciones correctas.');

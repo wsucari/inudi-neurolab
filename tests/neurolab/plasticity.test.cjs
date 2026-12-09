@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');const {efficacy:e,hebb:h,csv}=require('../../public/neurolab/plasticity.js');
+assert.equal(e('control',1,1,20),1);
+assert.equal(e('ltp',1,1,0),1);
+assert.ok(e('ltp',1,1,20)>1);
+assert.ok(e('ltd',1,1,20)<1);
+assert.equal(e('ltp',1,0,20),1);
+assert.equal(e('ltd',0,1,20),1);
+assert.ok(e('ltp',1,1,20)<1.8);
+assert.equal(h(.2,1,0,.5),.2);
+assert.ok(h(.2,1,1,.5)>.2);
+assert.equal(h(1,1,1,1),1);
+assert.ok(csv([['hebb','coactivacion',1,.2,.5,'pre=1']]).includes('"hebb"'));
+console.log('11 comprobaciones del modelo: correctas.');

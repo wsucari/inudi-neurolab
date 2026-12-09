@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict');const m=require('../../public/neurolab/attention.js');
+const s=m.plan('stroop');assert.equal(s.length,24);assert.equal(s.filter(t=>t.word===t.target).length,12);assert.equal(s.filter(t=>t.condition==='incongruente'&&t.word!==t.target).length,12);
+const v=m.plan('search');assert.equal(v.length,24);assert.ok(v.every(t=>(t.cells.includes('T'))===(t.target==='SI')));assert.equal(v.filter(t=>t.cells.length===24).length,12);
+assert.equal(m.plan('sustain').filter(t=>t.target==='ESPERAR').length,10);assert.ok(m.plan('reaction').every(t=>t.delay>=900&&t.delay<2700));assert.equal(m.median([5,1,3,9]),4);assert.equal(m.score({target:'ESPERAR'},'SIN_RESPUESTA'),'correcto');assert.equal(m.score({target:'ESPERAR'},'RESPONDER'),'comision');assert.equal(m.score({target:'RESPONDER'},'SIN_RESPUESTA'),'omision');assert.equal(m.score({target:'RESPONDER'},'ANTICIPADA'),'anticipacion');console.log('13 comprobaciones del modelo: correctas.');

@@ -1,0 +1,137 @@
+/* Módulo 31: estilos de la estructura general, sin alterar las simulaciones. */
+.nl-header, .nl-sidebar, .nl-workspace { box-sizing: border-box; }
+.nl-header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 24px; background:#0b1728; color:#e2e8f0; border-bottom:1px solid #294056; }
+.nl-brand { display:inline-flex; align-items:center; gap:12px; color:#f1f5f9; font-weight:700; font-size:20px; text-decoration:none; line-height:1.2; }
+.nl-brand strong, .nl-mark { color:#5eead4; }
+.nl-mark { display:grid; place-items:center; width:44px; height:44px; border:1px solid #315b66; border-radius:12px; background:#102a35; flex:none; }
+.nl-brand small, .nl-user small { display:block; font-size:12px; color:#b5c5d7; font-weight:400; margin-top:4px; }
+.nl-account { display:flex; align-items:center; justify-content:flex-end; gap:14px; min-width:0; }
+.nl-account a { color:#e2e8f0; text-decoration:none; overflow-wrap:anywhere; }
+.nl-account form { margin:0; }
+.nl-user { text-align:right; }
+.nl-logout, .nl-toggle { border:1px solid #456078; background:#17283c; color:#f1f5f9; padding:10px 14px; border-radius:8px; cursor:pointer; font:inherit; white-space:nowrap; }
+.nl-shell.nl-authenticated { display:grid; grid-template-columns:250px minmax(0,1fr); align-items:start; min-height:calc(100vh - 80px); }
+.nl-shell.nl-guest { display:block; }
+.nl-sidebar { background:#0b1728; border-right:1px solid #294056; padding:18px 12px; position:sticky; top:0; max-height:100vh; max-height:100dvh; overflow:auto; }
+.nl-sidebar .nl-nav { display:block; position:static; width:auto; max-width:none; margin:0; padding:0; background:none; border:0; box-shadow:none; }
+.nl-nav-group { margin:0 0 20px; padding:0; }
+.nl-nav-group h2 { margin:0 10px 7px; font-size:11px; line-height:1.5; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#a5b7cc; }
+.nl-sidebar .nl-nav a { display:flex; align-items:center; gap:10px; color:#d5e1ef; padding:10px 12px; margin:2px 0; border-radius:8px; border:1px solid transparent; font-size:14px; line-height:1.35; text-decoration:none; white-space:normal; }
+.nl-sidebar .nl-nav a:hover { background:#17283c; color:#fff; }
+.nl-sidebar .nl-nav a[aria-current="page"] { background:#133439; border-color:#28716e; color:#8ff2df; font-weight:700; }
+.nl-dot { width:7px; height:7px; flex:none; border:1px solid currentColor; border-radius:50%; }
+.nl-nav a[aria-current="page"] .nl-dot { background:currentColor; }
+.nl-status { color:#cbd5e1; padding:8px; }
+.nl-workspace { min-width:0; width:100%; }
+.nl-authenticated .nl-workspace > .container { width:100%; box-sizing:border-box; max-width:1440px; }
+.nl-skip { position:absolute; top:8px; left:8px; z-index:10000; transform:translateY(-200%); background:#fff; color:#111; padding:12px; border-radius:6px; }
+.nl-skip:focus { transform:none; }
+.nl-header :focus-visible,.nl-sidebar :focus-visible { outline:3px solid #5eead4; outline-offset:3px; }
+.nl-toggle[hidden], .nl-sidebar[hidden] { display:none !important; }
+
+/* Opciones de respuesta: tarjetas compactas, accesibles y consistentes. */
+.nl-workspace fieldset > label:has(> input[type="radio"]),
+.nl-workspace fieldset > label:has(> input[type="checkbox"]) {
+ display:flex;
+ align-items:flex-start;
+ gap:12px;
+ width:100%;
+ box-sizing:border-box;
+ margin:8px 0;
+ padding:11px 13px;
+ border:1px solid #cbd5e1;
+ border-radius:11px;
+ background:#fff;
+ color:#1e293b;
+ font-weight:500;
+ line-height:1.4;
+ text-align:left;
+ cursor:pointer;
+ transition:border-color .16s ease, background-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+.nl-workspace fieldset > label:has(> input[type="radio"]):hover,
+.nl-workspace fieldset > label:has(> input[type="checkbox"]):hover {
+ border-color:#5eead4;
+ background:#f0fdfa;
+ transform:translateY(-1px);
+}
+.nl-workspace fieldset > label:has(> input[type="radio"]:checked),
+.nl-workspace fieldset > label:has(> input[type="checkbox"]:checked) {
+ border-color:#0f766e;
+ background:#ecfdf5;
+ color:#134e4a;
+ box-shadow:0 0 0 2px rgba(13,148,136,.14);
+}
+.nl-workspace fieldset > label > input[type="radio"],
+.nl-workspace fieldset > label > input[type="checkbox"] {
+ appearance:none;
+ display:grid;
+ place-content:center;
+ flex:0 0 19px;
+ width:19px;
+ height:19px;
+ margin:1px 0 0;
+ border:2px solid #64748b;
+ background:#fff;
+ cursor:pointer;
+}
+.nl-workspace fieldset > label > input[type="radio"] { border-radius:50%; }
+.nl-workspace fieldset > label > input[type="checkbox"] { border-radius:5px; }
+.nl-workspace fieldset > label > input[type="radio"]::before,
+.nl-workspace fieldset > label > input[type="checkbox"]::before {
+ content:"";
+ width:9px;
+ height:9px;
+ transform:scale(0);
+ transition:transform .12s ease-in-out;
+ background:#0f766e;
+}
+.nl-workspace fieldset > label > input[type="radio"]::before { border-radius:50%; }
+.nl-workspace fieldset > label > input[type="checkbox"]::before {
+ width:10px;
+ height:6px;
+ margin-top:-2px;
+ border:solid #fff;
+ border-width:0 0 2px 2px;
+ background:transparent;
+ transform:rotate(-45deg) scale(0);
+}
+.nl-workspace fieldset > label > input[type="radio"]:checked,
+.nl-workspace fieldset > label > input[type="checkbox"]:checked { border-color:#0f766e; }
+.nl-workspace fieldset > label > input[type="checkbox"]:checked { background:#0f766e; }
+.nl-workspace fieldset > label > input[type="radio"]:checked::before { transform:scale(1); }
+.nl-workspace fieldset > label > input[type="checkbox"]:checked::before { transform:rotate(-45deg) scale(1); }
+.nl-workspace fieldset > label > input[type="radio"]:focus-visible,
+.nl-workspace fieldset > label > input[type="checkbox"]:focus-visible {
+ outline:3px solid rgba(20,184,166,.38);
+ outline-offset:3px;
+}
+.nl-workspace fieldset > label:has(> input:disabled) { opacity:.62; cursor:not-allowed; transform:none; }
+@media (max-width:540px) {
+ .nl-workspace fieldset > label:has(> input[type="radio"]),
+ .nl-workspace fieldset > label:has(> input[type="checkbox"]) { gap:10px; margin:7px 0; padding:10px 11px; border-radius:9px; }
+}
+@media (prefers-reduced-motion:reduce) {
+ .nl-workspace fieldset > label:has(> input[type="radio"]),
+ .nl-workspace fieldset > label:has(> input[type="checkbox"]),
+ .nl-workspace fieldset > label > input::before { transition:none; }
+}
+@media (max-width: 1000px) {
+ .nl-shell.nl-authenticated { display:block; min-height:0; }
+ .nl-sidebar { position:static; max-height:none; border-right:0; border-bottom:1px solid #294056; }
+ .nl-sidebar .nl-nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; }
+ .nl-nav-group { margin:0; }
+ .nl-header { flex-wrap:wrap; padding:12px 16px; }
+}
+@media (max-width: 540px) {
+ .nl-header { gap:10px; }
+ .nl-brand { font-size:17px; }
+ .nl-account { order:3; width:100%; justify-content:space-between; }
+ .nl-user { text-align:left; font-size:13px; }
+ .nl-sidebar .nl-nav { display:block; }
+ .nl-nav-group { margin-bottom:16px; }
+}
+@media print {
+ .nl-header,.nl-sidebar,.nl-skip,.nl-workspace > footer { display:none !important; }
+ .nl-shell.nl-authenticated,.nl-shell.nl-guest,.nl-workspace { display:block !important; width:auto !important; min-height:0 !important; max-width:none !important; }
+}

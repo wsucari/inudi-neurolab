@@ -1,0 +1,76 @@
+Unknown|Sin clasificación|Otros
+G_and_S_frontomargin|Giro y surco frontomarginales|Frontal
+G_and_S_occipital_inf|Giro y surco occipitales inferiores|Occipital
+G_and_S_paracentral|Lobulillo y surco paracentrales|Medial
+G_and_S_subcentral|Giro y surcos subcentrales|Frontal
+G_and_S_transv_frontopol|Giros y surcos frontopolares transversos|Frontal
+G_and_S_cingul-Ant|Giro y surco del cíngulo anterior|Límbica
+G_and_S_cingul-Mid-Ant|Cíngulo medio anterior|Límbica
+G_and_S_cingul-Mid-Post|Cíngulo medio posterior|Límbica
+G_cingul-Post-dorsal|Giro del cíngulo posterior dorsal|Límbica
+G_cingul-Post-ventral|Giro del cíngulo posterior ventral|Límbica
+G_cuneus|Cuña (cúneo)|Occipital
+G_front_inf-Opercular|Giro frontal inferior, porción opercular|Frontal
+G_front_inf-Orbital|Giro frontal inferior, porción orbitaria|Frontal
+G_front_inf-Triangul|Giro frontal inferior, porción triangular|Frontal
+G_front_middle|Giro frontal medio|Frontal
+G_front_sup|Giro frontal superior|Frontal
+G_Ins_lg_and_S_cent_ins|Giro largo y surco central de la ínsula|Ínsula
+G_insular_short|Giros cortos de la ínsula|Ínsula
+G_occipital_middle|Giro occipital medio|Occipital
+G_occipital_sup|Giro occipital superior|Occipital
+G_oc-temp_lat-fusifor|Giro fusiforme (occipitotemporal lateral)|Occipitotemporal
+G_oc-temp_med-Lingual|Giro lingual|Occipitotemporal
+G_oc-temp_med-Parahip|Giro parahipocampal|Límbica
+G_orbital|Giros orbitarios|Frontal
+G_pariet_inf-Angular|Giro angular|Parietal
+G_pariet_inf-Supramar|Giro supramarginal|Parietal
+G_parietal_sup|Lobulillo parietal superior|Parietal
+G_postcentral|Giro postcentral|Parietal
+G_precentral|Giro precentral|Frontal
+G_precuneus|Precúneo|Parietal
+G_rectus|Giro recto|Frontal
+G_subcallosal|Giro subcalloso|Límbica
+G_temp_sup-G_T_transv|Giro temporal transverso (Heschl)|Temporal
+G_temp_sup-Lateral|Giro temporal superior, cara lateral|Temporal
+G_temp_sup-Plan_polar|Plano polar temporal|Temporal
+G_temp_sup-Plan_tempo|Plano temporal|Temporal
+G_temporal_inf|Giro temporal inferior|Temporal
+G_temporal_middle|Giro temporal medio|Temporal
+Lat_Fis-ant-Horizont|Cisura de Silvio, rama anterior horizontal|Límite lateral
+Lat_Fis-ant-Vertical|Cisura de Silvio, rama anterior ascendente|Límite lateral
+Lat_Fis-post|Cisura de Silvio, segmento posterior|Límite lateral
+Medial_wall|Pared medial no parcelada|Otros
+Pole_occipital|Polo occipital|Occipital
+Pole_temporal|Polo temporal|Temporal
+S_calcarine|Surco calcarino|Occipital
+S_central|Surco central (cisura de Rolando)|Límite frontoparietal
+S_cingul-Marginalis|Rama marginal del surco del cíngulo|Límbica
+S_circular_insula_ant|Surco circular de la ínsula, anterior|Ínsula
+S_circular_insula_inf|Surco circular de la ínsula, inferior|Ínsula
+S_circular_insula_sup|Surco circular de la ínsula, superior|Ínsula
+S_collat_transv_ant|Surco colateral transverso anterior|Occipitotemporal
+S_collat_transv_post|Surco colateral transverso posterior|Occipitotemporal
+S_front_inf|Surco frontal inferior|Frontal
+S_front_middle|Surco frontal medio|Frontal
+S_front_sup|Surco frontal superior|Frontal
+S_interm_prim-Jensen|Surco intermedio primario de Jensen|Parietal
+S_intrapariet_and_P_trans|Surco intraparietal y transverso parietal|Parietal
+S_oc_middle_and_Lunatus|Surco occipital medio y lunado|Occipital
+S_oc_sup_and_transversal|Surco occipital superior y transverso|Occipital
+S_occipital_ant|Surco occipital anterior|Occipital
+S_oc-temp_lat|Surco occipitotemporal lateral|Occipitotemporal
+S_oc-temp_med_and_Lingual|Surco occipitotemporal medial y lingual|Occipitotemporal
+S_orbital_lateral|Surco orbitario lateral|Frontal
+S_orbital_med-olfact|Surco orbitario medial u olfatorio|Frontal
+S_orbital-H_Shaped|Surco orbitario en H|Frontal
+S_parieto_occipital|Surco parietooccipital|Límite parietooccipital
+S_pericallosal|Surco pericalloso|Límbica
+S_postcentral|Surco postcentral|Parietal
+S_precentral-inf-part|Surco precentral, porción inferior|Frontal
+S_precentral-sup-part|Surco precentral, porción superior|Frontal
+S_suborbital|Surco suborbitario|Frontal
+S_subparietal|Surco subparietal|Parietal
+S_temporal_inf|Surco temporal inferior|Temporal
+S_temporal_sup|Surco temporal superior|Temporal
+S_temporal_transverse|Surco temporal transverso|Temporal

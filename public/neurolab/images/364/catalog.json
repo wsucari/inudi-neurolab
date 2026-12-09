@@ -1,0 +1,90 @@
+{
+  "ojo": {
+    "title": "Ojo humano",
+    "file": "ojo.webp",
+    "width": 768,
+    "height": 1024,
+    "sha256": "ef324fa4a65e7d5e7779aea02ddacd16f06da0df2a1a9548289c4ad1350b5470",
+    "parts": [
+      [
+        "Córnea",
+        "Refracta la luz y proporciona gran parte de la potencia óptica del ojo."
+      ],
+      [
+        "Iris",
+        "Regula el diámetro pupilar mediante sus músculos."
+      ],
+      [
+        "Pupila",
+        "Abertura del iris por la que entra la luz."
+      ],
+      [
+        "Cristalino",
+        "Modifica su curvatura para enfocar objetos a distintas distancias."
+      ],
+      [
+        "Retina",
+        "Los fotorreceptores convierten luz en señales; sus circuitos procesan la información."
+      ],
+      [
+        "Fóvea",
+        "Región central de máxima agudeza visual en condiciones adecuadas."
+      ],
+      [
+        "Nervio óptico",
+        "Axones de células ganglionares que transmiten señales hacia el encéfalo."
+      ],
+      [
+        "Conos",
+        "Participan en visión cromática y detalle con iluminación suficiente."
+      ],
+      [
+        "Bastones",
+        "Permiten visión con poca luz; no proporcionan discriminación cromática."
+      ]
+    ],
+    "origin": "Ilustración generada por IA; no es una fotografía ni un modelo a escala. Pendiente de revisión anatómica especializada."
+  },
+  "oido": {
+    "title": "Oído humano",
+    "file": "oido.webp",
+    "width": 768,
+    "height": 1024,
+    "sha256": "643e910b1e1d92f13ebcf22ea8822f95e11966a76344db2478c67eed6bd51ba0",
+    "parts": [
+      [
+        "Conducto auditivo externo",
+        "Dirige ondas sonoras hacia la membrana timpánica."
+      ],
+      [
+        "Tímpano",
+        "Vibra ante diferencias de presión sonora."
+      ],
+      [
+        "Martillo, yunque y estribo",
+        "Transmiten vibraciones y contribuyen a adaptar la impedancia entre aire y líquido coclear."
+      ],
+      [
+        "Cóclea",
+        "Organiza frecuencias y aloja el órgano de Corti."
+      ],
+      [
+        "Células ciliadas",
+        "Las internas transducen movimiento mecánico en señales; las externas contribuyen a amplificación coclear."
+      ],
+      [
+        "Nervio coclear",
+        "Conduce información auditiva hacia el tronco encefálico."
+      ],
+      [
+        "Canales semicirculares",
+        "Detectan aceleraciones angulares de la cabeza, no sonidos."
+      ],
+      [
+        "Utrículo y sáculo",
+        "Detectan aceleración lineal e inclinación respecto de la gravedad."
+      ]
+    ],
+    "origin": "Ilustración generada por IA; no es una fotografía ni un modelo a escala. Pendiente de revisión anatómica especializada."
+  }
+}

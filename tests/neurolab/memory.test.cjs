@@ -1,0 +1,2 @@
+const assert=require('node:assert/strict');const m=require('../../public/neurolab/memory.js');
+assert.equal(m.digits(3,()=>0),'000');assert.equal(m.digits(8,()=>.999),'99999999');assert.equal(m.expected('012',true),'210');assert.equal(m.expected('012',false),'012');assert.equal(m.rate([]),0);assert.equal(m.rate([{correct:true},{correct:false}]),.5);assert.deepEqual(m.shuffle([1,2,3],()=>0).sort(),[1,2,3]);assert.match(m.csv([{session:1,mode:'direct',block:1,trial:1,correct:true,ms:120}]),/1,direct,1,1,1,120/);console.log('8 pruebas del modelo de memoria: correctas.');

@@ -1,0 +1,6 @@
+INUDI NeuroLab - Módulo 07
+Requiere módulo 06 y Three.js instalado. Respaldar config/neurolab_labs.php y LibraryController.php antes de extraer. Añadir a resources/js/app.js:
+if (document.getElementById('neuron3d')) { import('./neurolab/neuron3d.js'); }
+Ejecutar npm run build, php artisan optimize:clear y php artisan view:cache.
+Abrir /laboratorios/neurona-3d con una cuenta activa. No requiere migraciones.
+Modelo conceptual, no a escala ni simulación cuantitativa. No guarda notas.

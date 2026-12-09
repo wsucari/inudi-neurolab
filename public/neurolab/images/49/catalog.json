@@ -1,0 +1,59 @@
+{
+  "number": "49",
+  "code": "NF-07",
+  "slug": "redes-neuronales-biologicas",
+  "title": "Redes neuronales biológicas",
+  "parts": [
+    [
+      "Dendritas",
+      "Reciben numerosas señales sinápticas."
+    ],
+    [
+      "Segmento inicial",
+      "Integra señales y puede iniciar un potencial de acción."
+    ],
+    [
+      "Sinapsis excitadora",
+      "Aumenta la probabilidad de disparo en el contexto correspondiente."
+    ],
+    [
+      "Sinapsis inhibidora",
+      "Reduce la probabilidad de disparo, incluso por inhibición por derivación."
+    ],
+    [
+      "Convergencia",
+      "Múltiples entradas sobre una célula."
+    ],
+    [
+      "Divergencia",
+      "Una célula distribuye señales a múltiples dianas."
+    ]
+  ],
+  "note": "La inhibición no requiere necesariamente hiperpolarización. Los colores son convenciones visuales; la suma lineal del simulador omite conductancias, saturación y disparo.",
+  "quiz": [
+    [
+      "¿Qué es convergencia?",
+      "Múltiples entradas a una célula",
+      "Una entrada a múltiples células",
+      "Múltiples entradas a una célula"
+    ],
+    [
+      "¿Qué es sumación temporal?",
+      "Entradas sucesivas cercanas en tiempo",
+      "Únicamente entradas simultáneas",
+      "Entradas sucesivas cercanas en tiempo"
+    ],
+    [
+      "¿Toda inhibición hiperpolariza?",
+      "Sí",
+      "No",
+      "No"
+    ]
+  ],
+  "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+  "sha256": "2bd7c310aaab14e357c7f5a01f57fcfbeab6e59d9491f3fc968682d8579f6d38",
+  "dimensions": [
+    1122,
+    1402
+  ]
+}

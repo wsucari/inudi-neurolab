@@ -1,0 +1,13 @@
+INUDI NeuroLab M29 - Reportes de consulta
+Requiere M25-M28 y migraciones previas. No crea tablas.
+Respaldar routes/web.php y resources/views/layouts/app.blade.php antes de extraer.
+Agregar una sola vez require __DIR__.'/neurolab-reports.php'; a routes/web.php.
+php artisan optimize:clear; php artisan view:cache; php artisan route:list --path=reportes
+php tests/neurolab/reports-test.php
+Impresion: navegador, Guardar como PDF. No genera PDF en servidor ni actas oficiales.
+CSV docente: datos identificables, acceso restringido, separador punto y coma, UTF-8 BOM.
+Reporte cientifico: reutiliza motor M28 y excluye retirados; CSV seudonimizado mediante ruta M28.
+Reporte academico usa mismas reglas M26, sin paginacion; notas por ultimo intento publicado.
+Reporte estudiante usa todas sus notas publicadas por intento. No es promedio final.
+Consultas de reporte derivadas de M26 y M28; mantener sincronizadas si cambian sus reglas.
+Verificar permisos con dos docentes y dos estudiantes, aula vacia, datos completos e incompletos, impresion y CSV.

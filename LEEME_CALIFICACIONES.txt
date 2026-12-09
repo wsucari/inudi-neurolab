@@ -1,0 +1,7 @@
+INUDI NeuroLab - Modulo 25
+Requiere modulo 24 instalado. Respaldar SQLite, rutas y layout; detener escritores antes del respaldo.
+Agregar una sola vez a routes/web.php: require __DIR__.'/neurolab-grades.php';
+Ejecutar php artisan optimize:clear, php artisan migrate, php artisan view:cache.
+Prueba aislada: php tests/neurolab/grades-test.php
+Docente: /teacher/calificaciones; estudiante: /student/calificaciones.
+Una nota por intento entregado; revision manual entera solo para preguntas abiertas pendientes. Publicacion definitiva, no modifica respuestas ni puntajes originales. No hay promedio de curso ni rectificacion ni nota para intentos vencidos. El estado original pending_review se conserva como dato historico del motor 24; la publicacion se consulta en la nueva tabla. Escala 0-20 con dos decimales. Verificar permisos y concurrencia en Laravel local antes del uso real.

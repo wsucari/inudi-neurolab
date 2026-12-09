@@ -1,0 +1,2 @@
+INUDI NeuroLab - Modulo 10: Sistema visual humano
+Requiere modulo 09 instalado. Respaldar config/neurolab_labs.php y LibraryController.php antes de extraer. Extraer en la raiz del proyecto. Ejecutar php artisan optimize:clear, php artisan view:cache y node tests/neurolab/vision.test.cjs. Acceder como usuario activo a /laboratorios/vision. No requiere migracion ni Vite. Modelo de lente delgada y curvas cualitativas, no clinico; sin persistencia de notas. Revisar cientificamente antes de uso docente formal.

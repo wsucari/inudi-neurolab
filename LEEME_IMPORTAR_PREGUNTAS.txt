@@ -1,0 +1,7 @@
+Modulo 23. Requiere modulo 22 y PhpSpreadsheet instalado.
+Agregar una sola vez en routes/web.php:
+require __DIR__.'/neurolab-question-import.php';
+No requiere migraciones. Plantilla XLSX generada desde Laravel.
+Vista previa temporal en sesion, confirmacion atomica. Maximo 200 filas.
+No se evalua calidad cientifica. Duplicados por laboratorio, tipo y enunciado normalizado; no hay restriccion unica global en la tabla previa.
+Ejecutar php tests/neurolab/question-import-test.php y probar en Laravel.

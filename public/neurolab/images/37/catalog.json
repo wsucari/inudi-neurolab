@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Neurulación",
+    "structures": "Placa neural; pliegues neurales; tubo neural",
+    "function": "El neuroectodermo forma el tubo neural, precursor del encéfalo y la médula.",
+    "period": "Prenatal temprano",
+    "question": "¿Qué estructura origina el SNC?",
+    "options": [
+      "Tubo neural",
+      "Ganglio dorsal",
+      "Mielina"
+    ],
+    "correct": 0
+  },
+  {
+    "name": "Proliferación",
+    "structures": "Progenitores neurales; zona ventricular; mitosis",
+    "function": "La división celular amplía poblaciones precursoras; sus destinos dependen de señales y etapa.",
+    "period": "Principalmente prenatal",
+    "question": "¿Qué proceso aumenta la población precursora?",
+    "options": [
+      "Poda",
+      "Mitosis",
+      "Mielinización"
+    ],
+    "correct": 1
+  },
+  {
+    "name": "Migración",
+    "structures": "Glía radial; neuronas inmaduras; corteza",
+    "function": "Muchas neuronas corticales migran radialmente; otras siguen rutas tangenciales.",
+    "period": "Principalmente prenatal",
+    "question": "¿Qué puede guiar migración radial?",
+    "options": [
+      "Vaina de mielina",
+      "Tímpano",
+      "Glía radial"
+    ],
+    "correct": 2
+  },
+  {
+    "name": "Diferenciación",
+    "structures": "Soma; dendritas; axón",
+    "function": "Las células adquieren propiedades especializadas y desarrollan prolongaciones. La mielina ilustrada corresponde a una etapa adicional.",
+    "period": "Prenatal y posnatal",
+    "question": "¿Qué caracteriza la diferenciación?",
+    "options": [
+      "Especialización celular",
+      "Pérdida universal de axones",
+      "Cierre de toda plasticidad"
+    ],
+    "correct": 0
+  },
+  {
+    "name": "Sinaptogénesis",
+    "structures": "Terminal presináptica; membrana postsináptica",
+    "function": "Se forman contactos funcionales entre células; la eficacia puede aumentar o disminuir.",
+    "period": "Prenatal y posnatal",
+    "question": "¿Qué se forma durante la sinaptogénesis?",
+    "options": [
+      "Hueso",
+      "Contactos sinápticos",
+      "Tubo digestivo"
+    ],
+    "correct": 1
+  },
+  {
+    "name": "Poda sináptica",
+    "structures": "Sinapsis; circuitos; células gliales",
+    "function": "La eliminación selectiva de conexiones contribuye al refinamiento de circuitos. No equivale a pérdida neuronal generalizada.",
+    "period": "Variable según circuito",
+    "question": "¿Qué describe la poda?",
+    "options": [
+      "Aumento de todas las sinapsis",
+      "Fin del aprendizaje",
+      "Eliminación selectiva de conexiones"
+    ],
+    "correct": 2
+  },
+  {
+    "name": "Mielinización",
+    "structures": "Axón; oligodendrocitos; células de Schwann; nodos de Ranvier",
+    "function": "La mielina favorece la conducción; oligodendrocitos en SNC y células de Schwann en SNP.",
+    "period": "Prenatal y posnatal, según circuito",
+    "question": "¿Qué célula mieliniza axones del SNC?",
+    "options": [
+      "Oligodendrocito",
+      "Célula de Schwann",
+      "Cono"
+    ],
+    "correct": 0
+  },
+  {
+    "name": "Desarrollo y aprendizaje",
+    "structures": "Redes neuronales; periodos sensibles; plasticidad",
+    "function": "Las experiencias interactúan con factores biológicos; los periodos sensibles varían y el aprendizaje sigue siendo posible en la adultez.",
+    "period": "Durante toda la vida",
+    "question": "¿Cuándo termina universalmente el aprendizaje?",
+    "options": [
+      "A los tres años",
+      "No existe una edad universal",
+      "A los 25 años"
+    ],
+    "correct": 1
+  }
+]

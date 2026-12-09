@@ -1,0 +1,11 @@
+@extends('layouts.app')
+@section('title','Atlas profundo | INUDI NeuroLab')
+@push('styles')
+<link rel="stylesheet" href="{{ asset('neurolab/atlas332/deep.css') }}">
+@endpush
+@section('content')
+<div id="atlas332"><header><p>NA-01 · 33.2.1</p><h1>Atlas de estructuras profundas</h1><a href="{{ route('atlas.precision.index') }}">Volver al atlas de precisión y cortes T1</a></header><p data-status role="status">Cargando datos anatómicos verificados…</p><div class="deep-layout"><aside><h2>Mapa de estructuras</h2><label>Buscar<input data-search type="search"></label><label>Sistema<select data-group><option value="">Todos</option></select></label><label>Estructura<select data-select size="12"></select></label><label><input data-filter type="checkbox"> Mostrar solo resultados de búsqueda</label><label><input data-isolate type="checkbox"> Aislar estructura</label><label>Transparencia cortical (opacidad)<input data-opacity type="range" min="0" max="0.7" step="0.02" value="0.12"></label><label><input data-smooth type="checkbox" checked> Superficie suavizada (visual)</label><label>Calidad gráfica<select data-quality><option value="1">Económica</option><option value="1.5" selected>Equilibrada</option><option value="2">Alta</option></select></label><button data-focus type="button">Enfocar</button><button data-reset type="button">Vista general</button></aside><main><div data-viewport aria-label="Reconstrucción tridimensional de etiquetas volumétricas"></div><p>Arrastre para rotar; rueda para ampliar; clic para seleccionar. Corteza contextual del mismo sujeto.</p><h2>Ficha anatómica</h2><p data-detail></p><p data-volume></p><button data-prev type="button">Anterior</button><button data-next type="button">Siguiente estructura</button></main></div><p>OpenNeuro ds006128, sub-01, versión 1.0.11. Reconstrucción de fronteras de vóxeles FreeSurfer; no es diagnóstico, ni segmentación histológica. El suavizado es una aproximación visual acotada a medio vóxel; se puede desactivar. La volumetría usa las etiquetas originales. <a href="https://doi.org/10.18112/openneuro.ds006128.v1.0.11">Datos originales</a>.</p><script type="application/json" data-urls>{!! json_encode($urls, JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) !!}</script></div>
+@endsection
+@push('scripts')
+@vite('resources/js/app.js')
+@endpush

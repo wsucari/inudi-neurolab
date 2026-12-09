@@ -1,0 +1,52 @@
+{
+  "code": "NE-07",
+  "title": "Formación de hábitos",
+  "slug": "formacion-habitos",
+  "parts": [
+    [
+      "Estriado dorsal",
+      "Participa en aprendizaje de acciones y hábitos; sus subregiones tienen funciones parcialmente diferenciadas."
+    ],
+    [
+      "Putamen",
+      "Participa en circuitos sensoriomotores y automatización."
+    ],
+    [
+      "Caudado",
+      "Interviene en selección de acciones y aprendizaje dirigido a metas."
+    ],
+    [
+      "Corteza prefrontal",
+      "Contribuye al control flexible y ajuste de metas."
+    ],
+    [
+      "Dopamina",
+      "Modula aprendizaje y plasticidad en circuitos corticoestriatales."
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Repetición equivale necesariamente a hábito?",
+      "No",
+      "Sí",
+      "No"
+    ],
+    [
+      "¿Qué favorece la automatización?",
+      "Repetición en contexto estable",
+      "Una fecha universal",
+      "Repetición en contexto estable"
+    ],
+    [
+      "¿Puede cambiar un hábito?",
+      "Sí",
+      "Nunca",
+      "Sí"
+    ]
+  ],
+  "reference": "https://doi.org/10.1146/annurev-psych-122414-033417",
+  "note": "Lámina complementaria reutilizada del módulo 42: recompensa y motivación. No localiza específicamente el putamen ni el caudado. No existe un plazo universal de formación de hábitos.",
+  "sha256": "1815036ac4cf268818088542bb4508d36ea3c10c33920eb28cec4c918c48f050",
+  "width": 1536,
+  "height": 753
+}

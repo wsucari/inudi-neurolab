@@ -1,0 +1,10 @@
+INUDI NeuroLab - Modulo 26. Seguimiento docente.
+Requiere modulos 19, 20, 24 y 25 instalados y migrados. No crea tablas.
+Respaldar routes/web.php y resources/views/layouts/app.blade.php antes de extraer.
+Si la plantilla local tiene cambios propios, conservarlos e integrar solo el enlace teacher.analytics.index.
+Agregar una sola vez a routes/web.php: require __DIR__.'/neurolab-analytics.php';
+Ejecutar php artisan optimize:clear, php artisan view:cache, php artisan route:list --path=teacher/seguimiento y php tests/neurolab/analytics-test.php.
+Probar con docente titular, otro docente (404 con ID ajeno), estudiante (403), aula sin matriculas, actividades futuras, varios intentos y notas publicadas.
+No se necesita migrar ni compilar Vite. No ejecutar migrate:fresh.
+La tasa usa matriculas actuales por actividades publicadas ya abiertas. Una entrega por estudiante y actividad. Una nota por estudiante y examen: ultimo intento publicado. No es promedio oficial ni indicador clinico.
+Prueba aislada de tasas no verifica consultas, autenticacion ni Blade; realizar pruebas integrales en Laravel local.

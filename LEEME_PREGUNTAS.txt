@@ -1,0 +1,6 @@
+Modulo 22 - Banco privado de preguntas por docente.
+Agregar una vez a routes/web.php: require __DIR__.'/neurolab-questions.php';
+Ejecutar php artisan migrate y php artisan optimize:clear.
+Abrir /teacher/preguntas con docente activo. Los indices JSON empiezan en cero.
+No incluye evaluaciones, importacion Excel, regiones graficas ni calificacion.
+Antes de usar preguntas en evaluaciones se deberan guardar versiones inmutables.

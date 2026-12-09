@@ -1,0 +1,80 @@
+{
+  "code": "ED-04",
+  "title": "Neurociencias del aprendizaje matemático",
+  "slug": "neurociencias-matematicas",
+  "parts": [
+    [
+      "Surco intraparietal",
+      "Participa en representación y manipulación de magnitudes numéricas."
+    ],
+    [
+      "Giro angular",
+      "Puede participar en recuperación de hechos aritméticos, según tarea y estrategia."
+    ],
+    [
+      "Corteza prefrontal lateral",
+      "Contribuye a control cognitivo y memoria de trabajo."
+    ],
+    [
+      "Corteza parietal posterior",
+      "Participa en representación espacial y atención."
+    ],
+    [
+      "Redes temporales",
+      "Contribuyen a recuperación de conocimientos aprendidos."
+    ]
+  ],
+  "steps": [
+    "Magnitud numérica",
+    "Representación simbólica",
+    "Cálculo y estrategias",
+    "Razonamiento"
+  ],
+  "quiz": [
+    [
+      "¿Qué número es mayor?",
+      [
+        "47",
+        "74",
+        "Son iguales"
+      ],
+      1,
+      "74 es mayor que 47."
+    ],
+    [
+      "¿Cuál está más cerca de 50?",
+      [
+        "42",
+        "63",
+        "80"
+      ],
+      0,
+      "La distancia absoluta de 42 a 50 es 8."
+    ],
+    [
+      "¿Cuánto es 18 + 7?",
+      [
+        "24",
+        "25",
+        "26"
+      ],
+      1,
+      "18 + 7 = 25."
+    ],
+    [
+      "¿Qué afirmación es correcta?",
+      [
+        "Toda matemática reside en una zona",
+        "El cálculo utiliza redes distribuidas",
+        "El cálculo no necesita atención"
+      ],
+      1,
+      "Las redes dependen de la tarea y estrategia."
+    ]
+  ],
+  "reference": "https://pubmed.ncbi.nlm.nih.gov/38580452/",
+  "note": "Recurso complementario reutilizado de funciones cognitivas superiores (módulo 43); no identifica específicamente las redes de esta habilidad. La lámina exclusiva está pendiente.",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "5d98206dd470163dee18053578aeea9f20e0082270b5db1fc439ac4a13dbe9a6"
+}

@@ -1,0 +1,1 @@
+Modulo 43. Requiere catalogo 34. Ilustracion IA no validada. Simulacion didactica, sin diagnostico ni notas institucionales. Ejecutar pruebas y luego integrar-cog43.php. No requiere migraciones.

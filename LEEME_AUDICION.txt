@@ -1,0 +1,7 @@
+INUDI NeuroLab - Modulo 11: sistema auditivo
+Respaldar config/neurolab_labs.php y app/Http/Controllers/Laboratory/LibraryController.php antes de extraer en la raiz del proyecto. Basado en modulo 10. Si hay cambios propios, integrar manualmente las dos entradas de audicion.
+php artisan optimize:clear
+php artisan view:cache
+node tests/neurolab/hearing.test.cjs
+Abrir /laboratorios/audicion con una cuenta activa.
+No requiere migraciones, npm ni servicios externos. Audio opcional, no calibrado; no usar para diagnostico. Modelo cualitativo; notas no persistidas. Referencias OpenStax A&P 2e 14.1 y 14.2 en la vista.

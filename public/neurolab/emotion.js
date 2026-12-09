@@ -1,0 +1,34 @@
+/* INUDI NeuroLab: modelo educativo y registro local, sin datos identificativos. */
+(function(){
+'use strict';
+const update=(q,r,a)=>q+a*(r-q);
+const reward=(choice,u)=>Number(u<(choice==='A'?.75:.25));
+const csvCell=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+const point=(v,a)=>[160+v*32.5,180-a*20];
+const headers=['sesion','tarea','ensayo','estimulo','respuesta','resultado','latencia_ms','valencia','activacion','alpha','q_antes','q_despues','error_prediccion','probabilidad','estado_sesion'];
+const csv=rows=>'\ufeff'+[headers.join(','),...rows.map(r=>headers.map(k=>csvCell(r[k])).join(','))].join('\r\n');
+if(typeof module!=='undefined'&&module.exports)module.exports={update,reward,point,csv};
+if(typeof document==='undefined')return;
+const $=id=>document.getElementById(id);if(!$('emotion-lab'))return;
+const regions=['Participa en valoración, decisiones y regulación junto con otras regiones.','Participa en el procesamiento de relevancia y aprendizaje emocional; no es un centro exclusivo del miedo.','Participa en memoria contextual y episódica.','Participa en aprendizaje por refuerzo y valoración de resultados.'];
+const strategies=['Reevaluación: cambiar la interpretación de la situación.','Modificación de la situación: obtener información y planificar acciones.','Modulación de respuesta: cambiar la expresión externa, sin garantizar un cambio en la experiencia interna.'];
+const scenes=['Recibir una felicitación por una tarea.','Esperar el resultado de una actividad académica.','Leer un libro en un lugar tranquilo.','Descubrir una actividad universitaria interesante.','Tener que corregir una respuesta de un ejercicio.','Completar una actividad habitual.'];
+let rows=[],scene=0,ratingSession=1,session=1,active=false,n=0,q={A:.5,B:.5},alpha=.2,start=0,total=0;
+const render=()=>{const body=$('em-results');body.replaceChildren();for(const r of rows){const tr=document.createElement('tr');for(const k of headers.slice(0,7)){const td=document.createElement('td');td.textContent=r[k]??'';tr.append(td)}body.append(tr)}$('em-summary').textContent=`${rows.length} registros locales. ${rows.filter(r=>r.tarea==='recompensa').length} elecciones de recompensa.`;$('em-export').disabled=!rows.length};
+const region=()=>{$('em-region-info').textContent=regions[Number($('em-region').value)]};$('em-region').onchange=region;region();
+const strategy=()=>{$('em-strategy-info').textContent=strategies[Number($('em-strategy').value)]};$('em-strategy').onchange=strategy;strategy();
+const draw=()=>{const v=Number($('em-val').value),a=Number($('em-ar').value);$('em-val-out').textContent=v;$('em-ar-out').textContent=a;const [x,y]=point(v,a);$('em-dot').setAttribute('cx',x);$('em-dot').setAttribute('cy',y)};$('em-val').oninput=draw;$('em-ar').oninput=draw;
+const showScene=()=>{$('em-scene').textContent=scenes[scene];$('em-val').value=0;$('em-ar').value=4;draw()};showScene();
+const advance=()=>{scene++;if(scene===scenes.length){scene=0;ratingSession++}showScene()};
+$('em-rate').onclick=()=>{rows.push({sesion:'V'+ratingSession,tarea:'valoracion',ensayo:scene+1,estimulo:scenes[scene],respuesta:'valorada',valencia:Number($('em-val').value),activacion:Number($('em-ar').value),estado_sesion:'individual'});$('em-rating-status').textContent='Valoración registrada.';advance();render()};
+$('em-skip').onclick=()=>{$('em-rating-status').textContent='Situación omitida sin registro.';advance()};
+const controls=()=>{$('em-start').disabled=active;$('em-alpha').disabled=active;$('em-a').disabled=!active;$('em-b').disabled=!active;$('em-stop').disabled=!active;$('em-qa').value=q.A;$('em-qb').value=q.B;$('em-progress').textContent=`Ensayos ${n}/24 · puntos ${total}`};
+const finish=state=>{active=false;for(const r of rows)if(r.sesion==='R'+session&&r.tarea==='recompensa')r.estado_sesion=state;controls();render();session++};
+$('em-start').onclick=()=>{active=true;n=0;total=0;q={A:.5,B:.5};alpha=Number($('em-alpha').value);$('em-feedback').textContent='Seleccione una opción.';controls();start=performance.now()};
+const choose=c=>{if(!active)return;const latency=Math.round(performance.now()-start),r=reward(c,Math.random()),before=q[c];q[c]=update(before,r,alpha);n++;total+=r;rows.push({sesion:'R'+session,tarea:'recompensa',ensayo:n,estimulo:'A/B',respuesta:c,resultado:r,latencia_ms:latency,alpha,q_antes:before.toFixed(5),q_despues:q[c].toFixed(5),error_prediccion:(r-before).toFixed(5),probabilidad:c==='A'?.75:.25,estado_sesion:'en_curso'});$('em-feedback').textContent=`Resultado: ${r} punto(s). Error de predicción: ${(r-before).toFixed(2)}.`;if(n===24){finish('completa');$('em-feedback').textContent+=' Sesión finalizada: A tenía probabilidad 0,75 y B 0,25.'}else{controls();render();start=performance.now()}};
+$('em-a').onclick=()=>choose('A');$('em-b').onclick=()=>choose('B');$('em-stop').onclick=()=>{if(active)finish('interrumpida')};document.addEventListener('visibilitychange',()=>{if(document.hidden&&active)finish('interrumpida')});
+$('em-clear').onclick=()=>{if(active)finish('interrumpida');rows=[];render()};$('em-export').onclick=()=>{const url=URL.createObjectURL(new Blob([csv(rows)],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='neurolab-emociones.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+const quiz=[['¿Las emociones dependen de una única región?',['No, intervienen redes distribuidas.','Sí, exclusivamente de la amígdala.'],0],['¿Qué representa la valencia?',['La duración.','El carácter agradable o desagradable.'],1],['¿Qué ejemplifica la reevaluación?',['Cambiar la interpretación.','Medir el voltaje.'],0],['¿Qué es un error de predicción en el algoritmo?',['Recompensa menos expectativa.','Número de participantes.'],0]];
+quiz.forEach(([question,opts],i)=>{const field=document.createElement('fieldset'),legend=document.createElement('legend');legend.textContent=question;field.append(legend);opts.forEach((opt,j)=>{const l=document.createElement('label'),input=document.createElement('input');input.type='radio';input.name='em-q'+i;input.value=j;l.append(input,document.createTextNode(' '+opt));field.append(l)});$('em-quiz').append(field)});
+$('em-grade').onclick=()=>{const a=quiz.map((_,i)=>document.querySelector(`input[name="em-q${i}"]:checked`));$('em-grade-result').textContent=a.some(x=>!x)?'Responda las cuatro preguntas.':`${a.filter((x,i)=>Number(x.value)===quiz[i][2]).length}/4 correctas. Respuestas: redes distribuidas; carácter agradable/desagradable; cambiar interpretación; recompensa menos expectativa.`};render();controls();
+})();

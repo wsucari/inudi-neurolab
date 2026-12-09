@@ -1,0 +1,80 @@
+{
+  "code": "ED-02",
+  "title": "Neurociencias de la lectura",
+  "slug": "neurociencias-lectura",
+  "parts": [
+    [
+      "Corteza occipitotemporal ventral izquierda",
+      "Participa en el reconocimiento visual de secuencias ortográficas; se especializa con la experiencia lectora."
+    ],
+    [
+      "Giro frontal inferior",
+      "Participa en procesos fonológicos, articulatorios y lingüísticos."
+    ],
+    [
+      "Regiones temporoparietales",
+      "Contribuyen a vincular representaciones ortográficas y fonológicas."
+    ],
+    [
+      "Corteza temporal",
+      "Participa en el acceso léxico y semántico."
+    ],
+    [
+      "Redes frontoparietales",
+      "Contribuyen al control de la comprensión y la atención."
+    ]
+  ],
+  "steps": [
+    "Reconocimiento ortográfico",
+    "Procesamiento fonológico",
+    "Acceso léxico y semántico",
+    "Comprensión e inferencia"
+  ],
+  "quiz": [
+    [
+      "¿Qué palabra está escrita correctamente?",
+      [
+        "biblióteca",
+        "biblioteca",
+        "bibliotéca"
+      ],
+      1,
+      "Biblioteca es una palabra llana terminada en vocal."
+    ],
+    [
+      "¿Cuál es una pseudopalabra en este ejercicio?",
+      [
+        "lápiz",
+        "franute",
+        "escuela"
+      ],
+      1,
+      "Franute es una secuencia inventada para esta actividad."
+    ],
+    [
+      "El lago subió tras varios días de lluvia. ¿Qué inferencia está mejor sustentada?",
+      [
+        "La lluvia pudo contribuir al aumento del nivel.",
+        "El lago desapareció.",
+        "No llovió."
+      ],
+      0,
+      "La inferencia se apoya en el contexto sin afirmar causalidad definitiva."
+    ],
+    [
+      "¿Qué describe mejor la lectura?",
+      [
+        "Una única zona cerebral",
+        "Redes visuales y lingüísticas que interactúan",
+        "Solo memoria visual"
+      ],
+      1,
+      "La lectura implica redes distribuidas."
+    ]
+  ],
+  "reference": "https://doi.org/10.1038/nrn3924",
+  "note": "Lámina específica generada por IA. Las posiciones y el flujo son orientativos; las rutas lectoras interactúan y no siguen necesariamente una cadena única.",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "ba9e9140ed10f30eb2a58fe91c1e9b6a517cdd054740c98b0e7658204d1e787c"
+}

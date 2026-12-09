@@ -1,0 +1,14 @@
+/* Estilos locales: no afectan a otros laboratorios. */
+#syn-lab .syn-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px}
+#syn-lab .syn-section{margin-top:18px}
+#syn-lab svg{display:block;width:100%;height:auto;background:#091320;border-radius:12px;margin:12px 0}
+#syn-lab svg text{fill:#cbd5e1;font-size:13px;font-family:system-ui,sans-serif}
+#syn-lab input[type=range]{padding:0;accent-color:#2dd4bf}
+#syn-lab input[type=radio]{width:auto;accent-color:#2dd4bf}
+#syn-lab .syn-controls{display:flex;flex-wrap:wrap;gap:8px}
+#syn-lab .syn-metrics{display:grid;gap:8px;margin-top:18px}
+#syn-lab .syn-metrics div{background:#091320;border:1px solid #294056;padding:12px;border-radius:8px}
+#syn-lab .syn-metrics strong{display:block;color:#2dd4bf;font-size:24px}
+#syn-lab fieldset{border:1px solid #294056;border-radius:8px;margin:12px 0;padding:12px}
+#syn-lab fieldset label{font-weight:400}
+@media(max-width:800px){#syn-lab .syn-grid{grid-template-columns:1fr}}

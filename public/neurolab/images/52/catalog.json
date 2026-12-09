@@ -1,0 +1,55 @@
+{
+  "number": "52",
+  "code": "NS-04",
+  "slug": "sistema-olfativo",
+  "title": "Sistema olfativo",
+  "parts": [
+    [
+      "Epitelio olfatorio",
+      "Contiene neuronas receptoras olfativas."
+    ],
+    [
+      "Cilios olfatorios",
+      "Contienen receptores moleculares de odorantes."
+    ],
+    [
+      "Lámina cribosa",
+      "Permite el paso de axones olfatorios."
+    ],
+    [
+      "Bulbo olfatorio",
+      "Procesa señales de las neuronas receptoras."
+    ],
+    [
+      "Glomérulos",
+      "Reciben axones de neuronas que expresan receptores del mismo tipo."
+    ]
+  ],
+  "note": "La ocupación idealizada no predice intensidad percibida ni identificación de olores.",
+  "quiz": [
+    [
+      "¿Dónde se inicia la transducción?",
+      "Epitelio olfatorio",
+      "Tálamo",
+      "Epitelio olfatorio"
+    ],
+    [
+      "¿Qué atraviesa la lámina cribosa?",
+      "Axones olfatorios",
+      "Huesecillos",
+      "Axones olfatorios"
+    ],
+    [
+      "¿La saturación equivale a percepción?",
+      "Sí",
+      "No",
+      "No"
+    ]
+  ],
+  "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+  "sha256": "8cdad6fa842a970a734dbc19f62b7d3adb3df2de718d9d0cfde3f013051b9b79",
+  "dimensions": [
+    479,
+    510
+  ]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "neurona",
+    "title": "Neurona observada al microscopio",
+    "kind": "Micrografía óptica",
+    "author": "Kevronichebroni",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Neuron.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Neuron.jpeg",
+    "description": "Identifique el soma y las prolongaciones visibles. La imagen no permite distinguir todos los orgánulos ni establecer la dirección de la conducción.",
+    "question": "¿Qué región corresponde al cuerpo celular?",
+    "answer": "La región central ensanchada; las prolongaciones se extienden desde ella."
+  },
+  {
+    "id": "vesiculas",
+    "title": "Vesículas de una terminal nerviosa",
+    "kind": "Micrografía electrónica de barrido, coloreada",
+    "author": "Tina Carvalho (2011), CIL:214 / NIGMS",
+    "license": "Dominio público según CIL",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://cellimagelibrary.org/images/214",
+    "url": "https://cellimagelibrary.org/download/web_jpeg/image/214",
+    "description": "Terminal fracturada que deja visibles vesículas. El color es añadido y no indica especies de neurotransmisores. No se observa directamente su liberación.",
+    "question": "¿Los colores identifican neurotransmisores distintos?",
+    "answer": "No. Son pseudocolores que facilitan la observación de las estructuras."
+  },
+  {
+    "id": "rm",
+    "title": "Resonancia magnética cerebral de 7 T",
+    "kind": "Neuroimagen T1",
+    "author": "Asnaebsa (2022)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:MRI_of_Human_Brain.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/MRI_of_Human_Brain.jpg",
+    "description": "Observe el contraste entre tejidos y la organización macroscópica. La imagen no permite observar actividad sináptica individual.",
+    "question": "¿Permite esta imagen medir directamente la actividad de una neurona?",
+    "answer": "No. Es una imagen estructural ponderada en T1."
+  },
+  {
+    "id": "sagital",
+    "title": "Corte sagital de encéfalo humano",
+    "kind": "Fotografía de pieza anatómica preservada",
+    "author": "Themium (2018), Museu didático do corpo humano, Universidade de Taubaté",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Human_brain,_sagittal_section_1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Human_brain%2C_sagittal_section_1.jpg",
+    "description": "Pieza preservada en formol. Examine la disposición medial de las estructuras. La conservación modifica la apariencia del tejido.",
+    "question": "¿Es una imagen de tejido vivo?",
+    "answer": "No. Es una pieza anatómica preservada."
+  }
+]

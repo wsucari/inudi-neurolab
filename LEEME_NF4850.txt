@@ -1,0 +1,1 @@
+Módulos 48–50. Requiere biblioteca 34. Imágenes IA locales, pendientes de revisión especializada. Modelos sintéticos; no diagnóstico. Ejecutar pruebas PHP y Node antes del instalador. El CSV EEG contiene la señal temporal, no el espectro. No modifica rutas, base de datos ni Vite.

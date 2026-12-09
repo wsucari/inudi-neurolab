@@ -1,0 +1,4 @@
+INUDI NeuroLab - Modulo 18
+Instalar sobre modulo 17. Respaldar config/neurolab_labs.php y el controlador LibraryController.php antes de extraer. Conserva las rutas y usa el slug reaccion ya previsto. No requiere migraciones ni Vite.
+Ejecutar php artisan optimize:clear; php artisan view:cache; node tests/neurolab/experiment.test.cjs.
+Acceso: /laboratorios/reaccion. Probar ambos ordenes, teclado, raton, omisiones, anticipaciones, pausa, interrupcion al ocultar pestana y CSV. Los datos permanecen en memoria de la pagina. No es una prueba validada; la latencia incluye incertidumbre de pantalla y dispositivo. No incorpora almacenamiento institucional, asignacion docente ni importacion de CSV anteriores.

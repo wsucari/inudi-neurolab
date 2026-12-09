@@ -1,0 +1,55 @@
+{
+  "number": "48",
+  "code": "NF-05",
+  "slug": "conduccion-nerviosa",
+  "title": "Conducción nerviosa y mielinización",
+  "parts": [
+    [
+      "Axón",
+      "Propaga potenciales de acción."
+    ],
+    [
+      "Mielina",
+      "Aumenta la resistencia y reduce la capacitancia de la membrana internodal."
+    ],
+    [
+      "Nodo de Ranvier",
+      "Regenera el potencial de acción."
+    ],
+    [
+      "Oligodendrocito",
+      "Mieliniza segmentos axonales del SNC."
+    ],
+    [
+      "Célula de Schwann",
+      "Mieliniza un segmento de un axón del SNP."
+    ]
+  ],
+  "note": "La lámina reúne estructuras del SNC y SNP en una composición; no implica que ambas células mielinicen el mismo axón. Las velocidades ilustradas son ejemplos, no rangos universales.",
+  "quiz": [
+    [
+      "¿Dónde se regenera el potencial en un axón mielinizado?",
+      "Nodo de Ranvier",
+      "Mielina",
+      "Nodo de Ranvier"
+    ],
+    [
+      "¿Qué célula mieliniza en el SNC?",
+      "Oligodendrocito",
+      "Célula de Schwann",
+      "Oligodendrocito"
+    ],
+    [
+      "¿Qué modifica la mielina?",
+      "Propiedades eléctricas de la membrana",
+      "Código genético",
+      "Propiedades eléctricas de la membrana"
+    ]
+  ],
+  "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+  "sha256": "17454e7e0bea0799c047245362bf38b28867c86834f028f3bc358ac69d3f5ac7",
+  "dimensions": [
+    1122,
+    1402
+  ]
+}

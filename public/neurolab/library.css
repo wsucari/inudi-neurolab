@@ -1,0 +1,16 @@
+/* Estilos aislados del catálogo y la actividad introductoria. */
+.nl-library .card { margin-bottom: 18px; }
+.nl-filters { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:14px; margin-top:18px; }
+.nl-filter-actions { grid-column:1/-1; display:flex; align-items:center; gap:16px; }
+.nl-catalog { grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); }
+.nl-lab-card { display:flex; flex-direction:column; align-items:flex-start; }
+.nl-lab-card h2 { font-size:1.3rem; margin:12px 0; }
+.nl-lab-card .btn,.nl-planned { margin-top:auto; }
+.nl-planned { color:#cbd5e1; border:1px solid #43556a; border-radius:6px; padding:6px 12px; }
+.nl-neuron { display:block; width:100%; max-width:850px; margin:20px auto; background:#091523; border-radius:12px; }
+.nl-neuron .nl-dim { opacity:.22; }
+.nl-parts { display:flex; flex-wrap:wrap; gap:10px; }
+.nl-parts [aria-pressed=true] { outline:3px solid white; outline-offset:2px; }
+.nl-quiz fieldset { border:1px solid #43556a; border-radius:8px; margin:15px 0; padding:12px; }
+.nl-quiz input[type=radio] { width:auto; margin-right:8px; }
+@media(max-width:700px) { .nl-filters {grid-template-columns:1fr;} }

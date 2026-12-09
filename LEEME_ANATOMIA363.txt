@@ -1,0 +1,5 @@
+INUDI NeuroLab 36.3. Atlas fotografico y anatomico del sistema nervioso.
+Requiere modulo 35 y manifiesto del 32. No cambia rutas, datos ni simuladores.
+Ejecutar integrar-anatomia363.php, descargar-anatomia363.ps1, optimize:clear, view:cache y anatomia363-test.php.
+Las fotos no son modelos 3D; las ilustraciones OpenStax no son fotografias. Los nombres y fichas se presentan junto a las imagenes, sin inventar coordenadas anatomicas. Las notas no se guardan.
+Las imagenes se descargan en el equipo local. Se validan dimensiones y JPEG; SHA1 publicado cuando consta en catalogo. Conservar atribuciones y licencias. No modificar las imagenes sin cumplir sus licencias.

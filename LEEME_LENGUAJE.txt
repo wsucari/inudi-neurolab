@@ -1,0 +1,2 @@
+INUDI NeuroLab — Módulo 12. Lenguaje y articulación
+Requiere módulo 11 instalado. Respaldar config/neurolab_labs.php y app/Http/Controllers/Laboratory/LibraryController.php antes de extraer en la raíz Laravel. Ejecutar php artisan optimize:clear, php artisan view:cache y node tests/neurolab/language.test.cjs. Abrir /laboratorios/lenguaje con cuenta activa. No requiere migraciones ni Vite. Los valores F1/F2 son sintéticos, la envolvente no es un espectrograma y no se captura ni reproduce audio. Evaluación formativa local. Pendiente revisión científica y prueba de navegador.

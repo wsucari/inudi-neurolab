@@ -1,0 +1,104 @@
+{
+  "potencial": {
+    "title": "Propagación axonal",
+    "file": "potencial.webp",
+    "width": 805,
+    "height": 324,
+    "sha256": "cf1be838288955160e8475d87d16259ee7893a04bc1f6d8aee1b3ddef56f86cb",
+    "parts": [
+      [
+        "Dendritas",
+        "Reciben numerosas señales sinápticas."
+      ],
+      [
+        "Soma",
+        "Mantiene el metabolismo e integra señales."
+      ],
+      [
+        "Axón",
+        "Propaga potenciales de acción."
+      ],
+      [
+        "Mielina",
+        "Reduce la pérdida de corriente y favorece la conducción rápida."
+      ],
+      [
+        "Nodo de Ranvier",
+        "Regenera el potencial de acción en axones mielinizados."
+      ],
+      [
+        "Terminal sináptica",
+        "Libera neurotransmisores en sinapsis químicas."
+      ],
+      [
+        "Reposo",
+        "Depende de gradientes y permeabilidad selectiva, especialmente al potasio."
+      ],
+      [
+        "Canales de Na⁺",
+        "Su apertura favorece la entrada de sodio durante la despolarización rápida."
+      ],
+      [
+        "Canales de K⁺",
+        "La salida de potasio contribuye a repolarizar y puede producir hiperpolarización."
+      ],
+      [
+        "Bomba Na⁺/K⁺",
+        "Mantiene gradientes mediante ATP: expulsa tres Na⁺ e introduce dos K⁺; no causa directamente la repolarización rápida."
+      ],
+      [
+        "Periodo refractario absoluto",
+        "La inactivación de canales de sodio impide un nuevo potencial típico."
+      ],
+      [
+        "Periodo refractario relativo",
+        "Puede requerirse un estímulo mayor durante la recuperación."
+      ]
+    ],
+    "activity": "Compare estímulos subumbrales y suprumbrales y varíe el intervalo entre estímulos.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+  },
+  "plasticidad": {
+    "title": "Cambios de eficacia sináptica",
+    "file": "plasticidad.webp",
+    "width": 530,
+    "height": 232,
+    "sha256": "0dafc0200eae622d15aed6cb36bc74a48b791526e7065e804bed09aeee8a726b",
+    "parts": [
+      [
+        "Terminal presináptica",
+        "Libera neurotransmisores; su probabilidad de liberación puede cambiar."
+      ],
+      [
+        "Membrana postsináptica",
+        "Contiene receptores que responden a neurotransmisores."
+      ],
+      [
+        "Receptor AMPA",
+        "Media gran parte de la transmisión glutamatérgica excitadora rápida."
+      ],
+      [
+        "Receptor NMDA",
+        "Participa en mecanismos de plasticidad dependientes de actividad en ciertas sinapsis."
+      ],
+      [
+        "LTP",
+        "Incremento persistente de eficacia sináptica tras determinados protocolos."
+      ],
+      [
+        "LTD",
+        "Disminución persistente de eficacia sináptica tras determinados protocolos."
+      ],
+      [
+        "Espinas dendríticas",
+        "Pueden experimentar cambios de forma y número, sin equivalencia universal con eficacia."
+      ],
+      [
+        "Plasticidad homeostática",
+        "Contribuye a estabilizar la actividad de circuitos neuronales."
+      ]
+    ],
+    "activity": "Compare LTP, LTD y control con los mismos parámetros. Explique por qué aprender no implica fortalecer todas las sinapsis.",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK11136/"
+  }
+}

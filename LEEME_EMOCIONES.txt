@@ -1,0 +1,5 @@
+INUDI NeuroLab - Módulo 15. Requiere módulo 14 instalado.
+Respaldar config/neurolab_labs.php y app/Http/Controllers/Laboratory/LibraryController.php antes de extraer en la raíz Laravel.
+Ejecutar php artisan optimize:clear; php artisan view:cache; node tests/neurolab/emotion.test.cjs.
+Abrir /laboratorios/emociones con cuenta activa. No necesita migraciones ni Vite.
+CSV local: V = valoración, R = recompensa; estado de sesión distingue completa/interrumpida/en curso. Las valoraciones omitidas no se registran. No es instrumento psicométrico. Los datos se pierden al recargar. No usar como diagnóstico ni calificación oficial.

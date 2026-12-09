@@ -1,0 +1,175 @@
+/* Temas globales de INUDI NeuroLab. Se carga después de los estilos de módulo. */
+:root,
+html[data-theme="light"] {
+ color-scheme:light;
+ --theme-bg:#f4f7fb;
+ --theme-bg-alt:#e8eef6;
+ --theme-surface:#ffffff;
+ --theme-surface-soft:#f8fafc;
+ --theme-surface-strong:#eaf7f5;
+ --theme-text:#172033;
+ --theme-muted:#5d6b7e;
+ --theme-border:#cbd5e1;
+ --theme-accent:#0f766e;
+ --theme-accent-hover:#115e59;
+ --theme-accent-soft:#ccfbf1;
+ --theme-on-accent:#ffffff;
+ --theme-header:#ffffff;
+ --theme-nav:#f8fafc;
+ --theme-shadow:0 12px 32px rgba(15,23,42,.09);
+ --theme-danger-bg:#fff1f2;
+ --theme-danger-text:#9f1239;
+ --theme-success-bg:#ecfdf5;
+ --theme-success-text:#065f46;
+ --bg:var(--theme-bg);
+ --panel:var(--theme-surface);
+ --border:var(--theme-border);
+ --accent:var(--theme-accent);
+ --text:var(--theme-text);
+ --muted:var(--theme-muted);
+}
+html[data-theme="dark"] {
+ color-scheme:dark;
+ --theme-bg:#090e17;
+ --theme-bg-alt:#111827;
+ --theme-surface:#151d2a;
+ --theme-surface-soft:#1b2534;
+ --theme-surface-strong:#12302f;
+ --theme-text:#eef3f9;
+ --theme-muted:#a8b4c4;
+ --theme-border:#344154;
+ --theme-accent:#5eead4;
+ --theme-accent-hover:#99f6e4;
+ --theme-accent-soft:#153b39;
+ --theme-on-accent:#082f2c;
+ --theme-header:#0c131f;
+ --theme-nav:#101925;
+ --theme-shadow:0 14px 38px rgba(0,0,0,.28);
+ --theme-danger-bg:#431c28;
+ --theme-danger-text:#fecdd3;
+ --theme-success-bg:#123932;
+ --theme-success-text:#a7f3d0;
+ --bg:var(--theme-bg);
+ --panel:var(--theme-surface);
+ --border:var(--theme-border);
+ --accent:var(--theme-accent);
+ --text:var(--theme-text);
+ --muted:var(--theme-muted);
+}
+html[data-theme="tech"] {
+ color-scheme:dark;
+ --theme-bg:#061827;
+ --theme-bg-alt:#09263a;
+ --theme-surface:#0d2638;
+ --theme-surface-soft:#123248;
+ --theme-surface-strong:#103c4b;
+ --theme-text:#e8f5ff;
+ --theme-muted:#a6bfd2;
+ --theme-border:#28536c;
+ --theme-accent:#32d8c6;
+ --theme-accent-hover:#72f2e3;
+ --theme-accent-soft:#12444b;
+ --theme-on-accent:#042b31;
+ --theme-header:#061522;
+ --theme-nav:#081e2e;
+ --theme-shadow:0 16px 42px rgba(0,10,24,.34);
+ --theme-danger-bg:#482032;
+ --theme-danger-text:#ffd1dc;
+ --theme-success-bg:#0e3e3d;
+ --theme-success-text:#adfff1;
+ --bg:var(--theme-bg);
+ --panel:var(--theme-surface);
+ --border:var(--theme-border);
+ --accent:var(--theme-accent);
+ --text:var(--theme-text);
+ --muted:var(--theme-muted);
+}
+
+html { background:var(--theme-bg); }
+body {
+ background:
+  radial-gradient(circle at 88% 4%, color-mix(in srgb,var(--theme-accent) 16%,transparent), transparent 32rem),
+  linear-gradient(145deg,var(--theme-bg-alt),var(--theme-bg) 58%) fixed !important;
+ color:var(--theme-text) !important;
+ transition:background-color .2s ease,color .2s ease;
+}
+a { color:var(--theme-accent); }
+a:hover { color:var(--theme-accent-hover); }
+
+.nl-header { background:var(--theme-header) !important; color:var(--theme-text) !important; border-color:var(--theme-border) !important; }
+.nl-brand,.nl-account a { color:var(--theme-text) !important; }
+.nl-brand strong,.nl-mark { color:var(--theme-accent) !important; }
+.nl-brand small,.nl-user small { color:var(--theme-muted) !important; }
+.nl-mark { background:var(--theme-surface-strong) !important; border-color:var(--theme-border) !important; }
+.nl-sidebar { background:var(--theme-nav) !important; border-color:var(--theme-border) !important; }
+.nl-nav-group h2 { color:var(--theme-muted) !important; }
+.nl-sidebar .nl-nav a { color:var(--theme-text) !important; }
+.nl-sidebar .nl-nav a:hover { background:var(--theme-surface-soft) !important; }
+.nl-sidebar .nl-nav a[aria-current="page"] { background:var(--theme-accent-soft) !important; border-color:var(--theme-accent) !important; color:var(--theme-accent) !important; }
+.nl-logout,.nl-toggle { background:var(--theme-surface-soft) !important; border-color:var(--theme-border) !important; color:var(--theme-text) !important; }
+
+.nl-theme-control { display:flex; align-items:center; gap:8px; margin:0; color:var(--theme-muted); font-size:12px; font-weight:700; white-space:nowrap; }
+.nl-theme-control select { width:auto; min-width:150px; margin:0; padding:9px 34px 9px 11px; background:var(--theme-surface); color:var(--theme-text); border:1px solid var(--theme-border); border-radius:9px; font-size:13px; cursor:pointer; }
+.nl-theme-control select:hover { border-color:var(--theme-accent); }
+.nl-theme-control select:focus-visible { outline:3px solid color-mix(in srgb,var(--theme-accent) 35%,transparent); outline-offset:2px; }
+
+.nl-workspace :where(article,main,.container) { color:var(--theme-text); }
+.nl-workspace :where(.card,.auth-card,article > section,article > header,main > section,form > fieldset) {
+ background:var(--theme-surface) !important;
+ color:var(--theme-text) !important;
+ border-color:var(--theme-border) !important;
+ box-shadow:var(--theme-shadow);
+}
+.nl-workspace :where(p,small,.muted,figcaption) { color:inherit; }
+.nl-workspace :where(input:not([type="radio"]):not([type="checkbox"]),select,textarea) {
+ background:var(--theme-surface-soft) !important;
+ color:var(--theme-text) !important;
+ border-color:var(--theme-border) !important;
+}
+.nl-workspace :where(input,select,textarea):focus { outline-color:var(--theme-accent) !important; }
+.nl-workspace :where(button,.btn):not(.nl-toggle):not(.nl-logout) { border-color:var(--theme-border); }
+.nl-workspace .btn { background:var(--theme-accent) !important; color:var(--theme-on-accent) !important; }
+.nl-workspace .btn:hover { background:var(--theme-accent-hover) !important; }
+.nl-workspace :where(table,th,td) { color:var(--theme-text); border-color:var(--theme-border) !important; }
+.nl-workspace th { background:var(--theme-surface-soft); }
+.nl-workspace .error { background:var(--theme-danger-bg) !important; color:var(--theme-danger-text) !important; }
+.nl-workspace .success { background:var(--theme-success-bg) !important; color:var(--theme-success-text) !important; }
+.nl-workspace footer { color:var(--theme-muted) !important; }
+
+/* Tarjetas de respuesta integradas con cada paleta. */
+.nl-workspace fieldset > label:has(> input[type="radio"]),
+.nl-workspace fieldset > label:has(> input[type="checkbox"]) {
+ background:var(--theme-surface-soft) !important;
+ color:var(--theme-text) !important;
+ border-color:var(--theme-border) !important;
+ box-shadow:none;
+}
+.nl-workspace fieldset > label:has(> input[type="radio"]):hover,
+.nl-workspace fieldset > label:has(> input[type="checkbox"]):hover {
+ background:var(--theme-accent-soft) !important;
+ border-color:var(--theme-accent) !important;
+}
+.nl-workspace fieldset > label:has(> input[type="radio"]:checked),
+.nl-workspace fieldset > label:has(> input[type="checkbox"]:checked) {
+ background:var(--theme-accent-soft) !important;
+ color:var(--theme-text) !important;
+ border-color:var(--theme-accent) !important;
+ box-shadow:0 0 0 2px color-mix(in srgb,var(--theme-accent) 22%,transparent);
+}
+.nl-workspace fieldset > label > input[type="radio"],
+.nl-workspace fieldset > label > input[type="checkbox"] { border-color:var(--theme-muted); background:var(--theme-surface); }
+.nl-workspace fieldset > label > input[type="radio"]::before { background:var(--theme-accent); }
+.nl-workspace fieldset > label > input[type="radio"]:checked,
+.nl-workspace fieldset > label > input[type="checkbox"]:checked { border-color:var(--theme-accent); }
+.nl-workspace fieldset > label > input[type="checkbox"]:checked { background:var(--theme-accent); }
+
+@media (max-width:760px) {
+ .nl-theme-control { order:2; margin-left:auto; }
+ .nl-theme-control span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+ .nl-theme-control select { min-width:138px; }
+}
+@media (max-width:540px) {
+ .nl-theme-control { order:0; margin-left:0; }
+ .nl-theme-control select { min-width:128px; max-width:42vw; }
+}
+@media (prefers-reduced-motion:reduce) { body { transition:none; } }

@@ -1,0 +1,59 @@
+{
+  "number": "50",
+  "code": "NF-08",
+  "slug": "eeg-simulado",
+  "title": "Actividad electroencefalográfica simulada",
+  "parts": [
+    [
+      "Electrodos",
+      "Registran diferencias de potencial respecto de una referencia."
+    ],
+    [
+      "Corteza cerebral",
+      "Contribuye al EEG por actividad postsináptica sincronizada de poblaciones neuronales."
+    ],
+    [
+      "Amplificador",
+      "Amplifica diferencias de potencial."
+    ],
+    [
+      "Frecuencia",
+      "Número de ciclos por segundo, en Hz."
+    ],
+    [
+      "Amplitud",
+      "Magnitud de la señal, en microvoltios."
+    ],
+    [
+      "Espectro",
+      "Representa la distribución de potencia por frecuencia."
+    ]
+  ],
+  "note": "Las bandas se superponen entre estados funcionales; no identifican por sí solas atención, emociones ni diagnósticos. La amplitud no es una medida directa de intensidad cognitiva.",
+  "quiz": [
+    [
+      "¿Qué mide el EEG?",
+      "Diferencias de potencial",
+      "Pensamientos directamente",
+      "Diferencias de potencial"
+    ],
+    [
+      "¿Qué unidad expresa frecuencia?",
+      "Hz",
+      "µV",
+      "Hz"
+    ],
+    [
+      "¿Una banda alfa diagnostica relajación?",
+      "Sí",
+      "No",
+      "No"
+    ]
+  ],
+  "reference": "https://www.ncbi.nlm.nih.gov/books/NBK390343/",
+  "sha256": "4dc631c49fbb07784f1531deb4e17f1336ef2124a81596eabdb9be144a582b1a",
+  "dimensions": [
+    1122,
+    1402
+  ]
+}

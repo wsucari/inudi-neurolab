@@ -1,0 +1,55 @@
+{
+  "number": "55",
+  "code": "NS-07",
+  "slug": "integracion-multisensorial",
+  "title": "Integración multisensorial",
+  "parts": [
+    [
+      "Corteza parietal posterior",
+      "Integra señales para representación espacial y acción."
+    ],
+    [
+      "Corteza temporal de asociación",
+      "Participa en integración audiovisual y otras señales."
+    ],
+    [
+      "Corteza prefrontal",
+      "Participa en decisiones según metas y contexto."
+    ],
+    [
+      "Colículo superior",
+      "Participa en orientación multisensorial."
+    ],
+    [
+      "Redes distribuidas",
+      "Combinan señales de acuerdo con contexto y fiabilidad."
+    ]
+  ],
+  "note": "La ponderación por varianza supone señales independientes, insesgadas y de una causa común. No representa todas las formas de integración.",
+  "quiz": [
+    [
+      "¿Qué señal recibe mayor peso en el modelo?",
+      "Menor varianza",
+      "Mayor varianza",
+      "Menor varianza"
+    ],
+    [
+      "¿La integración ocurre en un único centro?",
+      "Sí",
+      "No",
+      "No"
+    ],
+    [
+      "¿El modelo supone independencia?",
+      "Sí",
+      "No",
+      "Sí"
+    ]
+  ],
+  "reference": "https://doi.org/10.1038/415429a",
+  "sha256": "034253f5770c107906680fdd7c1bb5c9cdc847a1982b84b4e94453a3de57a2c1",
+  "dimensions": [
+    798,
+    512
+  ]
+}

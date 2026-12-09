@@ -1,0 +1,1 @@
+Módulo 41. Ilustración IA pendiente de revisión anatómica. Simulación sintética no clínica. Sin dependencia de módulos 39/40. Ejecutar pruebas e instalador desde raíz Laravel. Respaldos en backups/stress41-*.

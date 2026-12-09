@@ -1,0 +1,206 @@
+{
+  "neurona": {
+    "title": "Neurona multipolar",
+    "file": "neurona.webp",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "2b3889da1cd1d95657a355838bac55b77a8ef532ab52a6e163cb2bc320deb73f",
+    "parts": [
+      [
+        "Dendritas",
+        "Reciben numerosas señales sinápticas."
+      ],
+      [
+        "Soma",
+        "Mantiene el metabolismo celular e integra señales."
+      ],
+      [
+        "Núcleo",
+        "Contiene ADN y regula la expresión génica."
+      ],
+      [
+        "Axón",
+        "Propaga potenciales de acción."
+      ],
+      [
+        "Vaina de mielina",
+        "Favorece la conducción rápida al aislar segmentos axonales."
+      ],
+      [
+        "Nodos de Ranvier",
+        "Regeneran el potencial de acción en axones mielinizados."
+      ],
+      [
+        "Terminales sinápticas",
+        "En sinapsis químicas liberan neurotransmisores."
+      ]
+    ],
+    "origin": "Ilustración generada mediante IA; no es fotografía ni reconstrucción clínica. Pendiente de revisión especializada."
+  },
+  "medula": {
+    "title": "Médula espinal",
+    "file": "medula.webp",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "c1ba3d03fadf3d7f1b6106912a96994841b3920bda2d0ab00df63460f1114e4e",
+    "parts": [
+      [
+        "Sustancia gris",
+        "Integra señales y circuitos locales, incluidos reflejos."
+      ],
+      [
+        "Sustancia blanca",
+        "Contiene vías ascendentes y descendentes."
+      ],
+      [
+        "Asta dorsal",
+        "Procesa información sensitiva."
+      ],
+      [
+        "Asta ventral",
+        "Contiene motoneuronas somáticas."
+      ],
+      [
+        "Canal central",
+        "Puede contener líquido cefalorraquídeo; su permeabilidad varía en adultos."
+      ],
+      [
+        "Raíz dorsal",
+        "Conduce aferencias sensitivas."
+      ],
+      [
+        "Raíz ventral",
+        "Conduce eferencias motoras somáticas y, según el nivel, autónomas."
+      ]
+    ],
+    "origin": "Ilustración generada mediante IA; no es fotografía ni reconstrucción clínica. Pendiente de revisión especializada."
+  },
+  "raices": {
+    "title": "Raíces espinales",
+    "file": "raices.webp",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "7856acd95dd72eae226ddc46929abcc6e9cf80ec6854cc108c7408c865053bb6",
+    "parts": [
+      [
+        "Médula espinal",
+        "Integra circuitos y conduce señales."
+      ],
+      [
+        "Raíz dorsal",
+        "Lleva aferencias sensitivas hacia la médula."
+      ],
+      [
+        "Ganglio dorsal",
+        "Contiene cuerpos celulares de neuronas sensitivas seudounipolares."
+      ],
+      [
+        "Raíz ventral",
+        "Lleva eferencias desde la médula."
+      ],
+      [
+        "Nervio espinal",
+        "Contiene fibras sensitivas y motoras."
+      ]
+    ],
+    "origin": "Ilustración generada mediante IA; no es fotografía ni reconstrucción clínica. Pendiente de revisión especializada."
+  },
+  "ciatico": {
+    "title": "Nervio ciático",
+    "file": "ciatico.webp",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "3b31cd0a91f6b17f0fefe9299189c77fa95e5bd676d5e254b2b03a825eb06699",
+    "parts": [
+      [
+        "Ramos anteriores L4–S3",
+        "Contribuyen al plexo sacro y al nervio ciático."
+      ],
+      [
+        "Nervio ciático",
+        "Transporta fibras motoras y sensitivas del miembro inferior."
+      ],
+      [
+        "Nervio tibial",
+        "Inerva músculos posteriores de la pierna y regiones plantares."
+      ],
+      [
+        "Nervio fibular común",
+        "Sus ramas inervan compartimentos anterior y lateral de la pierna y gran parte del dorso del pie."
+      ],
+      [
+        "Isquiotibiales",
+        "Participan en flexión de rodilla; la mayoría también en extensión de cadera."
+      ]
+    ],
+    "origin": "Ilustración generada mediante IA; no es fotografía ni reconstrucción clínica. Pendiente de revisión especializada."
+  },
+  "vago": {
+    "title": "Nervio vago",
+    "file": "vago.webp",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "9ad8a6b8c3261f8bfaaeec561ce4251b7c85300c2966dfc5d3c1b804e952a80a",
+    "parts": [
+      [
+        "Bulbo raquídeo",
+        "Contiene núcleos asociados con el nervio vago."
+      ],
+      [
+        "Nervio vago (X)",
+        "Nervio mixto con aferencias viscerales y eferencias motoras y parasimpáticas."
+      ],
+      [
+        "Faringe y laringe",
+        "Sus ramas participan en deglución y fonación."
+      ],
+      [
+        "Corazón",
+        "La actividad parasimpática vagal reduce la frecuencia cardíaca."
+      ],
+      [
+        "Pulmones",
+        "Participa en regulación bronquial y reflejos respiratorios."
+      ],
+      [
+        "Estómago e intestino",
+        "Modula motilidad y secreción hasta aproximadamente la flexura cólica izquierda; no todo el intestino recibe inervación vagal."
+      ]
+    ],
+    "origin": "Ilustración generada mediante IA; no es fotografía ni reconstrucción clínica. Pendiente de revisión especializada."
+  },
+  "sagital": {
+    "title": "Corte sagital cerebral",
+    "file": "sagital.webp",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "d0ff44380b96cd801e87cdf3a0eaf5e49ab9a7db7980f463d3a79250f57d94a4",
+    "parts": [
+      [
+        "Lóbulo frontal",
+        "Participa en control motor y funciones ejecutivas, entre otras."
+      ],
+      [
+        "Cuerpo calloso",
+        "Conecta regiones de ambos hemisferios."
+      ],
+      [
+        "Tálamo",
+        "Participa en relevo sensorial, excepto la vía olfativa inicial, y circuitos motores y cognitivos."
+      ],
+      [
+        "Hipotálamo",
+        "Regula homeostasis y funciones endocrinas y autónomas."
+      ],
+      [
+        "Tronco encefálico",
+        "Participa en regulación vital, alerta y conducción de señales."
+      ],
+      [
+        "Cerebelo",
+        "Participa en coordinación, equilibrio y aprendizaje motor."
+      ]
+    ],
+    "origin": "Ilustración generada mediante IA; no es fotografía ni reconstrucción clínica. Pendiente de revisión especializada."
+  }
+}

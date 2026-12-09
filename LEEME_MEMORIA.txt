@@ -1,0 +1,5 @@
+INUDI NeuroLab - Modulo 13. Instalar sobre modulo 12.
+Respaldar config/neurolab_labs.php y app/Http/Controllers/Laboratory/LibraryController.php antes de extraer.
+Ejecutar php artisan optimize:clear, php artisan view:cache y node tests/neurolab/memory.test.cjs.
+Abrir /laboratorios/memoria con cuenta activa. No requiere migraciones ni Vite.
+Tareas educativas no validadas. Resultados locales temporales, CSV voluntario. No contiene datos personales ni envia respuestas al servidor. Los ensayos cancelados pueden quedar parciales. El intervalo diferido es breve y no controla el repaso. No usar como diagnostico ni como instrumento de investigacion validado.

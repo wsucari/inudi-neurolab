@@ -1,0 +1,2 @@
+<?php
+$d=dirname(__DIR__,2).'/public/neurolab/images/43/';$c=json_decode(file_get_contents($d.'catalog.json'),true,512,JSON_THROW_ON_ERROR);$i=getimagesize($d.'cognicion.webp');$checks=[$i!==false,$i[0]===1536,$i[1]===1024,$i['mime']==='image/webp',hash_file('sha256',$d.'cognicion.webp')===$c['sha256'],count($c['structures'])===6,count($c['units'])===5,count($c['quiz'])===6];foreach($c['quiz'] as $q)$checks[]=isset($q[1][$q[2]])&&$q[3]!=='';foreach($checks as $v)if(!$v)throw new RuntimeException('Comprobacion fallida');echo count($checks)." comprobaciones correctas.\n";

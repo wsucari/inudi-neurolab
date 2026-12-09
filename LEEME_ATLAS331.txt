@@ -1,0 +1,39 @@
+INUDI NeuroLab - 33.1 Atlas cerebral de precision
+
+Requisitos: Laravel 12, modulo 33 operativo, Node y Vite con three instalado.
+No sustituye el GLB previo. No requiere migraciones ni paquetes npm adicionales.
+Datos: OpenNeuro ds006128, sub-01, snapshot 1.0.11, CC0.
+DOI: 10.18112/openneuro.ds006128.v1.0.11
+Referencia cortical: Destrieux et al. 2010, DOI 10.1016/j.neuroimage.2010.06.010.
+
+Desde raiz del proyecto:
+  powershell -NoProfile -ExecutionPolicy Bypass -File tools/neurolab/modelo-atlas331.ps1
+  node tests/neurolab/atlas331.test.cjs
+  node tests/neurolab/atlas331-datos.cjs
+  php tools/neurolab/integrar-atlas331.php
+  php artisan optimize:clear
+  npm run build
+  php artisan view:cache
+  php artisan route:list --path=atlas-cerebral
+
+Los seis binarios no estan incluidos en el ZIP. Se descargan y se verifican con
+SHA256 de la instantanea publicada. Si un archivo falla no se activa un sustituto.
+El modelo de superficie es original del sujeto, no un cerebro medio poblacional.
+El visor clasifica cada triangulo por mayoria de etiquetas de sus tres vertices.
+Los limites de las parcelas son aproximados; en empates se usa el primer vertice.
+No hay mallas profundas nuevas; estas se localizan en cortes T1 segmentados.
+El visor de cortes usa el espacio coronal conformado (256 cubico, 1 mm); no realiza
+registro automatico entre distintos sujetos ni reconstruccion de nuevos nucleos.
+La sincronizacion entre 3D y cortes se hace por codigo anatomico. La seccion de
+mayor extension se calcula en el plano elegido. No se dibujan coordenadas ficticias.
+Se ofrecen 74 nombres corticales por hemisferio (148 posibles), mas 35 etiquetas
+internas seleccionadas. El contador informa las parcelas reconocidas realmente.
+La tabla anatomica de FreeSurfer contiene codigos adicionales que pueden aparecer
+sin ficha traducida. No se afirma cobertura de cada estructura microscopica.
+El archivo de datos se verifica al abrir la pagina. El navegador necesita WebGL y
+DecompressionStream (Chrome o Edge recientes). El coste de memoria y fluidez se
+han de verificar en el equipo del usuario. Las fichas requieren revision experta.
+El instalador respalda cuatro archivos centrales; no modifica el modelo anterior.
+La prueba atlas331.test.cjs usa fixtures sinteticos. atlas331-datos.cjs requiere
+los seis binarios autenticos. No se ha ejecutado la segunda prueba en el entorno
+que creo el paquete porque el acceso de red a los binarios no estaba disponible.

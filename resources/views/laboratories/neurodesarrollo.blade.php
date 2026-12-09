@@ -1,0 +1,21 @@
+@extends('layouts.app')
+@section('title','Neurodesarrollo humano')
+@push('styles')
+<link rel="stylesheet" href="{{ asset('neurolab/images/37/dev.css') }}">
+@endpush
+@section('content')
+@php($units = json_decode(file_get_contents(public_path('neurolab/images/37/catalog.json')), true, 512, JSON_THROW_ON_ERROR))
+<article id="dev37">
+<a href="{{ route('labs.index') }}">← Biblioteca científica</a>
+<header><p>NA-08 · NEUROANATOMÍA · 50 MIN</p><h1>Neurodesarrollo humano</h1><p>Identifique mecanismos celulares y explique cómo se organizan los circuitos nerviosos a lo largo de la vida.</p></header>
+<section><h2>01 · Atlas de formación del sistema nervioso</h2><a href="{{ asset('neurolab/images/37/formacion.webp') }}" target="_blank" rel="noopener"><img src="{{ asset('neurolab/images/37/formacion.webp') }}" alt="Ilustración de neurulación, proliferación, migración y diferenciación"></a><p>Ilustración generada por IA, no micrografía ni escala anatómica. Abra para ampliar. La glía radial representa una ruta de migración, no la única; la mielina dibujada en diferenciación corresponde a otro mecanismo.</p></section>
+<section><h2>02 · Ocho mecanismos del desarrollo</h2><p>Los procesos se superponen. Seleccione una unidad para revisar nombres, funciones y periodo aproximado.</p>@foreach($units as $i=>$u)<details @if($i===0) open @endif><summary>NA-08.{{ sprintf('%02d',$i+1) }} · {{ $u['name'] }}</summary><p><strong>Estructuras:</strong> {{ $u['structures'] }}</p><p><strong>Función:</strong> {{ $u['function'] }}</p><p><strong>Periodo:</strong> {{ $u['period'] }}</p></details>@endforeach</section>
+<section><h2>03 · Conexiones y mielina</h2><div class="d37-grid"><figure><a href="{{ asset('neurolab/images/37/sinapsis.webp') }}" target="_blank" rel="noopener"><img loading="lazy" src="{{ asset('neurolab/images/37/sinapsis.webp') }}" alt="Comparación ilustrativa de eficacia sináptica"></a><figcaption>Recurso reutilizado del módulo 36.5: eficacia sináptica, no medición de poda o sinaptogénesis. El aprendizaje no siempre aumenta las conexiones.</figcaption></figure><figure><a href="{{ asset('neurolab/images/37/neurona.webp') }}" target="_blank" rel="noopener"><img loading="lazy" src="{{ asset('neurolab/images/37/neurona.webp') }}" alt="Neurona con axón mielinizado y nodos de Ranvier"></a><figcaption>Recurso reutilizado del módulo 36.3.1: mielina y nodos, no secuencia temporal de mielinización.</figcaption></figure></div></section>
+<section><h2>04 · Práctica: refinamiento de conexiones</h2><p>Modelo aritmético hipotético, sin calibración biológica. No representa edades, densidades reales ni predice aprendizaje.</p><label>Conexiones iniciales <output id="d37-nv"></output><input id="d37-n" type="range" min="10" max="100" value="50"></label><label>Conexiones nuevas <output id="d37-av"></output><input id="d37-a" type="range" min="0" max="50" value="20"></label><label>Porcentaje eliminado después de la formación <output id="d37-pv"></output><input id="d37-p" type="range" min="0" max="100" value="30"></label><p aria-live="polite" id="d37-result"></p><meter id="d37-meter" min="0" max="150"></meter><p>Compare 0 %, 30 % y 60 %. Explique por qué la cantidad total no permite inferir la calidad funcional de una red.</p></section>
+<section><h2>05 · Autoevaluación formativa</h2><form id="d37-quiz">@foreach($units as $i=>$u)<fieldset data-correct="{{ $u['correct'] }}"><legend>{{ $i+1 }}. {{ $u['question'] }}</legend>@foreach($u['options'] as $j=>$o)<label><input type="radio" required name="q{{ $i }}" value="{{ $j }}"> {{ $o }}</label>@endforeach<p class="d37-feedback" aria-live="polite"></p></fieldset>@endforeach<button type="submit">Comprobar respuestas</button> <button type="reset">Reiniciar</button><p id="d37-score" aria-live="polite"></p></form><p>Evaluación local, sin registro institucional automático.</p></section>
+<section><h2>06 · Referencias y límites</h2><p><a href="https://www.ncbi.nlm.nih.gov/books/NBK225562/">National Research Council, The Developing Brain</a> · <a href="https://developingchild.harvard.edu/key-concept/timing-and-critical-periods/">Harvard, Timing and Critical Periods</a>. Láminas IA pendientes de revisión especializada; no aptas para diagnóstico.</p></section>
+</article>
+@endsection
+@push('scripts')
+<script src="{{ asset('neurolab/images/37/dev.js') }}" defer></script>
+@endpush

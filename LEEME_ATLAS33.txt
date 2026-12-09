@@ -1,0 +1,14 @@
+INUDI NeuroLab - Modulo 33
+1. Extraer en la raiz del proyecto (los siete archivos vacios seran completados).
+2. php tools/neurolab/integrar-atlas33.php
+3. powershell -NoProfile -File tools/neurolab/modelo-atlas33.ps1
+4. php artisan optimize:clear
+5. npm run build
+6. php tests/neurolab/atlas-advanced-test.php
+7. php artisan serve
+Ruta: /laboratorios/atlas-cerebral/avanzado
+No requiere migraciones ni nuevas dependencias (Three.js ya instalado).
+La integracion respalda y modifica solamente web.php, app.js, layout y manifest.
+Se mantiene el atlas original. No se registra como actividad evaluable ni almacena notas.
+Los recortes son planos de recorte de superficie, no cortes volumetricos MRI.
+El modelo se descarga por separado, y se rechaza si no coincide con el hash conocido.

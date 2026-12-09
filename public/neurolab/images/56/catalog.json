@@ -1,0 +1,52 @@
+{
+  "code": "NE-06",
+  "title": "Condicionamiento clásico y operante",
+  "slug": "condicionamiento",
+  "parts": [
+    [
+      "Cerebelo",
+      "Participa en el aprendizaje asociativo de algunas respuestas motoras, como el parpadeo condicionado."
+    ],
+    [
+      "Amígdala",
+      "Participa en asociaciones de relevancia afectiva."
+    ],
+    [
+      "Estriado",
+      "Interviene en el aprendizaje instrumental y selección de acciones."
+    ],
+    [
+      "Hipocampo",
+      "Contribuye a representar el contexto."
+    ],
+    [
+      "Corteza prefrontal",
+      "Participa en el control de acciones y valoración de consecuencias."
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué se asocia en el condicionamiento clásico?",
+      "Estímulos",
+      "Solo movimientos",
+      "Estímulos"
+    ],
+    [
+      "¿Qué define el reforzamiento?",
+      "Aumenta la conducta futura",
+      "Siempre es un premio material",
+      "Aumenta la conducta futura"
+    ],
+    [
+      "¿La extinción borra necesariamente el aprendizaje?",
+      "No",
+      "Sí",
+      "No"
+    ]
+  ],
+  "reference": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+  "note": "Lámina nueva. La señal comienza como estímulo neutro; solo después de aprender la asociación se denomina condicionado. Los circuitos dibujados son conceptuales.",
+  "sha256": "3176747c6af986964a8dc4fc4ff429580a1a6dcce53f59dfc82ed36aeb513ab3",
+  "width": 1536,
+  "height": 1024
+}

@@ -1,0 +1,7 @@
+Modulo 06 - Atlas didactico 3D. Requiere modulo 05 y three instalado.
+Reemplaza config/neurolab_labs.php y LibraryController.php del modulo 05 original. Respalde ambos si los personalizo.
+Copie carpetas al proyecto. Agregue al final de resources/js/app.js:
+if (document.getElementById('atlas-neurolab')) import('./neurolab/atlas.js');
+Ejecute npm run build, php artisan optimize:clear y php artisan view:cache.
+No requiere migraciones ni rutas nuevas. Abra /laboratorios/atlas-cerebral con cuenta activa.
+Modelo geometrico aproximado, no contiene cortes anatomicos reales ni registra notas.

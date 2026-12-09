@@ -1,0 +1,11 @@
+INUDI NeuroLab - Modulo 30
+1. Detener servidor y procesos que escriban SQLite. Respaldar base, WAL/SHM si existen, bootstrap/app.php, routes/web.php y layouts/app.blade.php fuera de public. Proteger las copias con permisos de Windows y cifrado institucional.
+2. Extraer ZIP en raiz. La plantilla procede del M29; conservar personalizaciones locales.
+3. Agregar una sola vez a routes/web.php: require __DIR__.'/neurolab-audit.php';
+4. Ejecutar php artisan migrate antes de habilitar el middleware.
+5. En bootstrap/app.php, dentro del callback existente ->withMiddleware(function (Middleware $middleware): void { ... }), agregar:
+   $middleware->web(append: [\App\Http\Middleware\NeurolabAudit::class]);
+   No duplicar el callback ni eliminar configuracion previa.
+6. php artisan optimize:clear; php artisan view:cache; php artisan route:list --path=admin/auditoria; php tests/neurolab/audit-test.php
+7. Probar con cuentas ficticias. Verificar acceso admin y rechazo de otros roles; consultar eventos tras navegar y realizar acciones. No usar datos reales hasta validar.
+Alcance: bitacora de solicitudes con nombre de ruta, metodo, estado HTTP, ID/rol y fecha. No registra URL, IP, cuerpos, claves, tokens ni respuestas. No es auditoria de cambios por entidad ni prueba de exito de negocio. Algunas solicitudes rechazadas antes del middleware y excepciones no convertidas pueden quedar fuera. Fallos de escritura se notifican en log y no bloquean la operacion; revisar alertas. No es inmutable ante un administrador de base de datos. No hay purga automatica: definir retencion y revisar crecimiento. No expone exportacion ni borrado web. No protege descargas estaticas fuera de Laravel. El respaldo es operativo, no un sistema automatizado de recuperacion. Antes de produccion: HTTPS, APP_DEBUG=false, cookies seguras, secretos fuera del repositorio, SMTP real, permisos minimos, retencion y restauracion probada. No rotar APP_KEY sin plan. Pruebas de politica aisladas, no pruebas de integracion Laravel.

@@ -1,0 +1,154 @@
+{
+  "image": {
+    "file": "sueno.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "32c457c7f0d8b3627960a6d60b254c78f6ac9e89960382c0480084b664adc5a1"
+  },
+  "structures": [
+    [
+      "Retina",
+      "Células ganglionares retinianas fotosensibles, que contienen melanopsina, transmiten información luminosa al reloj circadiano."
+    ],
+    [
+      "Quiasma óptico",
+      "Región de cruce parcial de fibras ópticas; el núcleo supraquiasmático se sitúa por encima de este."
+    ],
+    [
+      "Núcleo supraquiasmático (NSQ)",
+      "En el hipotálamo anterior, coordina ritmos circadianos y se sincroniza con señales luminosas."
+    ],
+    [
+      "Hipotálamo",
+      "Contiene circuitos de promoción del sueño y de vigilia, incluidos sistemas de orexina."
+    ],
+    [
+      "Glándula pineal",
+      "Secreta melatonina bajo control circadiano indirecto; la luz nocturna puede reducir su secreción."
+    ],
+    [
+      "Tálamo",
+      "Participa en la transmisión sensorial y en la generación de husos del sueño mediante circuitos talamocorticales."
+    ],
+    [
+      "Tronco encefálico",
+      "Participa en la regulación de vigilia, transiciones de sueño y atonía muscular típica del REM."
+    ],
+    [
+      "Hipocampo",
+      "Participa en la memoria episódica y en la reactivación de representaciones durante el sueño."
+    ],
+    [
+      "Neocorteza",
+      "Participa en redes de memoria y en las oscilaciones lentas del sueño NREM."
+    ]
+  ],
+  "units": [
+    [
+      "Reloj circadiano",
+      "El NSQ coordina ritmos de aproximadamente 24 horas. La luz es una señal ambiental importante; la dirección de los cambios de fase depende del momento de exposición."
+    ],
+    [
+      "Homeostasis del sueño",
+      "La presión de sueño generalmente aumenta durante la vigilia y disminuye durante el sueño. Interactúa con la regulación circadiana, no equivale a un cronómetro clínico."
+    ],
+    [
+      "NREM N1",
+      "Transición entre vigilia y sueño; actividad EEG de baja amplitud y frecuencia mixta, con reducción del ritmo alfa."
+    ],
+    [
+      "NREM N2",
+      "Se caracteriza por husos del sueño y complejos K."
+    ],
+    [
+      "NREM N3",
+      "Sueño de ondas lentas, más frecuente en la primera parte de una noche típica."
+    ],
+    [
+      "REM",
+      "Actividad cerebral de frecuencia mixta, movimientos oculares rápidos y reducción del tono muscular esquelético. Los sueños también pueden ocurrir en NREM."
+    ],
+    [
+      "Sueño y memoria",
+      "La reactivación hipocampal, los husos talámicos y las oscilaciones corticales lentas se estudian como mecanismos de consolidación. La contribución de REM y NREM depende del tipo de memoria; no existe una equivalencia exclusiva entre fase y memoria."
+    ],
+    [
+      "Aplicación educativa",
+      "Organizar horarios regulares, evitar convertir la privación de sueño en práctica experimental y comparar estrategias de estudio sin inducir cambios de sueño. No se estima la capacidad individual de aprendizaje a partir de este laboratorio."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "¿Dónde se encuentra el reloj circadiano central?",
+      "options": [
+        "Cerebelo",
+        "Núcleo supraquiasmático del hipotálamo",
+        "Médula espinal"
+      ],
+      "correct": 1,
+      "why": "El NSQ recibe información luminosa de la retina y coordina ritmos circadianos."
+    },
+    {
+      "q": "¿Qué ocurre típicamente con la presión homeostática durante la vigilia?",
+      "options": [
+        "Aumenta",
+        "Desaparece",
+        "Siempre permanece constante"
+      ],
+      "correct": 0,
+      "why": "La vigilia prolongada incrementa la presión de sueño en el modelo homeostático."
+    },
+    {
+      "q": "¿Qué fenómenos caracterizan N2?",
+      "options": [
+        "Solo movimientos oculares rápidos",
+        "Ausencia total de actividad cerebral",
+        "Husos del sueño y complejos K"
+      ],
+      "correct": 2,
+      "why": "Son rasgos electroencefalográficos de N2."
+    },
+    {
+      "q": "¿En qué fase son características las ondas lentas?",
+      "options": [
+        "N3",
+        "REM exclusivamente",
+        "Vigilia exclusivamente"
+      ],
+      "correct": 0,
+      "why": "N3 corresponde al sueño NREM de ondas lentas."
+    },
+    {
+      "q": "¿Los sueños ocurren exclusivamente en REM?",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": 1,
+      "why": "También se reportan sueños durante NREM."
+    },
+    {
+      "q": "¿El gráfico simulado permite diagnosticar un trastorno del sueño?",
+      "options": [
+        "Sí",
+        "No"
+      ],
+      "correct": 1,
+      "why": "Los datos son hipotéticos, no registros EEG, EOG ni EMG."
+    }
+  ],
+  "references": [
+    [
+      "NINDS. Brain Basics: Understanding Sleep.",
+      "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+    ],
+    [
+      "Brodt et al. (2023). Sleep—A brain-state serving systems memory consolidation. Neuron, 111, 1050–1075.",
+      "https://doi.org/10.1016/j.neuron.2023.03.005"
+    ],
+    [
+      "Rasch y Born (2013). About sleep’s role in memory. Physiological Reviews, 93.",
+      "https://doi.org/10.1152/physrev.00032.2012"
+    ]
+  ]
+}

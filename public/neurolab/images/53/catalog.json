@@ -1,0 +1,55 @@
+{
+  "number": "53",
+  "code": "NS-05",
+  "slug": "sistema-gustativo",
+  "title": "Sistema gustativo",
+  "parts": [
+    [
+      "Papilas fungiformes",
+      "Algunas contienen botones gustativos."
+    ],
+    [
+      "Papilas circunvaladas",
+      "Contienen numerosos botones gustativos."
+    ],
+    [
+      "Poro gustativo",
+      "Permite contacto de sustancias disueltas con células receptoras."
+    ],
+    [
+      "Células receptoras",
+      "Transducen estímulos químicos por mecanismos diversos."
+    ],
+    [
+      "Fibras aferentes",
+      "Transmiten información por nervios VII, IX y X según región."
+    ]
+  ],
+  "note": "No existe un mapa rígido de sabores en la lengua. Las curvas son hipotéticas y no modelan mecanismos específicos de cada modalidad.",
+  "quiz": [
+    [
+      "¿Qué estructura contiene células receptoras?",
+      "Botón gustativo",
+      "Huso muscular",
+      "Botón gustativo"
+    ],
+    [
+      "¿Existe un mapa rígido de sabores?",
+      "Sí",
+      "No",
+      "No"
+    ],
+    [
+      "¿El gusto y el sabor son idénticos?",
+      "Sí",
+      "No",
+      "No"
+    ]
+  ],
+  "reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+  "sha256": "d721474db67a5842f0f361bd937529fe0cf1c5f7d87c380a9af7ed62ddf95e7f",
+  "dimensions": [
+    473,
+    510
+  ]
+}

@@ -1,0 +1,5 @@
+INUDI NeuroLab - Modulo 34. Catalogo curricular.
+Extraer en la raiz del proyecto y ejecutar php tools/neurolab/integrar-catalog34.php.
+El instalador modifica solo index() del controlador original del modulo 18 y el manifiesto; conserva show(), rutas, permisos y configuracion de asignaciones. Si el controlador no coincide, se detiene sin modificar archivos centrales. Los archivos nuevos se incorporan al extraer el ZIP.
+Ejecutar php artisan optimize:clear, php artisan view:cache, php tests/neurolab/catalog34-test.php.
+Abrir /laboratorios. No se requieren migraciones ni Vite. Los componentes integrados abren el laboratorio contenedor; no se crean nuevas actividades ni se altera la evaluacion. Las fichas son objetivos curriculares, no validacion cientifica. El estado disponible refleja publicacion y ruta, no prueba funcional de cada vista. El atlas original queda como recurso complementario.

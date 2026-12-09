@@ -1,0 +1,1 @@
+Modulos 56-58. Imagen 56 nueva; 57 y 58 reutilizadas, identificadas como complementarias. Modelos sinteticos, sin validacion clinica. Instalar desde raiz Laravel con pruebas y herramientas indicadas. No requiere red. Referencia adicional 56: https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning

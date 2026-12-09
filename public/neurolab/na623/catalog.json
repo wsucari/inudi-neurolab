@@ -1,0 +1,105 @@
+{
+  "nerves": [
+    {
+      "id": "I",
+      "name": "Olfatorio",
+      "type": "Sensitivo",
+      "origin": "Epitelio olfatorio y bulbo",
+      "function": "Olfacción",
+      "passage": "Lámina cribosa"
+    },
+    {
+      "id": "II",
+      "name": "Óptico",
+      "type": "Sensitivo",
+      "origin": "Retina y diencéfalo",
+      "function": "Visión; aferencia del reflejo pupilar",
+      "passage": "Conducto óptico"
+    },
+    {
+      "id": "III",
+      "name": "Oculomotor",
+      "type": "Motor",
+      "origin": "Mesencéfalo ventral",
+      "function": "Movimientos oculares, elevación del párpado, acomodación y constricción pupilar",
+      "passage": "Fisura orbitaria superior"
+    },
+    {
+      "id": "IV",
+      "name": "Troclear",
+      "type": "Motor",
+      "origin": "Mesencéfalo dorsal",
+      "function": "Inerva el músculo oblicuo superior",
+      "passage": "Fisura orbitaria superior"
+    },
+    {
+      "id": "V",
+      "name": "Trigémino",
+      "type": "Mixto",
+      "origin": "Puente lateral",
+      "function": "Sensibilidad facial y masticación",
+      "passage": "V1: fisura orbitaria superior; V2: foramen redondo; V3: foramen oval"
+    },
+    {
+      "id": "VI",
+      "name": "Abducens",
+      "type": "Motor",
+      "origin": "Unión pontobulbar medial",
+      "function": "Inerva el recto lateral; abducción ocular",
+      "passage": "Fisura orbitaria superior"
+    },
+    {
+      "id": "VII",
+      "name": "Facial",
+      "type": "Mixto",
+      "origin": "Unión pontobulbar lateral",
+      "function": "Expresión facial, gusto anterior de la lengua, lagrimación y salivación submandibular y sublingual",
+      "passage": "Meato acústico interno; salida estilomastoidea del componente motor"
+    },
+    {
+      "id": "VIII",
+      "name": "Vestibulococlear",
+      "type": "Sensitivo",
+      "origin": "Unión pontobulbar lateral",
+      "function": "Audición y equilibrio",
+      "passage": "Meato acústico interno"
+    },
+    {
+      "id": "IX",
+      "name": "Glosofaríngeo",
+      "type": "Mixto",
+      "origin": "Bulbo, surco retroolivar",
+      "function": "Gusto posterior de la lengua, sensibilidad faríngea, estilofaríngeo y secreción parotídea",
+      "passage": "Foramen yugular"
+    },
+    {
+      "id": "X",
+      "name": "Vago",
+      "type": "Mixto",
+      "origin": "Bulbo, surco retroolivar",
+      "function": "Fonación, deglución, sensibilidad visceral y control parasimpático toracoabdominal",
+      "passage": "Foramen yugular"
+    },
+    {
+      "id": "XI",
+      "name": "Accesorio",
+      "type": "Motor",
+      "origin": "Médula cervical superior",
+      "function": "Inerva esternocleidomastoideo y trapecio",
+      "passage": "Entra por foramen magno; sale por foramen yugular"
+    },
+    {
+      "id": "XII",
+      "name": "Hipogloso",
+      "type": "Motor",
+      "origin": "Bulbo, surco preolivar",
+      "function": "Movimientos de la lengua, excepto el palatogloso",
+      "passage": "Conducto hipogloso"
+    }
+  ],
+  "image": {
+    "width": 1199,
+    "height": 1312,
+    "sha256": "6cddd67071b57f4c948ea15b694e761c0f85f62d0334515cf5a6fd732dd2e823"
+  }
+}

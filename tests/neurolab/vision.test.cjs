@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const path=require('node:path');
+const context={module:{exports:{}}};
+vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../../public/neurolab/vision.js'),'utf8'),context);
+const {focus,idealPower,response,hemisphere}=context.module.exports;
+assert(Math.abs(focus(100,idealPower(100)).error)<1e-9);
+assert(idealPower(20)>idealPower(200));
+assert(focus(100,65).error<0);
+assert(focus(100,55).error>0);
+assert(focus(100,60,-2).image>focus(100,60).image);
+assert(response(0).rods===0&&response(0).cones===0);
+assert(response(10).rods>response(10).cones);
+assert(hemisphere('left')==='derecho'&&hemisphere('right')==='izquierdo');
+console.log('8 pruebas del modelo visual: correctas.');

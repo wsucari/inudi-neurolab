@@ -1,0 +1,139 @@
+{
+  "image_sha256": "efa1c2ce1026a987ad5c2a3ecdc5cc7231cf839b69acfdae8c13709ceb9e6383",
+  "units": [
+    [
+      "Variabilidad",
+      "Las capacidades y necesidades dependen de la persona, la tarea y el contexto; no son estilos fijos."
+    ],
+    [
+      "Implicación",
+      "Ofrecer opciones pertinentes, metas claras, apoyo y pertenencia."
+    ],
+    [
+      "Representación",
+      "Ofrecer texto accesible, audio con transcripción y explicaciones visuales equivalentes."
+    ],
+    [
+      "Acción y expresión",
+      "Variar herramientas y modos de respuesta sin alterar la competencia evaluada."
+    ],
+    [
+      "Neurodiversidad",
+      "Reconocer diferencias sin convertirlas en déficits universales ni inferir diagnósticos."
+    ],
+    [
+      "Neuromitos",
+      "Examinar la evidencia antes de aceptar afirmaciones sobre hemisferios, estilos o el 10 % del cerebro."
+    ]
+  ],
+  "structures": [
+    [
+      "Redes frontoparietales",
+      "Participan en control de metas y atención; no constituyen un perfil de aprendizaje."
+    ],
+    [
+      "Hipocampo",
+      "Participa en formación de recuerdos episódicos y asociaciones."
+    ],
+    [
+      "Cortezas sensoriales",
+      "Procesan información sensorial; los canales disponibles no determinan estilos fijos."
+    ],
+    [
+      "Redes de valoración",
+      "Participan en motivación y relevancia contextual; no equivalen a un único principio DUA."
+    ]
+  ],
+  "cases": [
+    [
+      "Video sin subtítulos",
+      "Comprender argumentos de un video",
+      "Añadir subtítulos y transcripción revisados",
+      "Representación"
+    ],
+    [
+      "Exposición oral como única evidencia",
+      "Explicar un concepto científico",
+      "Permitir texto o audio con la misma rúbrica si la oralidad no es el objetivo",
+      "Acción y expresión"
+    ],
+    [
+      "Actividad sin propósito explícito",
+      "Resolver un problema contextual",
+      "Explicitar metas y ofrecer contextos relevantes",
+      "Implicación"
+    ],
+    [
+      "Imagen sin descripción",
+      "Interpretar una figura científica",
+      "Proporcionar descripción textual equivalente",
+      "Representación"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿El DUA clasifica estudiantes en estilos fijos?",
+      [
+        "Sí",
+        "No"
+      ],
+      1,
+      "La variabilidad depende de la tarea y el contexto."
+    ],
+    [
+      "¿Qué ayuda ante un video sin subtítulos?",
+      [
+        "Subtítulos y transcripción",
+        "Más volumen exclusivamente"
+      ],
+      0,
+      "Los formatos equivalentes reducen barreras."
+    ],
+    [
+      "¿Se debe cambiar la competencia al ofrecer opciones?",
+      [
+        "Siempre",
+        "No necesariamente"
+      ],
+      1,
+      "Conservar el objetivo y criterios cuando sea posible."
+    ],
+    [
+      "¿Usamos solo el 10 % del cerebro?",
+      [
+        "No",
+        "Sí"
+      ],
+      0,
+      "Es un neuromito."
+    ],
+    [
+      "¿El DUA es un diagnóstico clínico?",
+      [
+        "Sí",
+        "No"
+      ],
+      1,
+      "Es un marco de diseño pedagógico."
+    ],
+    [
+      "¿Qué facilita la implicación?",
+      [
+        "Metas claras y opciones pertinentes",
+        "Una única actividad obligatoria sin explicación"
+      ],
+      0,
+      "El propósito y las opciones pueden favorecer participación."
+    ]
+  ],
+  "references": [
+    [
+      "CAST (2024). UDL Guidelines 3.0",
+      "https://udlguidelines.cast.org/"
+    ],
+    [
+      "CAST. Universal Design for Learning",
+      "https://www.cast.org/what-we-do/universal-design-for-learning/"
+    ]
+  ]
+}

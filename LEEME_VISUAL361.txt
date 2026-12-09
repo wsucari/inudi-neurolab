@@ -1,0 +1,4 @@
+INUDI NeuroLab 36.1 - Visualizacion biologica 3D
+Requiere modulos 07, 09 y 36 instalados y Three.js existente.
+Ejecutar php tools/neurolab/integrar-visual361.php; php artisan optimize:clear; npm run build; php tests/neurolab/visual361-test.php.
+Conserva los modelos anteriores y agrega un visor compartido. Las pruebas son estructurales. Las superficies, colores y dimensiones son sinteticos y no corresponden a micrografias ni a datos morfometricos. No se certifica hiperrealismo anatomico. La imagen de referencia externa requiere internet. En sinapsis el visor lee el tiempo y parametros del simulador; en neurotransmisores ilustra ocupacion generica; neurona es exploracion estatica. No se guardan datos ni calificaciones. Verificar WebGL y rendimiento local. Para revertir restaurar archivos de backups/visual361-* y recompilar Vite.

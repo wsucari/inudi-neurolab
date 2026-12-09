@@ -1,0 +1,10 @@
+const assert = require('node:assert/strict');
+const { model } = require('../../public/neurolab/synapse.js');
+assert.equal(model(0,100,100,50,'glu').voltage,-70);
+assert.equal(model(15,0,100,50,'glu').cleft,0);
+assert.equal(model(15,100,0,50,'glu').voltage,-70);
+assert.ok(model(15,100,100,50,'glu').voltage>-70);
+assert.ok(model(15,100,100,50,'gaba').voltage<-70);
+assert.ok(model(15,100,100,50,'ach').voltage>-70);
+assert.ok(model(25,100,100,100,'glu').cleft<model(25,100,100,0,'glu').cleft);
+console.log('7 pruebas del modelo: correctas.');

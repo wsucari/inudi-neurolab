@@ -1,0 +1,1 @@
+Modulo 44. Requiere catalogo 34. Ejecutar pruebas PHP y Node, integrar-dua44.php, artisan optimize:clear y view:cache. Ilustracion IA local; lista no validada. No recoge datos personales. Referencias CAST 2024 en catalogo.

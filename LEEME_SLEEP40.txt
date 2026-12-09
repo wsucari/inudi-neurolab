@@ -1,0 +1,7 @@
+INUDI NeuroLab - Modulo 40 - NE-05
+Requiere el modulo 39 y la biblioteca 34. Extraer en la raiz de Laravel.
+Ejecutar php tests/neurolab/sleep40-test.php y node tests/neurolab/sleep40.test.cjs.
+Ejecutar php tools/neurolab/integrar-sleep40.php; php artisan optimize:clear; php artisan view:cache.
+Abrir /laboratorios/sueno-circadiano con una cuenta activa.
+Imagen local generada por IA, no a escala ni validada por especialistas. Hipnograma ficticio y modelo normalizado no clinico. No se recogen datos personales, no se induce privacion de sueno y no se registran notas institucionales. No hay migraciones ni dependencias externas.
+El instalador respalda los cuatro archivos centrales antes de escribir. Para revertir, restaurar dichos archivos desde la carpeta de respaldo indicada por el instalador y limpiar la cache de Laravel.

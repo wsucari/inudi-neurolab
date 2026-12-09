@@ -1,0 +1,5 @@
+INUDI NeuroLab 47.0 - Asistente metodologico local
+Requiere Laravel y catalogo 34. No requiere modulo 46, API ni migraciones.
+Ejecutar node tests/neurolab/assistant47.test.cjs y php tools/neurolab/integrar-assistant47.php; limpiar cache y verificar vistas.
+Ruta: /teacher/asistente-cientifico. Solo docentes activos.
+El motor usa plantillas deterministas y exporta prompts TXT; no ejecuta IA ni transmite datos. No ingresar datos personales. No constituye asesoramiento metodologico validado. Revisar todos los resultados de herramientas externas.

@@ -1,0 +1,7 @@
+INUDI NeuroLab - Modulo 24
+Requiere modulos 19-23. Respaldar SQLite y plantilla antes de instalar.
+Agregar una sola vez a routes/web.php: require __DIR__.'/neurolab-exams.php';
+Ejecutar php artisan migrate, php artisan optimize:clear, php artisan view:cache.
+Pruebas: php tests/neurolab/exam-test.php.
+Seleccion por dificultad, copia del banco al publicar, orden aleatorio y claves opacas.
+No hay guardado de borradores, entrega automatica, reapertura, retiro de examenes ni revision manual en esta version. Las respuestas abiertas no vacias quedan pendientes. Los puntos maximos pueden variar por sorteo. Los vencimientos se actualizan al abrir el intento o iniciar otro; no hay proceso programado. Validar en Laravel local antes de usar datos reales.
