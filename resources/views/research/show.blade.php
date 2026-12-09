@@ -17,23 +17,23 @@
                 <label>Nombre del grupo <input name="name" required maxlength="80"></label> <button class="btn">Añadir grupo</button>
             </form>
             <h2>Activación</h2><p class="muted">La referencia declarada no sustituye la evaluación ni aprobación de un comité de ética. Conserve el consentimiento firmado en un repositorio autorizado separado.</p>
-            <form method="POST" action="{{ route('teacher.research.activate',$p->id) }}">@csrf
-                <p><label>Referencia de aprobación ética <input name="ethics_reference" required maxlength="180"></label></p>
-                <p><label>Versión del consentimiento <input name="consent_version" required maxlength="60"></label></p>
-                <p><label><input type="checkbox" name="ethics_confirm" value="1" required> Confirmo que cuento con aprobación ética aplicable.</label></p>
-                <p><label><input type="checkbox" name="adults_only" value="1" required> El estudio se limita a personas adultas.</label></p>
-                <button class="btn">Activar protocolo</button>
+            <form class="nl-form-grid" method="POST" action="{{ route('teacher.research.activate',$p->id) }}">@csrf
+                <label>Referencia de aprobación ética <input name="ethics_reference" required maxlength="180"></label>
+                <label>Versión del consentimiento <input name="consent_version" required maxlength="60"></label>
+                <label><input type="checkbox" name="ethics_confirm" value="1" required> Confirmo que cuento con aprobación ética aplicable.</label>
+                <label><input type="checkbox" name="adults_only" value="1" required> El estudio se limita a personas adultas.</label>
+                <div class="nl-form-actions"><button class="btn">Activar protocolo</button></div>
             </form>
         @endif
     </section>
     @if($p->status==='active')
         <section class="card"><h2>Registrar participante</h2><p class="muted">Se genera un código aleatorio. No registre identidad ni vincule la participación con las calificaciones.</p>
-            <form method="POST" action="{{ route('teacher.research.participant',$p->id) }}">@csrf
-                <p><label>Grupo <select name="group_id" required>@foreach($groups as $g)<option value="{{ $g->id }}">{{ $g->name }}</option>@endforeach</select></label></p>
-                <p><label>Fecha del consentimiento <input type="date" name="consent_date" max="{{ now()->toDateString() }}" required></label></p>
-                <p><label><input type="checkbox" name="consent_confirm" value="1" required> Confirmo consentimiento informado voluntario documentado.</label></p>
-                <p><label><input type="checkbox" name="adult_confirm" value="1" required> Confirmo mayoría de edad.</label></p>
-                <button class="btn">Generar código</button>
+            <form class="nl-form-grid" method="POST" action="{{ route('teacher.research.participant',$p->id) }}">@csrf
+                <label>Grupo <select name="group_id" required>@foreach($groups as $g)<option value="{{ $g->id }}">{{ $g->name }}</option>@endforeach</select></label>
+                <label>Fecha del consentimiento <input type="date" name="consent_date" max="{{ now()->toDateString() }}" required></label>
+                <label><input type="checkbox" name="consent_confirm" value="1" required> Confirmo consentimiento informado voluntario documentado.</label>
+                <label><input type="checkbox" name="adult_confirm" value="1" required> Confirmo mayoría de edad.</label>
+                <div class="nl-form-actions"><button class="btn">Generar código</button></div>
             </form>
         </section>
     @endif
@@ -48,12 +48,12 @@
                         <p>{{ ['pre'=>'Pretest','post'=>'Postest','single'=>'Medición única'][$m->phase] ?? $m->phase }}: {{ $m->value }} {{ $p->unit }} @if($m->value_b!==null) · {{ $m->value_b }} {{ $p->unit_b }} @endif ({{ $m->observed_on }})</p>
                     @endforeach
                     @if($p->status==='active')
-                        <form method="POST" action="{{ route('teacher.research.measure',[$p->id,$person->id]) }}">@csrf
-                            <p><label>Fase <select name="phase">@foreach($phases as $phase)<option value="{{ $phase }}">{{ ['pre'=>'Pretest','post'=>'Postest','single'=>'Medición única'][$phase] }}</option>@endforeach</select></label></p>
-                            <p><label>{{ $p->outcome }} <input name="value" type="number" step="0.000001" required></label></p>
-                            @if($p->outcome_b)<p><label>{{ $p->outcome_b }} <input name="value_b" type="number" step="0.000001" required></label></p>@endif
-                            <p><label>Fecha <input name="observed_on" type="date" max="{{ now()->toDateString() }}" required></label></p>
-                            <button class="btn">Registrar medición</button>
+                        <form class="nl-form-grid" method="POST" action="{{ route('teacher.research.measure',[$p->id,$person->id]) }}">@csrf
+                            <label>Fase <select name="phase">@foreach($phases as $phase)<option value="{{ $phase }}">{{ ['pre'=>'Pretest','post'=>'Postest','single'=>'Medición única'][$phase] }}</option>@endforeach</select></label>
+                            <label>{{ $p->outcome }} <input name="value" type="number" step="0.000001" required></label>
+                            @if($p->outcome_b)<label>{{ $p->outcome_b }} <input name="value_b" type="number" step="0.000001" required></label>@endif
+                            <label>Fecha <input name="observed_on" type="date" max="{{ now()->toDateString() }}" required></label>
+                            <div class="nl-form-actions"><button class="btn">Registrar medición</button></div>
                         </form>
                     @endif
                     <form method="POST" action="{{ route('teacher.research.withdraw',[$p->id,$person->id]) }}">@csrf

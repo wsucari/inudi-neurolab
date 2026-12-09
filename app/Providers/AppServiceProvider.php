@@ -19,6 +19,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        \App\Services\Security\RequestLimits::register();
+        \Illuminate\Pagination\Paginator::defaultView('components.pagination');
+        \Illuminate\Pagination\Paginator::defaultSimpleView('components.pagination-simple');
     }
 }

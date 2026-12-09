@@ -11,17 +11,26 @@ use App\Http\Middleware\RoleMiddleware;
 
 Route::view('/', 'welcome')->name('home');
 
+Route::get('/verificar-correo', [\App\Http\Controllers\Auth\EmailVerificationController::class,'notice'])->name('verification.notice');
+Route::post('/verificar-correo/reenviar', [\App\Http\Controllers\Auth\EmailVerificationController::class,'send'])->middleware('throttle:verification-email')->name('verification.send');
+Route::get('/verificar-correo/{id}/{hash}', [\App\Http\Controllers\Auth\EmailVerificationController::class,'verify'])
+    ->whereNumber('id')->where('hash','[a-f0-9]{40}')->middleware(['signed','throttle:account-link'])->name('verification.verify');
+
 Route::middleware('guest')->group(function () {
+    Route::get('/recuperar-acceso', [\App\Http\Controllers\Auth\PasswordResetController::class, 'request'])->name('password.request');
+    Route::post('/recuperar-acceso', [\App\Http\Controllers\Auth\PasswordResetController::class, 'email'])->middleware('throttle:password-email')->name('password.email');
+    Route::get('/restablecer-contrasena/{token}', [\App\Http\Controllers\Auth\PasswordResetController::class, 'reset'])->middleware('throttle:account-link')->name('password.reset');
+    Route::post('/restablecer-contrasena', [\App\Http\Controllers\Auth\PasswordResetController::class, 'update'])->middleware('throttle:password-reset')->name('password.update');
     Route::get('/login', [LoginController::class, 'show'])->name('login');
 
     Route::post('/login', [LoginController::class, 'login'])
-        ->middleware('throttle:20,1')->name('login.store');
+        ->middleware('throttle:login')->name('login.store');
 
     Route::get('/registro-docente', [RegisterController::class, 'show'])
         ->name('register');
 
     Route::post('/registro-docente', [RegisterController::class, 'store'])
-        ->middleware('throttle:5,1')->name('register.store');
+        ->middleware('throttle:registration')->name('register.store');
 });
 
 Route::post('/logout', [LoginController::class, 'logout'])

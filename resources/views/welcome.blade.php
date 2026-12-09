@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
 @section('content')
-<main class="container">
-    <section class="hero">
+<main class="container nl-home">
+    <section class="hero card nl-home-hero">
         <div>
-            <p class="accent">LABORATORIO UNIVERSITARIO VIRTUAL</p>
+            <p class="nl-eyebrow">LABORATORIO UNIVERSITARIO VIRTUAL</p>
 
             <h1>Explora el cerebro.
                 <span class="accent">Comprende el aprendizaje.</span>
@@ -56,17 +56,17 @@
         </svg>
     </section>
 
-    <section class="grid">
+    <section class="grid nl-home-features" aria-label="Recursos de NeuroLab">
         @foreach([
-            'Atlas cerebral' => 'Exploracion de estructuras anatomicas.',
+            'Atlas cerebral' => 'Exploración de estructuras anatómicas.',
             'Simulaciones' => 'Procesos neuronales y cognitivos.',
-            'Experimentos' => 'Investigacion en neuroeducacion.',
-            'Evaluaciones' => 'Aprendizaje y seguimiento academico.',
+            'Experimentos' => 'Actividades de atención, memoria y aprendizaje.',
+            'Evaluaciones' => 'Aprendizaje y seguimiento académico.',
         ] as $title => $description)
             <article class="card">
                 <h2 class="accent">{{ $title }}</h2>
                 <p>{{ $description }}</p>
-                <small class="muted">Modulo en desarrollo</small>
+                <small class="muted">Acceso con cuenta institucional</small>
             </article>
         @endforeach
     </section>

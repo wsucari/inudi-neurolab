@@ -1,0 +1,21 @@
+<?php
+return [
+    'accepted'=>'Debe aceptar :attribute.', 'array'=>':attribute debe ser una lista.',
+    'required'=>'El campo :attribute es obligatorio.', 'required_if'=>'El campo :attribute es obligatorio cuando :other es :value.',
+    'required_with'=>'El campo :attribute es obligatorio cuando se informa :values.',
+    'string'=>':attribute debe ser texto.', 'integer'=>':attribute debe ser un número entero.', 'numeric'=>':attribute debe ser numérico.',
+    'boolean'=>':attribute debe ser verdadero o falso.', 'email'=>'Ingrese un correo electrónico válido.',
+    'confirmed'=>'La confirmación de :attribute no coincide.', 'unique'=>'El valor de :attribute ya está registrado.',
+    'exists'=>'El valor seleccionado de :attribute no existe.', 'in'=>'El valor seleccionado de :attribute no es válido.',
+    'regex'=>'El formato de :attribute no es válido.', 'uuid'=>':attribute debe ser un identificador válido.',
+    'date'=>':attribute debe ser una fecha válida.', 'date_format'=>':attribute debe tener el formato :format.',
+    'before'=>':attribute debe ser anterior a :date.', 'before_or_equal'=>':attribute debe ser anterior o igual a :date.',
+    'after'=>':attribute debe ser posterior a :date.', 'after_or_equal'=>':attribute debe ser posterior o igual a :date.',
+    'file'=>':attribute debe ser un archivo.', 'mimes'=>':attribute debe ser un archivo de tipo :values.',
+    'prohibited'=>'El campo :attribute no puede enviarse; el resultado se calcula en el servidor.',
+    'min'=>['numeric'=>':attribute debe ser al menos :min.','string'=>':attribute debe tener al menos :min caracteres.','array'=>':attribute debe contener al menos :min elementos.','file'=>':attribute debe tener al menos :min KB.'],
+    'max'=>['numeric'=>':attribute no puede superar :max.','string'=>':attribute no puede superar :max caracteres.','array'=>':attribute no puede contener más de :max elementos.','file'=>':attribute no puede superar :max KB.'],
+    'size'=>['numeric'=>':attribute debe ser :size.','string'=>':attribute debe tener :size caracteres.','array'=>':attribute debe contener :size elementos.','file'=>':attribute debe tener :size KB.'],
+    'between'=>['numeric'=>':attribute debe estar entre :min y :max.','string'=>':attribute debe tener entre :min y :max caracteres.','array'=>':attribute debe contener entre :min y :max elementos.','file'=>':attribute debe tener entre :min y :max KB.'],
+    'attributes'=>['email'=>'correo electrónico','password'=>'contraseña','first_names'=>'nombres','last_names'=>'apellidos','document_number'=>'número de documento','institution_id'=>'institución','title'=>'título','name'=>'nombre','classroom_id'=>'aula','answers'=>'respuestas','answer'=>'respuesta','score'=>'puntaje','max_score'=>'puntaje máximo','starts_at'=>'fecha de inicio','due_at'=>'vencimiento','file'=>'archivo','from'=>'desde','to'=>'hasta','reviewer_name'=>'responsable de revisión','credentials'=>'formación pertinente','references'=>'fuentes verificadas'],
+];

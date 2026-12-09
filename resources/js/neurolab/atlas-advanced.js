@@ -38,6 +38,8 @@ function init(root) {
    const target=shuffle(data)[0], options=shuffle([target,...shuffle(data.filter(s=>s.id!==target.id)).slice(0,3)]), panel=$('aa-quiz');
    panel.replaceChildren(node('p',target.question));for(const s of options){const b=node('button',s.name);b.type='button';b.addEventListener('click',()=>{panel.querySelectorAll('button').forEach(x=>x.disabled=true);panel.append(node('p',s.id===target.id?'Correcto.':'Respuesta correcta: '+target.name));select(target.id);});panel.append(b);}
  });
+ const evidenceQuiz=$('aa-evidence-quiz');
+ if(evidenceQuiz)evidenceQuiz.addEventListener('submit',event=>{event.preventDefault();const values=new FormData(evidenceQuiz);const score=data.filter((entry,i)=>values.get('q'+i)===entry.id).length;let result=$('aa-practice-score');if(!result){result=node('p','');result.id='aa-practice-score';result.setAttribute('role','status');evidenceQuiz.append(result);}result.textContent=`Práctica: ${score}/${data.length}.`;} );
  const views={left:[-1,0,0],right:[1,0,0],front:[0,0,1],back:[0,0,-1],top:[0,1,0.001],bottom:[0,-1,0.001],reset:[1,.45,1]};
  function view(id){if(!camera||!model)return;camera.position.copy(center).add(new THREE.Vector3(...views[id]).normalize().multiplyScalar(radius*3.25));controls.target.copy(center);controls.update();render();}
  root.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>view(b.dataset.view)));

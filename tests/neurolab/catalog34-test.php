@@ -18,11 +18,11 @@ verify($student['IC']['items'][0]['route']===null && $student['IC']['items'][0][
 verify(ScientificCatalog::resolve($areas,$labs,'admin',$yes)['IC']['items'][0]['route']===null,'Restriccion administrador');
 verify(ScientificCatalog::resolve($areas,[],'teacher',$yes)['NA']['items'][1]['state']==='missing','Publicacion ausente');
 verify(ScientificCatalog::resolve($areas,$labs,'teacher',static fn($r)=>false)['NA']['items'][0]['state']==='missing','Ruta ausente');
-verify($teacher['NA']['items'][2]['route']===null,'Planificado sin enlace');
+verify($teacher['NA']['items'][2]['route']==='labs.show','SNC publicado con enlace');
 verify(count(ScientificCatalog::filter($teacher,'NA-01','','')['NA']['items'])===1,'Busqueda codigo');
 verify(isset(ScientificCatalog::filter($teacher,'audicion','','')['NS']),'Busqueda sin tilde');
 verify(count(ScientificCatalog::filter($teacher,'','ED',''))===1,'Filtro area');
-verify(ScientificCatalog::filter($teacher,'','ED','available')===[],'Filtro disponibilidad');
-verify(count(ScientificCatalog::filter($teacher,'','EX','integrated')['EX']['items'])===7,'Filtro integrados');
+verify(count(ScientificCatalog::filter($teacher,'','ED','available')['ED']['items'])===8,'Filtro disponibilidad');
+verify(count(ScientificCatalog::filter($teacher,'','EX','integrated')['EX']['items'])===6,'Filtro integrados');
 verify($teacher['NA']['items'][1]['params']===['slug'=>'neurona-3d'],'Slug conservado');
 echo "$checks comprobaciones del catalogo: correctas.\n";

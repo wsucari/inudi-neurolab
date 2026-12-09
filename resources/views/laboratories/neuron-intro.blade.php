@@ -28,7 +28,7 @@
     </section>
     <section class="card nl-quiz">
         <h2>Autoevaluación formativa</h2>
-        <p class="muted">Práctica sin nota oficial. Las respuestas no se almacenan.</p>
+        <p class="muted">Práctica sin nota oficial. Las respuestas pueden guardarse como evidencia formativa para estudiantes autenticados.</p>
         <form id="nl-quiz">
             <fieldset><legend>1. ¿Qué estructuras reciben habitualmente señales de otras neuronas?</legend><label><input type="radio" name="q1" value="a" required> Dendritas</label><label><input type="radio" name="q1" value="b"> Terminales axónicas</label></fieldset>
             <fieldset><legend>2. ¿Dónde se encuentra el núcleo celular?</legend><label><input type="radio" name="q2" value="a" required> Axón</label><label><input type="radio" name="q2" value="b"> Soma</label></fieldset>

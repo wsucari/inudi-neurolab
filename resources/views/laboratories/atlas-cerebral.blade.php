@@ -19,7 +19,7 @@
 <fieldset><legend>1. ¿Qué lóbulo contiene la corteza visual primaria?</legend><label><input type="radio" name="q1" value="frontal" required> Frontal</label><label><input type="radio" name="q1" value="occipital"> Occipital</label><label><input type="radio" name="q1" value="temporal"> Temporal</label></fieldset>
 <fieldset><legend>2. ¿Qué estructura contribuye a la coordinación y ajuste del movimiento?</legend><label><input type="radio" name="q2" value="cerebelo" required> Cerebelo</label><label><input type="radio" name="q2" value="parietal"> Parietal</label></fieldset>
 <fieldset><legend>3. ¿Qué región contiene centros importantes para la regulación respiratoria?</legend><label><input type="radio" name="q3" value="frontal" required> Frontal</label><label><input type="radio" name="q3" value="tronco"> Tronco encefálico</label></fieldset>
-<button class="btn" type="submit">Comprobar respuestas</button> <button class="btn" type="reset">Reiniciar</button><p id="atlas-score" role="status"></p></form><p class="muted">No genera calificaciones oficiales ni guarda resultados.</p></section>
+<button class="btn" type="submit">Comprobar respuestas</button> <button class="btn" type="reset">Reiniciar</button><p id="atlas-score" role="status"></p></form><p class="muted">No genera calificaciones oficiales. Las respuestas se pueden registrar como evidencia formativa.</p></section>
 <section class="card atlas-quiz"><h2>Referencia científica</h2><p>OpenStax. Anatomy and Physiology 2e, sección 13.2: <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system" rel="noopener noreferrer" target="_blank">The Central Nervous System</a>. Modelo original simplificado de INUDI NeuroLab.</p></section>
 </main>
 @endsection

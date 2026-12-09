@@ -9,7 +9,7 @@
 <p>Inicio: {{ $row->started_at }} · Vencimiento: {{ $assignment->due_at }}</p>
 <p style="white-space:pre-wrap">{{ $assignment->instructions }}</p>
 @if($row->status==='started' && $assignment->availability()==='disponible')
-<a class="btn" target="_blank" rel="noopener noreferrer" href="{{ route('labs.show',['slug'=>$assignment->lab_slug]) }}">Abrir laboratorio en otra pestaña</a>
+<a class="btn" target="_blank" rel="noopener noreferrer" href="{{ \App\Services\Neurolab\LabCatalog::url($assignment->lab_slug, ['attempt'=>$row->id]) }}">Abrir laboratorio en otra pestaña</a>
 <p>Realice la actividad, exporte sus resultados si corresponde y regrese aquí para entregar. No incluya datos personales en la evidencia.</p>
 <form method="POST" action="{{ route('student.attempts.submit',$row->id) }}">
 @csrf

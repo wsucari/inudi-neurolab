@@ -13,9 +13,10 @@ class QuestionController extends Controller
     private function owned(Request $r,int $id) { $q=DB::table('lab_questions')->where('teacher_id',$r->user()->id)->where('id',$id)->first(); abort_unless($q,404);return $q; }
     public function index(Request $r) {
         $labs=$this->labs();$types=QuestionSchema::TYPES;
+        $filters=$r->validate(['lab'=>'nullable|string|max:100','type'=>'nullable|string|max:50']);
         $query=DB::table('lab_questions')->where('teacher_id',$r->user()->id);
-        if(array_key_exists((string)$r->query('lab'),$labs))$query->where('lab_slug',$r->query('lab'));
-        if(array_key_exists((string)$r->query('type'),$types))$query->where('type',$r->query('type'));
+        if(array_key_exists($filters['lab'] ?? '',$labs))$query->where('lab_slug',$filters['lab']);
+        if(array_key_exists($filters['type'] ?? '',$types))$query->where('type',$filters['type']);
         $questions=$query->orderByDesc('id')->paginate(20)->withQueryString();
         return view('questions.index',compact('labs','types','questions'));
     }

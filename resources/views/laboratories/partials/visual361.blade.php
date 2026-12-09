@@ -8,4 +8,4 @@
     @if($visualMode === 'synapse')<p>La escena refleja los controles del simulador original. La cantidad de partículas es simbólica; no representa moléculas individuales. En el laboratorio de neurotransmisores se ilustra únicamente la ocupación del modelo genérico, no la liberación ni la cinética específica de un receptor.</p>@endif
     <p>Compare con <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons" target="_blank" rel="noopener noreferrer">OpenStax, sección 12.5</a> y <a href="https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system" target="_blank" rel="noopener noreferrer">micrografía de referencia, figura 3.9</a>. Referencias externas, no incluidas en el paquete.</p>
 </section>
-@push('styles')<link rel="stylesheet" href="{{ asset('neurolab/visual361.css') }}">@endpush
+@push('styles')<link rel="stylesheet" href="{{ \App\Services\Neurolab\Assets::url('neurolab/visual361.css') }}">@endpush

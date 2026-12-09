@@ -1,59 +1,48 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# INUDI NeuroLab
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplicación Laravel 13 para laboratorios educativos de neurociencias, prácticas, evaluaciones, seguimiento académico e investigación.
 
-## About Laravel
+## Requisitos
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+PHP 8.3 o superior compatible con `composer.lock`, Composer, Node.js 22.12 o superior y extensiones PHP `pdo_sqlite`, `mbstring`, `zip`, `dom`, `xmlreader`, `fileinfo`, `gd` y `openssl`. El catálogo utiliza modelos e imágenes incluidos en `public/neurolab`; no deben omitirse al desplegar.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Instalación local
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+1. Ejecute `composer install` y copie `.env.example` a `.env` si todavía no existe.
+2. Configure la base de datos y el correo de desarrollo. `composer run setup` instala dependencias, conserva una clave de aplicación existente, crea SQLite solo si falta, aplica migraciones y compila los recursos.
+3. Cree la cuenta inicial con `php artisan neurolab:create-admin`.
+4. Inicie `composer run dev`, o ejecute `php artisan serve` después de `npm run build`.
 
-## Learning Laravel
+La compilación es obligatoria para los visores 3D: `public/build/manifest.json` debe existir. El CSS y la paginación comunes funcionan sin depender de las utilidades Tailwind.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+No regenere `APP_KEY` en una instalación con datos: protege sesiones y firmas de evidencias. Respalde la base de datos antes de aplicar migraciones a una instalación existente.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Comprobaciones
 
-## Laravel Sponsors
+- `npm run build`: compilación de recursos.
+- `composer test`: scripts independientes de los módulos y pruebas PHPUnit.
+- `php tools/neurolab/diagnostico.php local`: recursos, rutas e integridad de la instalación.
+- `composer validate --no-check-publish`: consistencia de Composer.
+- `composer audit --locked` y `npm run audit:security`: avisos conocidos en todas las dependencias, incluidas las de desarrollo. CI falla si hay avisos o paquetes PHP abandonados.
+- `composer check-platform-reqs`: requisitos reales de PHP y extensiones.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+PHPUnit fuerza SQLite en memoria y rechaza una base distinta antes de ejecutar pruebas de base de datos. Las pruebas de seguridad cubren importaciones XLSX manipuladas, límites de solicitudes, CSRF y entradas malformadas. El flujo de CI compila, audita dependencias y ejecuta las pruebas.
 
-### Premium Partners
+## Operación
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+- Las nuevas evidencias formativas se calculan en el servidor a partir de respuestas versionadas. Los registros históricos autodeclarados se identifican expresamente.
+- Los exámenes guardan avances en el servidor y permiten reanudar. Configure `php artisan schedule:run` cada minuto para entregar automáticamente el último avance guardado de los intentos vencidos, incluso si se cerró el navegador.
+- El administrador vincula a los docentes con instituciones del catálogo. Los estudiantes pueden consultar sus aulas y actividades matriculadas.
+- Los atlas avanzado, de precisión y de estructuras profundas están disponibles para asignaciones académicas.
+- La verificación de correo es obligatoria antes de acceder a los módulos. El registro docente envía el enlace y `/verificar-correo` permite reenviarlo. Confirmar el correo no sustituye la aprobación administrativa ni la activación estudiantil.
+- Verificación, recuperación de contraseña y activación estudiantil requieren un transporte de correo funcional y comparten plantillas tipo tarjeta adaptadas a móvil. El transporte `log` no entrega correos y es exclusivo de desarrollo.
+- Los enlaces de correo usan siempre `APP_URL`, incluido su puerto o subdirectorio, sin un dominio fijo en el código. Configure el valor correspondiente en `.env`; en producción utilice la URL pública HTTPS y `APP_ENV=production`.
+- En producción se acepta únicamente el dominio de `APP_URL`; las cookies de sesión son seguras por defecto y las respuestas HTTPS incluyen HSTS. Si existe un proxy inverso, configure sus direcciones de confianza explícitamente en el despliegue.
+- Las sesiones usan JSON y la caché impide deserializar objetos PHP. Las sesiones anteriores a esta actualización requieren volver a iniciar sesión.
+- Deshabilitar una cuenta revoca sus sesiones, su token de recordar acceso y sus enlaces de recuperación pendientes. El disco privado no publica rutas de carga o descarga automáticas.
+- `php artisan neurolab:mail-check --connect` comprueba TLS y autenticación SMTP sin enviar mensajes ni mostrar credenciales.
+- Administración → Revisión científica registra responsable, fuentes, alcance y versión del contenido. Los materiales siguen pendientes hasta que se documente una revisión real por especialistas; no son herramientas diagnósticas.
 
-## Contributing
+## Despliegue y validación
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Consulte [validación y producción](docs/neurolab/VALIDACION_Y_PRODUCCION.md) y la [matriz de aceptación](docs/neurolab/MATRIZ_ACEPTACION.md). Configure HTTPS, raíz web `public/`, `APP_DEBUG=false`, cookies seguras y correo real en producción. Conserve los archivos compilados del build y los modelos anatómicos. La documentación describe las comprobaciones; no constituye una aprobación de despliegue ni validación científica automática.

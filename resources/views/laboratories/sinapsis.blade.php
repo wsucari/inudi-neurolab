@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', 'Sinapsis y neurotransmisores - INUDI NeuroLab')
 @push('styles')
-<link rel="stylesheet" href="{{ asset('neurolab/synapse.css') }}">
+<link rel="stylesheet" href="{{ \App\Services\Neurolab\Assets::url('neurolab/synapse.css') }}">
 @endpush
 @section('content')
 <main class="container" id="syn-lab">

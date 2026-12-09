@@ -15,6 +15,21 @@ return array (
   ),
   'labs' => 
   array (
+    'atlas-cerebral-avanzado' => [
+      'title' => 'Atlas cerebral avanzado', 'category' => 'anatomia',
+      'description' => 'Superficies encefálicas de resonancia magnética y fichas anatómicas.',
+      'minutes' => 30, 'published' => true, 'route' => 'atlas.advanced.index',
+    ],
+    'atlas-cerebral-precision' => [
+      'title' => 'Atlas cerebral de precisión y cortes T1', 'category' => 'anatomia',
+      'description' => 'Parcelas corticales bilaterales y exploración multiplanar.',
+      'minutes' => 40, 'published' => true, 'route' => 'atlas.precision.index',
+    ],
+    'atlas-estructuras-profundas' => [
+      'title' => 'Atlas de estructuras profundas', 'category' => 'anatomia',
+      'description' => 'Reconstrucción de etiquetas volumétricas y volumetría educativa.',
+      'minutes' => 30, 'published' => true, 'route' => 'atlas.deep.index',
+    ],
     'neurona-intro' => 
     array (
       'title' => 'Introducción a la neurona',

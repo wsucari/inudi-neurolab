@@ -20,7 +20,9 @@
         "sessions",
         "student_activation_tokens",
         "student_imports",
-        "users"
+        "users",
+        "autoevaluation_results",
+        "scientific_reviews"
     ],
     "route_files": [
         "routes/neurolab-academic.php",
@@ -105,7 +107,10 @@
         "tests/neurolab/ed5962-test.php",
         "tests/neurolab/ed5962.test.cjs",
         "tests/neurolab/na623-test.php",
-        "tests/neurolab/atlas331.test.cjs"
+        "tests/neurolab/atlas331.test.cjs",
+        "tests/neurolab/atlas332.test.mjs",
+        "tests/neurolab/atlas3321.test.mjs",
+        "tests/neurolab/mpr3312.test.mjs"
     ],
     "routes": [
         "login",
@@ -131,7 +136,18 @@
         "student.reports.index",
         "admin.audit.index",
         "atlas.advanced.index",
-        "atlas.precision.index"
+        "atlas.precision.index",
+        "student.classrooms.index",
+        "password.request",
+        "password.email",
+        "password.reset",
+        "password.update",
+        "student.exams.save",
+        "atlas.deep.index",
+        "admin.scientific-reviews.index",
+        "verification.notice",
+        "verification.send",
+        "verification.verify"
     ],
     "assets": [
         "public/neurolab/neurolab.css",
@@ -301,6 +317,22 @@
         "public/neurolab/atlas331/labels.txt",
         "public/neurolab/atlas331/precision.css",
         "resources/js/neurolab/atlas331.js",
-        "resources/js/neurolab/atlas331-parser.mjs"
+        "resources/js/neurolab/atlas331-parser.mjs",
+        "public/neurolab/workspace.css",
+        "public/neurolab/evidence.js",
+        "public/neurolab/exam.js",
+        "resources/views/components/pagination.blade.php",
+        "app/Services/Neurolab/ExamAttempts.php",
+        "app/Services/Neurolab/AutoevaluationQuestions.php",
+        "app/Services/Neurolab/ScientificReview.php",
+        "app/Http/Controllers/Auth/EmailVerificationController.php",
+        "app/Notifications/VerifyEmailNotification.php",
+        "app/Notifications/ResetPasswordNotification.php",
+        "app/Console/Commands/CheckMail.php",
+        "resources/views/auth/verify-email.blade.php",
+        "resources/views/auth/verification-invalid.blade.php",
+        "resources/views/emails/account-action.blade.php",
+        "resources/views/emails/student-activation.blade.php",
+        "app/Services/Auth/AccountUrls.php"
     ]
 }

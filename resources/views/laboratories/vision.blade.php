@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title','Sistema visual humano - INUDI NeuroLab')
 @push('styles')
-<link rel="stylesheet" href="{{ asset('neurolab/vision.css') }}">
+<link rel="stylesheet" href="{{ \App\Services\Neurolab\Assets::url('neurolab/vision.css') }}">
 @endpush
 @section('content')
 <main class="container" id="vision-lab">

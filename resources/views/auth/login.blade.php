@@ -21,6 +21,8 @@
 
         <button class="btn btn-full" type="submit">Iniciar sesi&oacute;n</button>
     </form>
+    <p><a href="{{ route('password.request') }}">¿Olvidó su contraseña?</a></p>
+    <p><a href="{{ route('verification.notice') }}">Confirmar mi correo electrónico</a></p>
 
     <p class="muted">
         &iquest;Es docente?

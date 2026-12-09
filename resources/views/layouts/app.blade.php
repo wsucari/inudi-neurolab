@@ -17,6 +17,13 @@
 
     <meta name="theme-color" content="#07111f">
     <meta name="csrf-token" content="{{ csrf_token() }}">
+    @php
+        $nlModule = \App\Services\Neurolab\LabCatalog::currentSlug(request());
+    @endphp
+    @if($nlModule && ($nlContract = \App\Services\Neurolab\AutoevaluationQuestions::contract($nlModule)))
+        <script type="application/json" id="nl-evidence-contract">{!! json_encode($nlContract, JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_THROW_ON_ERROR) !!}</script>
+        <meta name="neurolab-attempt" content="{{ request()->integer('attempt') ?: '' }}">
+    @endif
     @auth
         @if(auth()->user()->role === 'student' && Route::has('student.autoevaluations.store'))
             <meta name="neurolab-autoevaluation-url" content="{{ route('student.autoevaluations.store') }}">
@@ -40,12 +47,13 @@
 
     {{-- Hoja de estilos general del sistema --}}
     <link rel="stylesheet"
-          href="{{ asset('neurolab/neurolab.css') }}">
+          href="{{ \App\Services\Neurolab\Assets::url('neurolab/neurolab.css') }}">
 
     {{-- Estilos adicionales de cada módulo científico --}}
-    <link rel="stylesheet" href="{{ asset('neurolab/shell.css') }}">
+    <link rel="stylesheet" href="{{ \App\Services\Neurolab\Assets::url('neurolab/shell.css') }}">
     @stack('styles')
-    <link rel="stylesheet" href="{{ asset('neurolab/themes.css') }}">
+    <link rel="stylesheet" href="{{ \App\Services\Neurolab\Assets::url('neurolab/themes.css') }}">
+    <link rel="stylesheet" href="{{ \App\Services\Neurolab\Assets::url('neurolab/workspace.css') }}">
 
 </head>
 
@@ -67,6 +75,7 @@
             ],
             'Seguridad' => [
                 'admin.audit.index' => 'Auditoría institucional',
+                'admin.scientific-reviews.index' => 'Revisión científica',
             ],
         ],
         'teacher' => [
@@ -130,7 +139,7 @@
     </label>
     @auth
         <div class="nl-account">
-            <a href="{{ route('dashboard') }}" class="nl-user">{{ $nlUser->name }}<small>{{ $nlRoleLabels[$nlRole] ?? 'Usuario' }}</small></a>
+            <a href="{{ route($nlUser->hasVerifiedEmail() ? 'dashboard' : 'verification.notice') }}" class="nl-user">{{ $nlUser->name }}<small>{{ $nlRoleLabels[$nlRole] ?? 'Usuario' }}</small></a>
             <form method="POST" action="{{ route('logout') }}">@csrf<button type="submit" class="nl-logout">Cerrar sesión</button></form>
         </div>
         <button type="button" class="nl-toggle" aria-controls="nl-sidebar" aria-expanded="true" hidden>Menú</button>
@@ -142,7 +151,7 @@
     @auth
         <aside id="nl-sidebar" class="nl-sidebar">
             <nav class="nl-nav" aria-label="Menú principal">
-                @if($nlUser->status === 'active')
+                @if($nlUser->status === 'active' && $nlUser->hasVerifiedEmail())
                     @foreach($nlGroups[$nlRole] ?? [] as $nlGroup => $nlLinks)
                         @php
                             // Solo se muestran rutas instaladas.
@@ -164,6 +173,9 @@
                     @if(isset($nlGroups[$nlRole]) && Route::has('labs.index'))
                         <section class="nl-nav-group"><h2>Recursos científicos</h2><a href="{{ route('labs.index') }}" @if(request()->routeIs('labs.*')) aria-current="page" @endif><span class="nl-dot" aria-hidden="true"></span>Biblioteca científica</a>@if(Route::has('atlas.advanced.index'))<a href="{{ route('atlas.advanced.index') }}" @if(request()->routeIs('atlas.advanced.*')) aria-current="page" @endif><span class="nl-dot" aria-hidden="true"></span>Atlas cerebral avanzado</a>@endif</section>
                     @endif
+                @elseif($nlUser->status === 'active')
+                    <p class="nl-status">Confirme su correo para acceder.</p>
+                    <a href="{{ route('verification.notice') }}">Verificar correo</a>
                 @else
                     <p class="nl-status">Cuenta sin acceso activo.</p>
                 @endif
@@ -278,6 +290,12 @@
          ====================================================== --}}
 
     @yield('content')
+    @if($nlModule)
+        @php
+            $nlReview = \App\Services\Neurolab\ScientificReview::state($nlModule);
+        @endphp
+        <aside class="nl-supplement" aria-label="Estado de revisión del contenido"><strong>{{ $nlReview['status']==='reviewed' ? 'Revisión especializada documentada' : 'Revisión científica pendiente' }}</strong><p>Versión {{ substr($nlReview['version'],0,12) }}.@if($nlReview['review']?->reviewer_name) Responsable: {{ $nlReview['review']->reviewer_name }}.@endif Material educativo; no constituye diagnóstico ni instrumento validado por esta plataforma.</p></aside>
+    @endif
 
 
     {{-- ======================================================
@@ -323,8 +341,8 @@
 
     </div> {{-- Fin del espacio de trabajo --}}
 </div> {{-- Fin de la estructura general --}}
-<script src="{{ asset('neurolab/shell.js') }}" defer></script>
-<script src="{{ asset('neurolab/evidence.js') }}" defer></script>
+<script src="{{ \App\Services\Neurolab\Assets::url('neurolab/shell.js') }}" defer></script>
+<script src="{{ \App\Services\Neurolab\Assets::url('neurolab/evidence.js') }}" defer></script>
     @stack('scripts')
 
 </body>

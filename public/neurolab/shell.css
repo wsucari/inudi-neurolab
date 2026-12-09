@@ -47,7 +47,7 @@
  line-height:1.4;
  text-align:left;
  cursor:pointer;
- transition:border-color .16s ease, background-color .16s ease, box-shadow .16s ease, transform .16s ease;
+ transition:border-color .16s ease, box-shadow .16s ease, transform .16s ease;
 }
 .nl-workspace fieldset > label:has(> input[type="radio"]):hover,
 .nl-workspace fieldset > label:has(> input[type="checkbox"]):hover {

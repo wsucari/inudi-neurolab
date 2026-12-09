@@ -10,7 +10,8 @@ Route::middleware(['auth',EnsureUserIsActive::class,RoleMiddleware::class.':teac
 });
 Route::middleware(['auth',EnsureUserIsActive::class,RoleMiddleware::class.':student'])->prefix('student/evaluaciones')->name('student.exams.')->group(function(){
  Route::get('/',[ExamController::class,'student'])->name('index');
- Route::post('/{exam}/iniciar',[ExamController::class,'start'])->whereNumber('exam')->name('start');
+ Route::post('/{exam}/iniciar',[ExamController::class,'start'])->whereNumber('exam')->middleware('throttle:exam-submit')->name('start');
  Route::get('/intento/{attempt}',[ExamController::class,'show'])->whereNumber('attempt')->name('show');
- Route::post('/intento/{attempt}',[ExamController::class,'submit'])->whereNumber('attempt')->name('submit');
+ Route::post('/intento/{attempt}',[ExamController::class,'submit'])->whereNumber('attempt')->middleware('throttle:exam-submit')->name('submit');
+ Route::put('/intento/{attempt}/avance',[ExamController::class,'save'])->whereNumber('attempt')->middleware('throttle:exam-save')->name('save');
 });

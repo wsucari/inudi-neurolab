@@ -24,7 +24,7 @@ class CreateAdmin extends Command
             'last_names' => $this->ask('Apellidos'),
             'document_number' => trim((string) $this->ask('DNI o ID')),
             'email' => strtolower(trim((string) $this->ask('Correo electronico'))),
-            'password' => $this->secret('Contrasena (minimo 12 caracteres)'),
+            'password' => $this->secret('Contrasena (minimo 8 caracteres)'),
             'password_confirmation' => $this->secret('Repita la contrasena'),
         ];
 
@@ -33,7 +33,9 @@ class CreateAdmin extends Command
             'last_names' => 'required|string|max:150',
             'document_number' => 'required|string|max:50|unique:users,document_number',
             'email' => 'required|email|max:255|unique:users,email',
-            'password' => 'required|string|min:12|confirmed',
+            'password' => ['bail', 'required', 'string', 'min:8', 'confirmed', function ($attribute, $value, $fail) {
+                if (strlen($value) > 72) $fail('La contraseña supera los 72 bytes.');
+            }],
         ]);
 
         if ($validator->fails()) {

@@ -39,6 +39,7 @@ class ActivationController extends Controller
     ) {
         $data = $request->validate([
             'password' => [
+                'bail',
                 'required',
                 'string',
                 'min:12',

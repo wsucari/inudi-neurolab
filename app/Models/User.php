@@ -5,8 +5,9 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Illuminate\Contracts\Auth\MustVerifyEmail;
 
-class User extends Authenticatable
+class User extends Authenticatable implements MustVerifyEmail
 {
     use HasFactory, Notifiable;
 
@@ -45,6 +46,37 @@ class User extends Authenticatable
             'approved_at' => 'datetime',
             'last_login_at' => 'datetime',
         ];
+    }
+
+    public function institutionRecord()
+    {
+        return $this->belongsTo(Institution::class, 'institution_id');
+    }
+
+    public function statusLabel(): string
+    {
+        return match ($this->status) {
+            self::STATUS_PENDING=>'Pendiente', self::STATUS_ACTIVE=>'Activo',
+            self::STATUS_OBSERVED=>'Observado', self::STATUS_REJECTED=>'Rechazado',
+            self::STATUS_SUSPENDED=>'Suspendido', default=>'Sin estado',
+        };
+    }
+
+    public function sendPasswordResetNotification($token): void
+    {
+        $this->notify(new \App\Notifications\ResetPasswordNotification($token));
+    }
+
+    public function sendEmailVerificationNotification(): void
+    {
+        $this->notify(new \App\Notifications\VerifyEmailNotification());
+    }
+
+    protected static function booted(): void
+    {
+        static::updating(function (User $user) {
+            if ($user->isDirty('email')) $user->email_verified_at = null;
+        });
     }
 
     public function isAdmin(): bool

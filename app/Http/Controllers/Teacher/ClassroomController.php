@@ -7,7 +7,7 @@ use Illuminate\Validation\Rule;
 class ClassroomController extends Controller {
     private function programs(Request $request) {
         return AcademicProgram::with('faculty.institution')->whereHas('faculty.institution',
-            fn($q)=>$q->where('name', $request->user()->institution));
+            fn($q)=>$q->whereKey($request->user()->institution_id));
     }
     public function index(Request $request) {
         $classrooms = Classroom::with(['program.faculty','period'])->where('teacher_id',$request->user()->id)->latest()->paginate(20);

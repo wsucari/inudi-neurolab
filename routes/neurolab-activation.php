@@ -17,18 +17,18 @@ use App\Http\Middleware\RoleMiddleware;
 */
 
 // Rutas públicas de activación.
-Route::middleware(['guest', 'throttle:10,1'])
+Route::middleware(['guest'])
     ->group(function () {
 
         Route::get('/activar/{token}', [
             ActivationController::class,
             'show'
-        ])->name('activation.show');
+        ])->middleware('throttle:activation-read')->name('activation.show');
 
         Route::post('/activar/{token}', [
             ActivationController::class,
             'store'
-        ])->name('activation.store');
+        ])->middleware('throttle:activation-submit')->name('activation.store');
 
     });
 
@@ -50,7 +50,7 @@ Route::middleware([
         Route::post('/estudiantes/{user}/activacion', [
             StudentController::class,
             'sendActivation'
-        ])->middleware('throttle:10,1')
+        ])->middleware('throttle:activation-email')
             ->name('activation');
 
         Route::patch('/estudiantes/{user}/estado', [

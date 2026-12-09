@@ -102,25 +102,25 @@
                                 @switch($student->status)
 
                                     @case('active')
-                                        <span style="color:#2dd4bf;">
+                                        <span class="nl-status-badge nl-status-badge--active">
                                             Activo
                                         </span>
                                         @break
 
                                     @case('pending')
-                                        <span style="color:#eab308;">
+                                        <span class="nl-status-badge nl-status-badge--pending">
                                             Pendiente
                                         </span>
                                         @break
 
                                     @case('suspended')
-                                        <span style="color:#f87171;">
+                                        <span class="nl-status-badge nl-status-badge--suspended">
                                             Suspendido
                                         </span>
                                         @break
 
                                     @default
-                                        {{ $student->status }}
+                                        {{ $student->statusLabel() }}
 
                                 @endswitch
                             </td>

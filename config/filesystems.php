@@ -33,7 +33,8 @@ return [
         'local' => [
             'driver' => 'local',
             'root' => storage_path('app/private'),
-            'serve' => true,
+            // Los módulos no publican archivos privados mediante URL temporales.
+            'serve' => false,
             'throw' => false,
             'report' => false,
         ],

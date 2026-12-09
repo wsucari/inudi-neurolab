@@ -19,6 +19,13 @@ class EnsureUserIsActive
                 ->withErrors(['login' => 'Su cuenta no esta habilitada.']);
         }
 
+        if (!$request->user()->hasVerifiedEmail()) {
+            if ($request->expectsJson()) return response()->json([
+                'message'=>'Confirme su correo electrónico antes de utilizar el sistema.',
+                'verification_url'=>route('verification.notice'),
+            ],403);
+            return redirect()->guest(route('verification.notice'));
+        }
         return $next($request);
     }
 }

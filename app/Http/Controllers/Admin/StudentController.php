@@ -5,10 +5,14 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Mail\StudentActivationMail;
 use App\Models\User;
+use App\Services\Auth\AccountUrls;
 use App\Services\Auth\StudentActivationService;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Password;
+use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
 
 /**
  * Administración de cuentas estudiantiles.
@@ -20,7 +24,8 @@ class StudentController extends Controller
      */
     public function index(Request $request)
     {
-        $search = trim((string) $request->input('search', ''));
+        $data = $request->validate(['search' => 'nullable|string|max:255']);
+        $search = trim($data['search'] ?? '');
 
         $query = User::where('role', 'student');
 
@@ -75,16 +80,20 @@ class StudentController extends Controller
             $request->user()->id
         );
 
-        $url = route('activation.show', [
-            'token' => $token,
-        ]);
+        $url = AccountUrls::activation($token);
 
-        Mail::to($user->email)->send(
-            new StudentActivationMail(
-                $user->first_names ?? $user->name,
-                $url
-            )
-        );
+        try {
+            Mail::to($user->email)->send(
+                new StudentActivationMail(
+                    $user->first_names ?? $user->name,
+                    $url
+                )
+            );
+        } catch (TransportExceptionInterface $exception) {
+            Log::warning('NeuroLab: no se pudo enviar un correo de activación estudiantil.');
+
+            return back()->with('error', 'No se pudo enviar el correo de activación. La cuenta sigue pendiente. Reintente el envío o revise el servicio de correo.');
+        }
 
         return back()->with(
             'success',
@@ -140,6 +149,7 @@ class StudentController extends Controller
                 DB::table('sessions')
                     ->where('user_id', $student->id)
                     ->delete();
+                Password::deleteToken($student);
             }
 
             $student->remember_token = null;

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title','Biblioteca científica | INUDI NeuroLab')
 @push('styles')
-<link rel="stylesheet" href="{{ asset('neurolab/catalog34.css') }}">
+<link rel="stylesheet" href="{{ \App\Services\Neurolab\Assets::url('neurolab/catalog34.css') }}">
 @endpush
 @section('content')
 <div class="nl34">

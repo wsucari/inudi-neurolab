@@ -11,7 +11,7 @@ use App\Http\Middleware\NeurolabAudit;
 |--------------------------------------------------------------------------
 |
 | Laboratorio universitario virtual de neuroeducación.
-| Configuración central de Laravel 12.
+| Configuración central de Laravel 13.
 |
 */
 
@@ -37,6 +37,14 @@ return Application::configure(basePath: dirname(__DIR__))
 
     ->withMiddleware(function (Middleware $middleware): void {
 
+        $middleware->append(\App\Http\Middleware\SecurityHeaders::class);
+        // Comprobar acceso antes de consumir cuotas de operaciones privilegiadas.
+        $middleware->prependToPriorityList(\Illuminate\Routing\Middleware\ThrottleRequests::class, \App\Http\Middleware\EnsureUserIsActive::class);
+        $middleware->prependToPriorityList(\Illuminate\Routing\Middleware\ThrottleRequests::class, \App\Http\Middleware\RoleMiddleware::class);
+        $middleware->trustHosts(at: fn () => app()->environment('production')
+            ? ['^'.preg_quote((string)parse_url(config('app.url'), PHP_URL_HOST), '/').'$']
+            : [], subdomains: false);
+
         /*
         |--------------------------------------------------------------------------
         | Módulo 30. Auditoría institucional
@@ -50,6 +58,7 @@ return Application::configure(basePath: dirname(__DIR__))
 
         $middleware->web(append: [
             NeurolabAudit::class,
+            \App\Http\Middleware\RequestLimits::class,
         ]);
 
     })
@@ -66,7 +75,12 @@ return Application::configure(basePath: dirname(__DIR__))
 
     ->withExceptions(function (Exceptions $exceptions): void {
 
-        // Configuración predeterminada de Laravel.
+        $exceptions->render(function (\Illuminate\Routing\Exceptions\InvalidSignatureException $exception, \Illuminate\Http\Request $request) {
+            if ($request->routeIs('verification.verify') && !$request->expectsJson()) {
+                return response()->view('auth.verification-invalid', [], 403)
+                    ->header('Cache-Control', 'no-store')->header('Referrer-Policy', 'no-referrer');
+            }
+        });
 
     })
 

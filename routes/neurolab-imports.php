@@ -5,8 +5,8 @@ use App\Http\Controllers\StudentImportController as Imports;
 Route::middleware(['auth',EnsureUserIsActive::class])->group(function(){
  Route::prefix('teacher/importaciones')->name('teacher.imports.')->middleware(RoleMiddleware::class.':teacher')->group(function(){
   Route::get('/',[Imports::class,'index'])->name('index');
-  Route::get('/plantilla',[Imports::class,'template'])->name('template');
-  Route::post('/',[Imports::class,'upload'])->middleware('throttle:10,1')->name('upload');
+  Route::get('/plantilla',[Imports::class,'template'])->middleware('throttle:exports')->name('template');
+  Route::post('/',[Imports::class,'upload'])->middleware('throttle:student-import')->name('upload');
   Route::get('/{id}',[Imports::class,'show'])->whereNumber('id')->name('show');
   Route::post('/{id}/enviar',[Imports::class,'submit'])->whereNumber('id')->name('submit');
  });

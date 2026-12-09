@@ -33,7 +33,9 @@ class LibraryTest extends TestCase
     {
         $user = User::factory()->create(['role'=>'student','status'=>'active']);
         $this->actingAs($user)->get('/laboratorios/neurona-intro')->assertOk();
-        $this->get('/laboratorios/atlas-cerebral')->assertNotFound();
-        $this->get('/laboratorios?availability=available')->assertSee('Introducción a la neurona')->assertDontSee('Atlas cerebral interactivo');
+        $this->get('/laboratorios/atlas-cerebral')->assertOk();
+        $this->get('/laboratorios?availability=available')->assertSee('Introducción a la neurona')->assertSee('Atlas cerebral tridimensional avanzado');
+        config(['neurolab_labs.labs.neurona-intro.published'=>false]);
+        $this->get('/laboratorios/neurona-intro')->assertNotFound();
     }
 }
